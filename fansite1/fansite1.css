@@ -600,14 +600,14 @@ main .article1_home>div:last-of-type:hover hr {
     transition: transform 3s ease;
 }
 
-/*Agrandissement de 15% quand on survole la photo des membres haut de page*/ 
-.article1_membres #members:hover{
+/*Agrandissement de 15% quand on survole la photo des membres haut de page*/
+.article1_membres #members:hover {
     transform: scale(1.15);
 }
 
 /*Mise en forme de la balise "figure" qui contient l'image du groupe*/
-.article1_membres figure{
-    margin :0;
+.article1_membres figure {
+    margin: 0;
     overflow: hidden;
 }
 
@@ -649,18 +649,19 @@ main .article1_home>div:last-of-type:hover hr {
 /*Article 2*/
 
 /*Mise en forme de la grid*/
+
+/*Mise en page du 2ème article*/
+.article2_membres {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
 .article2_membres .parent {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
     margin-left: 0;
     margin-right: 0;
-}
-
-/*Mise en page du 2ème article*/
-.article2_membres {
-    background-image: url(images/texture\ claire.png);
-    padding: 30px;
 }
 
 /*Mise en forme de la phrase au-dessus de la grid*/
@@ -671,11 +672,14 @@ main .article1_home>div:last-of-type:hover hr {
     color: #352019;
     font-weight: bold;
     font-size: 18px;
-    text-align: center;  /*Centre le texte dans son bloc*/
-    justify-content: center; /*Centre la phrase horizontalement*/
+    text-align: center;
+    /*Centre le texte dans son bloc*/
+    justify-content: center;
+    /*Centre la phrase horizontalement*/
     display: flex;
     gap: 20px;
-    align-items: center; /*Centre la phrase verticalement*/
+    align-items: center;
+    /*Centre la phrase verticalement*/
     margin-bottom: 50px;
 }
 
@@ -687,18 +691,19 @@ main .article1_home>div:last-of-type:hover hr {
     background-color: #781C23;
     width: 100px;
     height: 3px;
-    transition : width 1s ease;
+    transition: width 1s ease;
 }
 
 /*Effets sur les noms des membres dans la phrase au-dessus de la grid quand on survole la phrase*/
 .article2_membres>p:first-of-type:hover #name_members {
-color :#A51F2D; 
-text-shadow: 0 0 15px #F5C875;
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
 }
 
 /*Effets sur les barres rouges à gauche et à droite de la phrase au-dessus de la grid quand on survole la phrase*/
-.article2_membres>p:first-of-type:hover::before, .article2_membres>p:first-of-type:hover::after {
-width : 0px;
+.article2_membres>p:first-of-type:hover::before,
+.article2_membres>p:first-of-type:hover::after {
+    width: 0px;
 }
 
 /*Mise en forme des titres h2*/
@@ -713,8 +718,8 @@ width : 0px;
 
 /*Effets quand on survole les h2*/
 .article2_membres h2:hover {
-color : #A51F2D;
-text-shadow: 0 0 20px #F5C875;
+    color: #A51F2D;
+    text-shadow: 0 0 20px #F5C875;
 }
 
 /*Mise en page du texte de présentation de chaque membre dans les cartes*/
@@ -724,7 +729,7 @@ text-shadow: 0 0 20px #F5C875;
     color: #352019;
     line-height: 1.4;
     margin-top: 0;
-    text-align:left; 
+    text-align: left;
 }
 
 /*Mise en forme du texte indiquant le rôle de chaque membre directement sous h2*/
@@ -763,7 +768,7 @@ text-shadow: 0 0 20px #F5C875;
 }
 
 /*Effet quand on survole les liens "En savoir plus"*/
-.article2_membres .button:hover{
+.article2_membres .button:hover {
     transform: translateY(-8px);
     box-shadow: 0 5px 10px rgba(53, 32, 25, 0.6);
     background-color: #A51F2D;
@@ -792,27 +797,30 @@ text-shadow: 0 0 20px #F5C875;
     height: 250px;
     object-fit: cover;
     border-radius: 15px;
-    transition : scale 1.5s ease;
-    box-shadow: 4px 6px 12px rgba(53, 32, 25, 0.6) ;
+    transition: scale 1.5s ease;
+    box-shadow: 4px 6px 12px rgba(53, 32, 25, 0.6);
 }
 
 /*Effets quand on survole la photo de chaque membre sur chaque carte*/
 .article2_membres .parent div img:hover {
     animation: balancement_members 2s ease infinite;
-    scale: 1.08; /*On met directement "scale" et pas "transform : scale()" car transform est déjà utilisé pour l'animation*/
+    scale: 1.08;
+    /*On met directement "scale" et pas "transform : scale()" car transform est déjà utilisé pour l'animation*/
 }
 
 
 @keyframes balancement_members {
     0% {
-        transform : rotate(-4deg);
+        transform: rotate(-4deg);
     }
-50% {
-    transform: rotate(4deg);
-}
-100%{
-    transform: rotate(-4deg);
-}
+
+    50% {
+        transform: rotate(4deg);
+    }
+
+    100% {
+        transform: rotate(-4deg);
+    }
 }
 
 /*Ajout d'un filtre sur la photo de Bono pour qu'elle soit similaire aux photos des autres membres*/
@@ -894,15 +902,65 @@ text-shadow: 0 0 20px #F5C875;
 
 /*Article 2*/
 
-.article2_discographie .all_albums img{
+/*Mise en page du 2ème article*/
+.article2_discographie {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en forme des photos des albums*/
+.article2_discographie .all_albums img {
     width: 250px;
     height: 250px;
     object-fit: cover;
     border-radius: 5px;
-
-
-
 }
+
+.article2_discographie h2 {
+    font-family: Arial, sans-serif;
+    font-size: 39px;
+    font-weight: 600;
+    color: #352019;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.article2_discographie .red_bar{
+    content: "";
+    background-color: #781C23;
+    border: none;
+    width: 200px;
+    display: block;
+    height: 3px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.article2_discographie>div:first-of-type p{
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    text-align:center;
+    margin-left: 220px;
+    margin-right: 220px;
+    line-height: 1.4;
+    margin-top: 20px;
+}
+
+.article2_discographie .grey_bar{
+    content: "";
+    border: none;
+    border-top: 2px dashed #585454; /*dashed permet d'avoir une ligne discontinue*/
+    width: cover;
+    display: block;
+    height: 2px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.article2_discographie
+
 
 
 
@@ -1102,15 +1160,15 @@ text-shadow: 0 0 20px #F5C875;
     }
 
     /*Adaptation du paragraphe de présentation*/
-    .article2_membres > p:first-of-type {
+    .article2_membres>p:first-of-type {
         font-size: 15px;
         gap: 10px;
         margin-bottom: 25px;
     }
 
     /*Réduction de la largeur des barres rouges*/
-    .article2_membres > p:first-of-type::before,
-    .article2_membres > p:first-of-type::after {
+    .article2_membres>p:first-of-type::before,
+    .article2_membres>p:first-of-type::after {
         width: 25px;
     }
 
@@ -1392,15 +1450,15 @@ text-shadow: 0 0 20px #F5C875;
     }
 
     /*Adaptation du paragraphe de présentation*/
-    .article2_membres > p:first-of-type {
+    .article2_membres>p:first-of-type {
         font-size: 15px;
         gap: 10px;
         margin-bottom: 25px;
     }
 
     /*Réduction de la largeur des barres rouges*/
-    .article2_membres > p:first-of-type::before,
-    .article2_membres > p:first-of-type::after {
+    .article2_membres>p:first-of-type::before,
+    .article2_membres>p:first-of-type::after {
         width: 25px;
     }
 

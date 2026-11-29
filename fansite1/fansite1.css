@@ -1268,6 +1268,12 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 0;
 }
 
+.article2_réseaux_sociaux .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    scale: 1.1;
+}
+
 .article2_réseaux_sociaux .introducing hr {
     width: 150px;
     height: 4px;
@@ -1275,6 +1281,11 @@ main .article1_home>div:last-of-type:hover hr {
     border: none;
     margin-top: 20px;
     margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+.article2_réseaux_sociaux .introducing h2:hover+hr {
+    width: 100%;
 }
 
 .article2_réseaux_sociaux .introducing p {
@@ -1315,6 +1326,12 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 15px;
 }
 
+.parent div h3:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+
 /*Mise en forme descriptions*/
 .parent div p {
     font-size: 14px;
@@ -1327,6 +1344,13 @@ main .article1_home>div:last-of-type:hover hr {
 .article2_réseaux_sociaux .parent .logo {
     width: 180px;
     height: 180px;
+    transition: transform 2s ease, filter 1s ease;
+}
+
+.article2_réseaux_sociaux .parent .logo:hover{
+transform: rotate(360deg) scale(1.1);
+filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la forme de l'élément*/
+
 }
 
 /*Mise en forme des boutons "Suivre U2"*/
@@ -1337,6 +1361,13 @@ main .article1_home>div:last-of-type:hover hr {
     text-decoration: none;
     border-radius: 8px;
     padding: 10px 15px;
+    transition: transform 2s eas;
+}
+
+.article2_réseaux_sociaux .parent a:hover {
+    transform: translateY(20px);
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
+
 }
 
 /*Article 3*/
@@ -1371,6 +1402,12 @@ main .article1_home>div:last-of-type:hover hr {
     font-size: 28px;
     font-family: Arial, sans-serif;
     margin: 0;
+    transition: letter-spacing 3s ease;
+}
+
+.article3_réseaux_sociaux h4:hover {
+    color : #B89A75;
+    letter-spacing: 100%;
 }
 
 .article3_réseaux_sociaux h5 {
@@ -1386,16 +1423,23 @@ main .article1_home>div:last-of-type:hover hr {
     color: #E5D2B5
 }
 
- .article3_réseaux_sociaux #official_website {
+.article3_réseaux_sociaux #official_website {
     text-decoration: none;
     background-color: #781C23;
     color: #F2E6D0;
     font-size: 16px;
     padding: 12px 10px;
     border-radius: 12px;
- }
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
 
- #end_slogan{
+.article3_réseaux_sociaux #official_website:hover{
+transform: translateY(-10px);
+box-shadow: 0 7px 0 #B89A75;
+ background-color: #A51F2D;
+}
+
+#end_slogan {
     text-align: center;
     font-size: 20px;
     color: #352019;
@@ -1403,7 +1447,11 @@ main .article1_home>div:last-of-type:hover hr {
     font-weight: bold;
     margin-top: 30px;
     margin-bottom: 0;
- }
+}
+
+#end_slogan:hover {
+    text-shadow: 0 0 100px #641e2b;
+}
 
 
 
@@ -1573,6 +1621,7 @@ main .article1_home>div:last-of-type:hover hr {
 
 
 /*Les membres*/
+
 @media screen and (max-width: 768px) {
 
     /*Adaptation de la photo principale*/
@@ -1657,9 +1706,7 @@ main .article1_home>div:last-of-type:hover hr {
 
 
 
-/********************************************
-    RESPONSIVE DISCOGRAPHIE - TABLETTE
-********************************************/
+/*Discographie*/
 
 @media screen and (max-width: 1024px) {
 
@@ -1747,6 +1794,106 @@ main .article1_home>div:last-of-type:hover hr {
     /*Réduction de la taille du texte des boutons Youtube*/
     .article2_discographie .all_albums a {
         font-size: 14px;
+    }
+}
+
+
+
+/*Réseaux sociaux*/
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    /*Positionnement du bandeau*/
+    .article1_réseaux_sociaux {
+        position: relative;
+    }
+
+    /*Réduction de la hauteur de l'image*/
+    #network {
+        height: 350px;
+    }
+
+    /*Réduction du logo U2*/
+    .article1_réseaux_sociaux .logoU2 {
+        width: 200px;
+    }
+
+    /*Positionnement du logo et du titre*/
+    .article1_réseaux_sociaux div {
+        right: 20px;
+        top: 100px;
+    }
+
+    /*Réduction du titre*/
+    .article1_réseaux_sociaux div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+    /*Article 2*/
+
+    /*Réduction des espaces intérieurs*/
+    .article2_réseaux_sociaux {
+        padding: 25px;
+    }
+
+    /*Réduction du titre*/
+    .article2_réseaux_sociaux .introducing h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    /*Réduction des marges du texte*/
+    .article2_réseaux_sociaux .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    /*Disposition des réseaux sociaux sur deux colonnes*/
+    .article2_réseaux_sociaux .parent {
+        grid-template-columns: repeat(2, 180px);
+        justify-content: center;
+        gap: 50px;
+    }
+
+    /*Centrage des descriptions*/
+    .article2_réseaux_sociaux .parent div p {
+        text-align: center;
+    }
+
+    /*Article 3*/
+
+    /*Réduction des espaces du bloc du site officiel*/
+    .article3_réseaux_sociaux {
+        margin-top: 60px;
+        padding: 20px;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .article3_réseaux_sociaux #access {
+        font-size: 16px;
+    }
+
+    .article3_réseaux_sociaux h4 {
+        font-size: 26px;
+    }
+
+    .article3_réseaux_sociaux h5 {
+        font-size: 18px;
+    }
+
+    .article3_réseaux_sociaux p {
+        font-size: 16px;
+    }
+
+    /*Réduction de la phrase de fin*/
+    #end_slogan {
+        font-size: 18px;
     }
 }
 
@@ -1958,6 +2105,7 @@ main .article1_home>div:last-of-type:hover hr {
 
 
 /*Les membres*/
+
 @media screen and (max-width: 768px) {
 
     /*Adaptation de la photo principale*/
@@ -2042,9 +2190,7 @@ main .article1_home>div:last-of-type:hover hr {
 
 
 
-/********************************************
-    RESPONSIVE DISCOGRAPHIE - TELEPHONE
-********************************************/
+/*Discographie*/
 
 @media screen and (max-width: 768px) {
 
@@ -2132,5 +2278,146 @@ main .article1_home>div:last-of-type:hover hr {
     .article2_discographie .all_albums a {
         font-size: 14px;
         padding: 8px 10px;
+    }
+}
+
+
+
+/*Réseaux sociaux*/
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    /*Réduction de la hauteur de l'image*/
+    #network {
+        height: 250px;
+        object-position: left center;
+    }
+
+    /*Réduction du logo U2*/
+    .article1_réseaux_sociaux .logoU2 {
+        width: 120px;
+    }
+
+    /*Positionnement du logo et du titre*/
+    .article1_réseaux_sociaux div {
+        right: 15px;
+        top: 80px;
+    }
+
+    /*Réduction du titre*/
+    .article1_réseaux_sociaux div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Article 2*/
+
+    /*Réduction des espaces intérieurs*/
+    .article2_réseaux_sociaux {
+        padding: 20px 15px;
+    }
+
+    /*Réduction du titre*/
+    .article2_réseaux_sociaux .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    /*Réduction de la barre rouge*/
+    .article2_réseaux_sociaux .introducing hr {
+        width: 120px;
+        height: 3px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+
+    /*Réduction du texte et suppression des marges latérales*/
+    .article2_réseaux_sociaux .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /*Disposition des réseaux sociaux sur deux colonnes*/
+    .article2_réseaux_sociaux .parent {
+        grid-template-columns: repeat(2, minmax(0, 150px));
+        justify-content: center;
+        gap: 30px 15px;
+    }
+
+    /*Réduction des disques*/
+    .article2_réseaux_sociaux .parent .logo {
+        width: 120px;
+        height: 120px;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    /*Réduction des noms des réseaux sociaux*/
+    .article2_réseaux_sociaux .parent div h3 {
+        font-size: 18px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    /*Réduction des descriptions*/
+    .article2_réseaux_sociaux .parent div p {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /*Réduction des boutons*/
+    .article2_réseaux_sociaux .parent a {
+        font-size: 13px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /*Article 3*/
+
+    /*Réduction des espaces du bloc du site officiel*/
+    .article3_réseaux_sociaux {
+        margin-top: 40px;
+        padding: 20px 15px;
+        gap: 20px;
+        border-radius: 15px;
+    }
+
+    /*Réduction du texte accès officiel*/
+    .article3_réseaux_sociaux #access {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    /*Réduction du titre U2.COM*/
+    .article3_réseaux_sociaux h4 {
+        font-size: 24px;
+    }
+
+    /*Réduction du sous-titre*/
+    .article3_réseaux_sociaux h5 {
+        font-size: 16px;
+    }
+
+    /*Réduction du texte de présentation*/
+    .article3_réseaux_sociaux p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    /*Réduction du bouton du site officiel*/
+    .article3_réseaux_sociaux #official_website {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    /*Réduction de la phrase de fin*/
+    #end_slogan {
+        font-size: 16px;
+        margin-top: 25px;
     }
 }

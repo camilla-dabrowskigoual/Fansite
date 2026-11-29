@@ -1164,9 +1164,102 @@ display: block;
 
 
 
+/********************************************
+                RESEAUX SOCIAUX
+********************************************/
+
+/*Article 1*/
+
+/*Mise en forme image réseaux sociaux haut de page*/
+#network {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    /*Considère l'image comme un bloc et non pas comme un texte et retire l'espace en bas de l'image*/
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#network:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise "figure" qui contient l'image du disque*/
+#figure_U2_network {
+    overflow: hidden;
+    /*Evite que les bords de l'image grandissent, seulement l'intérieur de l'image se modifie lors du survol*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_réseaux_sociaux .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le texte "Réseaux sociaux"*/
+.article1_réseaux_sociaux div {
+    position: absolute;
+    /*Permet de positionner un élément à un endroit précis sans tenir compte des autres éléments : permet ici de positionner le texte et le logo U2 sur l'image*/
+    right: 30px;
+    top: 215px;
+}
+
+/*Mise en forme du mot "Réseaux sociaux" sous le logo U2*/
+.article1_réseaux_sociaux div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    /*Permet de centrer horizontalement le mot dans son bloc*/
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation quand on survole le mot "Réseaux sociaux"*/
+.article1_réseaux_sociaux div h1:hover {
+    animation: balancement 0.8s ease infinite;
+    /* balancement indique le nom de l'animation qui se fait en 0.8s et se répète indéfiniment tant qu'on survole le mot "Réseaux sociaux"*/
+}
 
 
+/*Article 2*/
 
+/*Mise en page du 2ème article*/
+.article2_réseaux_sociaux {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*GRID*/
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+    
+.div3 {
+    grid-row-start: 2;
+}
+
+.div4 {
+    grid-row-start: 2;
+}
+
+.article2_réseaux_sociaux .parent .logo{
+    width: 180px;
+    height: 180px;
+}
+        
 
 
 

@@ -936,7 +936,7 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 0;
 }
 
-.article2_discographie>div:first-of-type p{
+.article2_discographie .introducing p{
     color: #352019;
     font-family: Arial, sans-serif;
     font-size: 18px;
@@ -959,7 +959,146 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 0;
 }
 
-.article2_discographie
+
+.article2_discographie nav {
+    align-items: center;
+    justify-content: center;
+    gap : 30px;
+    display: flex;
+}
+
+.article2_discographie nav a{
+    text-decoration: none;
+    font-family: 20px;
+    background-color: #B89A75;
+    border: 1px solid #806044;;
+    padding: 20px 15px;
+    color: #352019;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 3px 4px 8px rgba(53, 32, 25, 0.5);
+}
+
+.article2_discographie nav a:hover{
+    background-color: #781C23;
+    color:#F2E6D0;
+}
+
+.article2_discographie .all_albums>div>div>div{
+background-color: #354C60;
+padding: 12px;
+border-radius: 10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+border: 1px solid #806044;
+box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
+}
+
+.article2_discographie .all_albums>div>div>div a{
+text-decoration: none;
+background-color: #781C23;
+color:#F2E6D0;
+font-family: Arial, sans-serif;
+font-family: Arial, sans-serif;
+text-align: center;
+border-radius: 8px;
+padding: 8px 10px;
+width: 100%;
+margin-top: auto;
+box-sizing: border-box;
+}
+
+.article2_discographie .all_albums h3{
+color : #781C23;
+font-family: Arial, sans-serif;
+font-size: 22px;
+font-weight: 600;
+text-align: center;
+margin-top: 40px;
+}
+
+.article2_discographie .choice{
+    color : #352019;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-family: 22px;
+}
+
+.article2_discographie .album_number{
+    color : #352019;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    text-align: center;
+    font-family: 22px;
+}
+
+.article2_discographie .years_1980_album{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 150px;
+    row-gap: 30px; /*Espace entre les 2 lignes de la grid*/
+}
+
+.article2_discographie .years_1990_album{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+.article2_discographie .years_2000_album{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+.article2_discographie .years_2010_album{
+    display: grid;
+    grid-template-columns: repeat(2, 275px);
+    justify-content: center;
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+.article2_discographie .years_2020_album{
+    display: grid;
+    grid-template-columns: repeat(2, 275px);
+    justify-content: center;
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+.article2_discographie .all_albums>div {
+    display: flex;
+    flex-direction: column;
+    align-items:center ;
+    justify-content: center;
+}
+    
+.article2_discographie .all_albums>div>div p{
+    font-style: italic;
+    letter-spacing: 2px;
+    color: #F2E6D0;
+}
+        
+.article2_discographie .all_albums>div{
+display: none;
+}
+
+.article2_discographie .all_albums>div:target{
+    display: block;
+}
+
+.article2_discographie:not(:has(:target))  #years_1980{
+display: block;
+}
+
+
 
 
 

@@ -1488,6 +1488,7 @@ main .article1_home>div:last-of-type:hover hr {
     width: 100%;
     height: 400px;
     object-fit: cover;
+    object-position: center 25%;
     display: block;
     /*Considère l'image comme un bloc et retire l'espace en bas de l'image*/
     transition: transform 3s ease;

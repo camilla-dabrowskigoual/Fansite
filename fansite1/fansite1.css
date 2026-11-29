@@ -1472,6 +1472,386 @@ main .article1_home>div:last-of-type:hover hr {
 
 
 
+/*Galerie*/
+
+/*Article 1*/
+
+/*Positionnement du bandeau haut de page*/
+.article1_galerie {
+    position: relative;
+}
+
+/*Mise en forme de l'image haut de page*/
+.article1_galerie #network {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+.article1_galerie #network:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise figure qui contient l'image*/
+#figure_U2_galerie {
+    overflow: hidden;
+    /*Empêche l'image de dépasser de la figure lors de son agrandissement*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_galerie .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le titre "Galerie"*/
+.article1_galerie div {
+    position: absolute;
+    right: 30px;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Mise en forme du titre "Galerie" sous le logo U2*/
+.article1_galerie div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation au survol du titre "Galerie"*/
+.article1_galerie div h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+
+/*Mise en place de la texture claire sur la page Galerie*/
+main section:has(> .article1_galerie) {
+    background-image: url(images/texture\ claire.png);
+}
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_galerie {
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction*/
+.article2_galerie .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centrage vertical des éléments*/
+    align-items: center;
+    /*Centrage horizontal des éléments*/
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article2_galerie .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article2_galerie .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre rouge*/
+.article2_galerie .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rouge au survol du titre h2*/
+.article2_galerie .introducing h2:hover + hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe du bloc d'introduction*/
+.article2_galerie .introducing p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #352019;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+
+/*GRID*/
+
+/*Disposition des photographies sur trois colonnes*/
+.article2_galerie .all_photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/*Mise en forme des cadres contenant les photographies*/
+.article2_galerie .all_photos figure {
+    background-color: #F2E6D0;
+    border: 2px solid #B89A75;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 0;
+    min-width: 0;
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.5);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/*Inclinaison et agrandissement des cadres au survol*/
+.article2_galerie .all_photos figure:hover {
+    transform: rotate(-3deg) scale(1.03);
+    box-shadow: 5px 12px 20px rgba(36, 28, 23, 0.8);
+}
+
+/*Inclinaison inverse des cadres pairs au survol*/
+.article2_galerie .all_photos figure:nth-child(even):hover {
+    transform: rotate(3deg) scale(1.03);
+}
+
+/*Mise en forme des liens contenant les photographies*/
+.article2_galerie .all_photos a {
+    display: block;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+/*Mise en forme des photographies*/
+.article2_galerie .all_photos img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    filter: sepia(25%);
+    transition: transform 2s ease, filter 1s ease;
+}
+
+/*Agrandissement des photographies et suppression de l'effet sépia au survol*/
+.article2_galerie .all_photos img:hover {
+    transform: scale(1.15);
+    filter: sepia(0%);
+}
+
+/*Mise en forme du bloc contenant la légende de la photographie*/
+.article2_galerie .all_photos figcaption {
+    text-align: center;
+    padding: 10px;
+}
+
+/*Mise en forme du titre de chaque photographie*/
+.article2_galerie .all_photos h3 {
+    color: #781C23;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/*Effets au survol du titre de chaque photographie*/
+.article2_galerie .all_photos h3:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Mise en forme des descriptions des photographies*/
+.article2_galerie .all_photos p {
+    color: #352019;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+
+/*Article 3*/
+
+/*Mise en forme de l'article consacré aux vidéos*/
+.article3_galerie {
+    background-color: #241C17;
+    border: 2px solid #B89A75;
+    border-radius: 20px;
+    margin: 50px 30px 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/*Mise en page des éléments du bloc d'introduction*/
+.article3_galerie .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article3_galerie .introducing h2 {
+    color: #F2E6D0;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article3_galerie .introducing h2:hover {
+    color: #B89A75;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre dorée*/
+.article3_galerie .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #B89A75;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre dorée au survol du titre h2*/
+.article3_galerie .introducing h2:hover + hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe du bloc d'introduction*/
+.article3_galerie .introducing p {
+    color: #E5D2B5;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+
+/*GRID*/
+
+/*Disposition des vidéos sur deux colonnes*/
+.article3_galerie .all_videos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/*Mise en forme des blocs contenant les vidéos*/
+.article3_galerie .all_videos div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+/*Mise en forme des lecteurs vidéo*/
+.article3_galerie .all_videos iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    /*Permet de conserver les proportions de la vidéo*/
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #B89A75;
+}
+
+/*Mise en forme du titre de chaque vidéo*/
+.article3_galerie .all_videos h3 {
+    color: #F2E6D0;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/*Effets au survol du titre de chaque vidéo*/
+.article3_galerie .all_videos h3:hover {
+    color: #B89A75;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Mise en forme des descriptions des vidéos*/
+.article3_galerie .all_videos p {
+    color: #E5D2B5;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 0;
+}
+
+/*Mise en forme du lien vers la chaîne YouTube officielle sous forme de bouton*/
+.article3_galerie #youtube_channel {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+/*Effets au survol du bouton*/
+.article3_galerie #youtube_channel:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 7px 0 #B89A75;
+    background-color: #A51F2D;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+#end_slogan_galerie {
+    text-align: center;
+    font-size: 20px;
+    color: #352019;
+    font-style: italic;
+    font-weight: bold;
+    padding: 40px 15px 30px;
+    margin: 0;
+}
+
+/*Effets au survol de la dernière phrase en bas de page*/
+#end_slogan_galerie:hover {
+    text-shadow: 0 0 15px #641e2b;
+}
+
+
+
 
 
 
@@ -1914,6 +2294,91 @@ main .article1_home>div:last-of-type:hover hr {
     }
 }
 
+
+
+/*Galerie*/
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    #network {
+        height: 350px;
+    }
+
+    .article1_galerie #network {
+        height: 350px;
+    }
+
+    .article1_galerie .logoU2 {
+        width: 200px;
+    }
+
+    .article1_galerie div {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .article1_galerie div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+    /*Article 2*/
+
+    .article2_galerie {
+        padding: 25px;
+    }
+
+    .article2_galerie .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article2_galerie .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    /*Disposition des photographies sur deux colonnes*/
+    .article2_galerie .all_photos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    /*Réduction de la hauteur des photographies*/
+    .article2_galerie .all_photos img {
+        height: 200px;
+    }
+
+    /*Article 3*/
+
+    .article3_galerie {
+        margin: 40px 25px 0;
+        padding: 20px;
+    }
+
+    .article3_galerie .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article3_galerie .introducing p {
+        font-size: 16px;
+    }
+
+    .article3_galerie .all_videos {
+        gap: 20px;
+    }
+
+    .article3_galerie .all_videos h3 {
+        font-size: 18px;
+    }
+
+    #end_slogan_galerie {
+        font-size: 18px;
+    }
+}
 
 
 /********************************************
@@ -2436,5 +2901,136 @@ main .article1_home>div:last-of-type:hover hr {
     #end_slogan {
         font-size: 16px;
         margin-top: 25px;
+    }
+}
+
+
+
+/*Galerie*/
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    .article1_galerie #network {
+        height: 250px;
+    }
+
+    .article1_galerie .logoU2 {
+        width: 120px;
+    }
+
+    .article1_galerie div {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .article1_galerie div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Article 2*/
+
+    .article2_galerie {
+        padding: 20px 15px;
+    }
+
+    .article2_galerie .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article2_galerie .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article2_galerie .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    /*Réduction des espaces entre les photographies*/
+    .article2_galerie .all_photos {
+        gap: 15px;
+    }
+
+    .article2_galerie .all_photos figure {
+        padding: 5px;
+    }
+
+    .article2_galerie .all_photos img {
+        height: 150px;
+    }
+
+    .article2_galerie .all_photos h3 {
+        font-size: 16px;
+    }
+
+    .article2_galerie .all_photos p {
+        font-size: 13px;
+    }
+
+    /*Article 3*/
+
+    .article3_galerie {
+        margin: 30px 15px 0;
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+
+    .article3_galerie .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article3_galerie .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article3_galerie .introducing p {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    /*Disposition des vidéos sur une colonne*/
+    .article3_galerie .all_videos {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .article3_galerie .all_videos h3 {
+        font-size: 18px;
+    }
+
+    .article3_galerie #youtube_channel {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #end_slogan_galerie {
+        font-size: 16px;
+        padding: 30px 15px;
+    }
+}
+
+
+/*Petits téléphones*/
+
+@media screen and (max-width: 480px) {
+
+    /*Disposition des photographies sur une colonne*/
+    .article2_galerie .all_photos {
+        grid-template-columns: 1fr;
+    }
+
+    .article2_galerie .all_photos img {
+        height: 230px;
     }
 }

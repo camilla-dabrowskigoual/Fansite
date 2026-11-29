@@ -914,7 +914,13 @@ main .article1_home>div:last-of-type:hover hr {
     height: 250px;
     object-fit: cover;
     border-radius: 5px;
+    transition: transform 0.8s ease, box-shadow 0.8s ease;
 }
+
+.article2_discographie .all_albums img:hover {
+    transform: perspective(600px) rotateY(20deg) scale(1.08);
+}
+
 
 .article2_discographie h2 {
     font-family: Arial, sans-serif;
@@ -923,6 +929,11 @@ main .article1_home>div:last-of-type:hover hr {
     color: #352019;
     text-align: center;
     margin-bottom: 18px;
+}
+
+.article2_discographie h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
 }
 
 .article2_discographie .red_bar{
@@ -934,7 +945,18 @@ main .article1_home>div:last-of-type:hover hr {
     height: 3px;
     margin-top: 0;
     margin-bottom: 0;
+    transition: width 2s ease;
 }
+
+.article2_discographie h2:hover + .red_bar {
+    width: 100%;
+}
+
+.article2_discographie h2:hover ~ .grey_bar {
+    width: 0px;
+}
+
+
 
 .article2_discographie .introducing p{
     color: #352019;
@@ -952,11 +974,12 @@ main .article1_home>div:last-of-type:hover hr {
     content: "";
     border: none;
     border-top: 2px dashed #585454; /*dashed permet d'avoir une ligne discontinue*/
-    width: cover;
+    width: 100%;
     display: block;
     height: 2px;
     margin-top: 0;
     margin-bottom: 0;
+    transition: width 5s ease;
 }
 
 
@@ -977,11 +1000,14 @@ main .article1_home>div:last-of-type:hover hr {
     font-weight: bold;
     border-radius: 5px;
     box-shadow: 3px 4px 8px rgba(53, 32, 25, 0.5);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 
 .article2_discographie nav a:hover{
     background-color: #781C23;
     color:#F2E6D0;
+    transform: translateY(-7px);
+    box-shadow: 0 15px 0 #806044;
 }
 
 .article2_discographie .all_albums>div>div>div{
@@ -996,7 +1022,7 @@ border: 1px solid #806044;
 box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
 }
 
-.article2_discographie .all_albums>div>div>div a{
+.article2_discographie .all_albums a{
 text-decoration: none;
 background-color: #781C23;
 color:#F2E6D0;
@@ -1008,15 +1034,35 @@ padding: 8px 10px;
 width: 100%;
 margin-top: auto;
 box-sizing: border-box;
+transition: transform 0.5s ease, filter 0.5s ease;
 }
 
-.article2_discographie .all_albums h3{
+.article2_discographie .all_albums a:hover {
+    transform: scale(1.15);
+    filter: brightness(120%);
+}
+
+/*Effet quand on appuie sur les liens Youtube*/
+.article2_discographie .all_albums a:active {
+transform: scale(0.90);
+}
+
+
+.article2_discographie h3{
 color : #781C23;
 font-family: Arial, sans-serif;
 font-size: 22px;
 font-weight: 600;
 text-align: center;
 margin-top: 40px;
+transition: scale 0.3s ease;
+}
+
+.article2_discographie h3:hover  {
+ color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    scale: 1.1;
+
 }
 
 .article2_discographie .choice{
@@ -1352,6 +1398,101 @@ display: block;
 
 
 /********************************************
+    RESPONSIVE DISCOGRAPHIE - TABLETTE
+********************************************/
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    /*Positionnement du logo et du titre par rapport à l'article*/
+    .article1_discographie {
+        position: relative;
+    }
+
+    /*Réduction de la hauteur de l'image du disque*/
+    #disk {
+        height: 350px;
+    }
+
+    /*Réduction de la taille du logo U2*/
+    .article1_discographie .logoU2 {
+        width: 200px;
+    }
+
+    /*Repositionnement du logo et du titre*/
+    .article1_discographie div {
+        right: 20px;
+        top: 100px;
+    }
+
+    /*Réduction de la taille du titre Discographie*/
+    .article1_discographie div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+
+    /*Article 2*/
+
+    /*Réduction des marges intérieures de l'article*/
+    .article2_discographie {
+        padding: 25px;
+    }
+
+    /*Réduction de la taille des titres h2*/
+    .article2_discographie h2 {
+        font-size: 30px;
+    }
+
+    /*Adaptation du paragraphe d'introduction*/
+    .article2_discographie .introducing p {
+        margin-left: 30px;
+        margin-right: 30px;
+        font-size: 16px;
+    }
+
+    /*Adaptation de la disposition des boutons des années*/
+    .article2_discographie nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /*Réduction de la taille des boutons des années*/
+    .article2_discographie nav a {
+        padding: 12px 15px;
+        font-size: 16px;
+    }
+
+    /*Affichage des albums sur deux colonnes*/
+    .article2_discographie .years_1980_album,
+    .article2_discographie .years_1990_album,
+    .article2_discographie .years_2000_album,
+    .article2_discographie .years_2010_album,
+    .article2_discographie .years_2020_album {
+        grid-template-columns: repeat(2, minmax(0, 275px));
+        grid-template-rows: none;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /*Adaptation de la taille des pochettes des albums*/
+    .article2_discographie .all_albums img {
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    /*Réduction de la taille du texte des boutons Youtube*/
+    .article2_discographie .all_albums a {
+        font-size: 14px;
+    }
+}
+
+
+
+/********************************************
             RESPONSIVE TELEPHONE
 ********************************************/
 
@@ -1636,5 +1777,100 @@ display: block;
     .article2_membres .button {
         font-size: 14px;
         padding: 10px 15px;
+    }
+}
+
+
+
+/********************************************
+    RESPONSIVE DISCOGRAPHIE - TELEPHONE
+********************************************/
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    /*Réduction de la hauteur de l'image du disque*/
+    #disk {
+        height: 250px;
+    }
+
+    /*Réduction de la taille du logo U2*/
+    .article1_discographie .logoU2 {
+        width: 120px;
+    }
+
+    /*Repositionnement du logo et du titre*/
+    .article1_discographie div {
+        right: 15px;
+        top: 80px;
+    }
+
+    /*Réduction de la taille du titre Discographie*/
+    .article1_discographie div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+
+    /*Article 2*/
+
+    /*Réduction des marges intérieures de l'article*/
+    .article2_discographie {
+        padding: 20px 15px;
+    }
+
+    /*Réduction de la taille des titres h2*/
+    .article2_discographie h2 {
+        font-size: 26px;
+    }
+
+    /*Réduction de la largeur de la barre rouge*/
+    .article2_discographie .red_bar {
+        width: 120px;
+    }
+
+    /*Adaptation du paragraphe d'introduction*/
+    .article2_discographie .introducing p {
+        margin-left: 0;
+        margin-right: 0;
+        font-size: 15px;
+    }
+
+    /*Réduction de l'espace entre les boutons des années*/
+    .article2_discographie nav {
+        gap: 10px;
+    }
+
+    /*Réduction de la taille des boutons des années*/
+    .article2_discographie nav a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    /*Réduction de la taille des titres h3*/
+    .article2_discographie h3 {
+        font-size: 20px;
+        margin-top: 30px;
+    }
+
+    /*Affichage des albums sur une seule colonne*/
+    .article2_discographie .years_1980_album,
+    .article2_discographie .years_1990_album,
+    .article2_discographie .years_2000_album,
+    .article2_discographie .years_2010_album,
+    .article2_discographie .years_2020_album {
+        grid-template-columns: minmax(0, 275px);
+        grid-template-rows: none;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /*Adaptation de la taille des boutons Youtube*/
+    .article2_discographie .all_albums a {
+        font-size: 14px;
+        padding: 8px 10px;
     }
 }

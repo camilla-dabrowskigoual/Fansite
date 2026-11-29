@@ -259,7 +259,7 @@ main .article1_home>div:last-of-type p {
 .article1_home .logoU2 {
     height: 130px;
     width: auto;
-    filter: drop-shadow(0 0 8px #241C17)
+    filter: drop-shadow(0 0 8px #241C17);
 }
 
 /*Mise en forme du lien "Découvrez le groupe" sous forme de bouton*/
@@ -868,7 +868,7 @@ main .article1_home>div:last-of-type:hover hr {
 .article1_discographie .logoU2 {
     height: auto;
     width: 300px;
-    filter: drop-shadow(0 0 8px #241C17)
+    filter: drop-shadow(0 0 8px #241C17);
 }
 
 /*Mise en forme du bloc contenant le logo U2 et le texte "Discographie"*/
@@ -896,7 +896,7 @@ main .article1_home>div:last-of-type:hover hr {
 /*Animation quand on survole le mot "Discographie"*/
 .article1_discographie div h1:hover {
     animation: balancement 0.8s ease infinite;
-    /* balancement indique le nom de l'animation qui se fait en 0.8s et se répète indéfiniment tant qu'on survole le mot "Biographie"*/
+    /* balancement indique le nom de l'animation qui se fait en 0.8s et se répète indéfiniment tant qu'on survole le mot "Discographie"*/
 }
 
 
@@ -914,14 +914,15 @@ main .article1_home>div:last-of-type:hover hr {
     height: 250px;
     object-fit: cover;
     border-radius: 5px;
-    transition: transform 0.8s ease, box-shadow 0.8s ease;
+    transition: transform 0.8s ease;
 }
 
+/*Effets quand on survole les images des albums*/
 .article2_discographie .all_albums img:hover {
     transform: perspective(600px) rotateY(20deg) scale(1.08);
-}
+} /*perspective permet de donner un effet de profondeur à l'image*/
 
-
+/*Mise en forme du titre h2*/
 .article2_discographie h2 {
     font-family: Arial, sans-serif;
     font-size: 39px;
@@ -931,13 +932,14 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 18px;
 }
 
+/*Effets au survol du titre h2*/
 .article2_discographie h2:hover {
     color: #A51F2D;
     text-shadow: 0 0 15px #F5C875;
 }
 
+/*Création barre rouge sous h2*/
 .article2_discographie .red_bar{
-    content: "";
     background-color: #781C23;
     border: none;
     width: 200px;
@@ -948,16 +950,29 @@ main .article1_home>div:last-of-type:hover hr {
     transition: width 2s ease;
 }
 
+/*Création barre grise sous le texte*/
+.article2_discographie .grey_bar{
+    border: none;
+    border-top: 2px dashed #585454; /*dashed permet d'avoir une ligne discontinue*/
+    width: 100%;
+    display: block;
+    height: 2px;
+    margin-top: 0;
+    margin-bottom: 0;
+    transition: width 5s ease;
+}
+
+/*Agrandissement de la largeur de la barre rouge au survol de h2*/
 .article2_discographie h2:hover + .red_bar {
     width: 100%;
-}
+} /* "+" sélectionne uniquement l'élément situé directement après*/
 
+/*Réduction de la largeur de la barre grise au survol de h2*/
 .article2_discographie h2:hover ~ .grey_bar {
     width: 0px;
-}
+} /* "~" sélectionne les éléments situés après, même si d'autres éléments se trouvent entre eux*/
 
-
-
+/*Mise en forme du texte entre la barre rouge et la barre grise*/
 .article2_discographie .introducing p{
     color: #352019;
     font-family: Arial, sans-serif;
@@ -970,31 +985,21 @@ main .article1_home>div:last-of-type:hover hr {
     margin-top: 20px;
 }
 
-.article2_discographie .grey_bar{
-    content: "";
-    border: none;
-    border-top: 2px dashed #585454; /*dashed permet d'avoir une ligne discontinue*/
-    width: 100%;
-    display: block;
-    height: 2px;
-    margin-top: 0;
-    margin-bottom: 0;
-    transition: width 5s ease;
-}
-
-
+/*Disposition des boutons du choix des années*/
 .article2_discographie nav {
     align-items: center;
     justify-content: center;
     gap : 30px;
     display: flex;
+    margin-bottom: 60px;
 }
 
+/*Mise en forme de chaque bouton permettant de sélectionner une année*/
 .article2_discographie nav a{
     text-decoration: none;
-    font-family: 20px;
+    font-size: 20px;
     background-color: #B89A75;
-    border: 1px solid #806044;;
+    border: 1px solid #806044;
     padding: 20px 15px;
     color: #352019;
     font-weight: bold;
@@ -1003,6 +1008,7 @@ main .article1_home>div:last-of-type:hover hr {
     transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 
+/*Effets quand on survole le bouton d'une année*/
 .article2_discographie nav a:hover{
     background-color: #781C23;
     color:#F2E6D0;
@@ -1010,6 +1016,7 @@ main .article1_home>div:last-of-type:hover hr {
     box-shadow: 0 15px 0 #806044;
 }
 
+/*Mise en forme de chaque carte des grids*/
 .article2_discographie .all_albums>div>div>div{
 background-color: #354C60;
 padding: 12px;
@@ -1022,11 +1029,11 @@ border: 1px solid #806044;
 box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
 }
 
+/*Mise en forme des liens "Ecouter sur Youtube" sous forme de bouton*/
 .article2_discographie .all_albums a{
 text-decoration: none;
 background-color: #781C23;
 color:#F2E6D0;
-font-family: Arial, sans-serif;
 font-family: Arial, sans-serif;
 text-align: center;
 border-radius: 8px;
@@ -1037,6 +1044,7 @@ box-sizing: border-box;
 transition: transform 0.5s ease, filter 0.5s ease;
 }
 
+/*Effet quand on survole les liens "Ecouter sur Youtube"*/
 .article2_discographie .all_albums a:hover {
     transform: scale(1.15);
     filter: brightness(120%);
@@ -1047,7 +1055,7 @@ transition: transform 0.5s ease, filter 0.5s ease;
 transform: scale(0.90);
 }
 
-
+/*Mise en forme des titres h3*/
 .article2_discographie h3{
 color : #781C23;
 font-family: Arial, sans-serif;
@@ -1058,29 +1066,34 @@ margin-top: 40px;
 transition: scale 0.3s ease;
 }
 
+/*Effets quand on survole les titres h3*/
 .article2_discographie h3:hover  {
  color: #A51F2D;
     text-shadow: 0 0 15px #F5C875;
     scale: 1.1;
-
 }
 
+/*Mise en forme du texte "Choisissez votre décennie"*/
 .article2_discographie .choice{
     color : #352019;
     font-family: Arial, sans-serif;
     font-weight: bold;
     text-align: center;
-    font-family: 22px;
+    font-size: 22px;
 }
 
+/*Mise en forme des textes indiquant le nombre d'albums réalisés dans chaque année*/
 .article2_discographie .album_number{
     color : #352019;
     font-family: Arial, sans-serif;
     font-style: italic;
     text-align: center;
-    font-family: 22px;
+    font-size: 22px;
 }
 
+/*GRID*/
+
+/*Mise en forme de la grid pour les années 1980*/
 .article2_discographie .years_1980_album{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1089,6 +1102,7 @@ transition: scale 0.3s ease;
     row-gap: 30px; /*Espace entre les 2 lignes de la grid*/
 }
 
+/*Mise en forme de la grid pour les années 1990*/
 .article2_discographie .years_1990_album{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1096,6 +1110,7 @@ transition: scale 0.3s ease;
     gap: 150px;
 }
 
+/*Mise en forme de la grid pour les années 2000*/
 .article2_discographie .years_2000_album{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1103,6 +1118,7 @@ transition: scale 0.3s ease;
     gap: 150px;
 }
 
+/*Mise en forme de la grid pour les années 2010*/
 .article2_discographie .years_2010_album{
     display: grid;
     grid-template-columns: repeat(2, 275px);
@@ -1111,6 +1127,7 @@ transition: scale 0.3s ease;
     gap: 150px;
 }
 
+/*Mise en forme de la grid pour les années 2020*/
 .article2_discographie .years_2020_album{
     display: grid;
     grid-template-columns: repeat(2, 275px);
@@ -1119,30 +1136,31 @@ transition: scale 0.3s ease;
     gap: 150px;
 }
 
-.article2_discographie .all_albums>div {
-    display: flex;
-    flex-direction: column;
-    align-items:center ;
-    justify-content: center;
-}
-    
+/*Mise en forme du texte indiquant l'année de chaque album dans chaque carte des grids*/
 .article2_discographie .all_albums>div>div p{
     font-style: italic;
     letter-spacing: 2px;
     color: #F2E6D0;
 }
+
+/*Affichage des albums en fonction de la décennie sélectionnée*/
         
+/*On masque par défaut les albums de toutes les décennies*/
 .article2_discographie .all_albums>div{
 display: none;
 }
 
+/*On affiche uniquement les albums de la décennie sélectionnée*/
 .article2_discographie .all_albums>div:target{
     display: block;
-}
+} /*:target sélectionne le bloc correspondant au lien cliqué*/
 
+/*Affichage par défaut des albums des années 1980 si aucune décennie n'est sélectionnée*/
 .article2_discographie:not(:has(:target))  #years_1980{
 display: block;
-}
+} 
+/*:has() signifie "contient" : on vérifie si l'article contient un bloc ciblé*/
+/*:not(:has(:target)) signifie qu'aucune année n'est sélectionnée*/
 
 
 

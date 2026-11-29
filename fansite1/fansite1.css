@@ -1248,7 +1248,7 @@ main .article1_home>div:last-of-type:hover hr {
     padding: 30px;
 }
 
-
+/*Mise en page des éléments du bloc d'introduction haut de page*/
 .article2_réseaux_sociaux .introducing {
     display: flex;
     flex-direction: column;
@@ -1259,6 +1259,7 @@ main .article1_home>div:last-of-type:hover hr {
     gap: 0px;
 }
 
+/*Mise en forme du titre h2 loc introduction haut de page*/
 .article2_réseaux_sociaux .introducing h2 {
     color: #352019;
     font-family: Arial, sans-serif;
@@ -1268,12 +1269,14 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 0;
 }
 
+/*Effets au survol du titre h2 haut de page*/
 .article2_réseaux_sociaux .introducing h2:hover {
     color: #A51F2D;
     text-shadow: 0 0 15px #F5C875;
     scale: 1.1;
 }
 
+/*Mise en forme de la barre rouge haut de page*/
 .article2_réseaux_sociaux .introducing hr {
     width: 150px;
     height: 4px;
@@ -1284,10 +1287,12 @@ main .article1_home>div:last-of-type:hover hr {
     transition: width 2s ease;
 }
 
+/*Agrandissement barre rouge au survol d'h2*/
 .article2_réseaux_sociaux .introducing h2:hover+hr {
     width: 100%;
 }
 
+/*Mise en forme du paragraphe bloc introduction haut de page*/
 .article2_réseaux_sociaux .introducing p {
     font-family: Arial, sans-serif;
     font-size: 18px;
@@ -1302,7 +1307,7 @@ main .article1_home>div:last-of-type:hover hr {
 
 /*GRID*/
 
-.parent {
+.article2_réseaux_sociaux .parent {
     display: grid;
     grid-template-columns: repeat(4, 180px);
     justify-content: space-around;
@@ -1310,7 +1315,7 @@ main .article1_home>div:last-of-type:hover hr {
     gap: 50px;
 }
 
-.parent div {
+.article2_réseaux_sociaux .parent div {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1318,7 +1323,7 @@ main .article1_home>div:last-of-type:hover hr {
 }
 
 /*Mise en forme nom du réseau social*/
-.parent div h3 {
+.article2_réseaux_sociaux .parent div h3 {
     color: #781C23;
     font-style: italic;
     font-size: 20px;
@@ -1326,14 +1331,14 @@ main .article1_home>div:last-of-type:hover hr {
     margin-bottom: 15px;
 }
 
-.parent div h3:hover {
+/*Effets au survol du nom du réseau social*/
+.article2_réseaux_sociaux .parent div h3:hover {
     color: #A51F2D;
     text-shadow: 0 0 15px #F5C875;
 }
 
-
 /*Mise en forme descriptions*/
-.parent div p {
+.article2_réseaux_sociaux .parent div p {
     font-size: 14px;
     font-style: italic;
     color: #352019;
@@ -1347,10 +1352,11 @@ main .article1_home>div:last-of-type:hover hr {
     transition: transform 2s ease, filter 1s ease;
 }
 
-.article2_réseaux_sociaux .parent .logo:hover{
-transform: rotate(360deg) scale(1.1);
-filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la forme de l'élément*/
-
+/*Effets au survol des logos de chaque réseau social*/
+.article2_réseaux_sociaux .parent .logo:hover {
+    transform: rotate(360deg) scale(1.1);
+    filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8));
+    /*Ombre qui suit la forme de l'élément*/
 }
 
 /*Mise en forme des boutons "Suivre U2"*/
@@ -1361,9 +1367,10 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
     text-decoration: none;
     border-radius: 8px;
     padding: 10px 15px;
-    transition: transform 2s eas;
+    transition: transform 2s ease;
 }
 
+/*Effets au survol des boutons "Suivre U2"*/
 .article2_réseaux_sociaux .parent a:hover {
     transform: translateY(20px);
     box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
@@ -1372,6 +1379,7 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
 
 /*Article 3*/
 
+/*Mise en forme de l'article 3*/
 .article3_réseaux_sociaux {
     display: flex;
     flex-direction: column;
@@ -1380,13 +1388,14 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
     align-items: center;
     /*Centre horizontalement les éléments*/
     background-color: #241C17;
-    border: #B89A75;
+    border: 2px solid #B89A75;
     border-radius: 20px;
     margin-top: 80px;
     padding: 25px;
     gap: 30px;
 }
 
+/*Mise en forme de la phrase "Accès officiel"*/
 .article3_réseaux_sociaux #access {
     font-size: 18px;
     color: #B89A75;
@@ -1396,6 +1405,7 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
     margin: 0;
 }
 
+/*Mise en forme du titre h4 "U2.COM"*/
 .article3_réseaux_sociaux h4 {
     color: #F2E6D0;
     font-weight: bold;
@@ -1405,11 +1415,13 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
     transition: letter-spacing 3s ease;
 }
 
+/*Effets au survol du titre h4 "U2.COM"*/
 .article3_réseaux_sociaux h4:hover {
-    color : #B89A75;
-    letter-spacing: 100%;
+    color: #B89A75;
+    letter-spacing: 30px;
 }
 
+/*Mise en forme du titre h5 "Au plus près du groupe"*/
 .article3_réseaux_sociaux h5 {
     margin: 0;
     font-size: 20px;
@@ -1417,12 +1429,14 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
     color: #F2E6D0;
 }
 
+/*Mise en forme de la phrase "Retrouvez toutes les annonces officiels et les dernières nouveautés musicales"*/
 .article3_réseaux_sociaux p {
     margin: 0;
     font-size: 18px;
-    color: #E5D2B5
+    color: #E5D2B5;
 }
 
+/*Mise en forme du lien "Visiter le site officiel" sous forme de bouton*/
 .article3_réseaux_sociaux #official_website {
     text-decoration: none;
     background-color: #781C23;
@@ -1433,12 +1447,14 @@ filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8)); /*Ombre qui suit la fo
     transition: transform 0.5s ease, box-shadow 0.3s ease;
 }
 
-.article3_réseaux_sociaux #official_website:hover{
-transform: translateY(-10px);
-box-shadow: 0 7px 0 #B89A75;
- background-color: #A51F2D;
+/*Effets au survol du lien "Visiter le site officiel"*/
+.article3_réseaux_sociaux #official_website:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 7px 0 #B89A75;
+    background-color: #A51F2D;
 }
 
+/*Mise en forme de la dernière phrase en bas de la page*/
 #end_slogan {
     text-align: center;
     font-size: 20px;
@@ -1449,6 +1465,7 @@ box-shadow: 0 7px 0 #B89A75;
     margin-bottom: 0;
 }
 
+/*Effets au survol de la dernière phrase en bas de la page*/
 #end_slogan:hover {
     text-shadow: 0 0 100px #641e2b;
 }

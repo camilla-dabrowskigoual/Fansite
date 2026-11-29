@@ -920,7 +920,9 @@ main .article1_home>div:last-of-type:hover hr {
 /*Effets quand on survole les images des albums*/
 .article2_discographie .all_albums img:hover {
     transform: perspective(600px) rotateY(20deg) scale(1.08);
-} /*perspective permet de donner un effet de profondeur à l'image*/
+}
+
+/*perspective permet de donner un effet de profondeur à l'image*/
 
 /*Mise en forme du titre h2*/
 .article2_discographie h2 {
@@ -939,7 +941,7 @@ main .article1_home>div:last-of-type:hover hr {
 }
 
 /*Création barre rouge sous h2*/
-.article2_discographie .red_bar{
+.article2_discographie .red_bar {
     background-color: #781C23;
     border: none;
     width: 200px;
@@ -951,9 +953,10 @@ main .article1_home>div:last-of-type:hover hr {
 }
 
 /*Création barre grise sous le texte*/
-.article2_discographie .grey_bar{
+.article2_discographie .grey_bar {
     border: none;
-    border-top: 2px dashed #585454; /*dashed permet d'avoir une ligne discontinue*/
+    border-top: 2px dashed #585454;
+    /*dashed permet d'avoir une ligne discontinue*/
     width: 100%;
     display: block;
     height: 2px;
@@ -963,22 +966,26 @@ main .article1_home>div:last-of-type:hover hr {
 }
 
 /*Agrandissement de la largeur de la barre rouge au survol de h2*/
-.article2_discographie h2:hover + .red_bar {
+.article2_discographie h2:hover+.red_bar {
     width: 100%;
-} /* "+" sélectionne uniquement l'élément situé directement après*/
+}
+
+/* "+" sélectionne uniquement l'élément situé directement après*/
 
 /*Réduction de la largeur de la barre grise au survol de h2*/
-.article2_discographie h2:hover ~ .grey_bar {
+.article2_discographie h2:hover~.grey_bar {
     width: 0px;
-} /* "~" sélectionne les éléments situés après, même si d'autres éléments se trouvent entre eux*/
+}
+
+/* "~" sélectionne les éléments situés après, même si d'autres éléments se trouvent entre eux*/
 
 /*Mise en forme du texte entre la barre rouge et la barre grise*/
-.article2_discographie .introducing p{
+.article2_discographie .introducing p {
     color: #352019;
     font-family: Arial, sans-serif;
     font-size: 18px;
     font-style: italic;
-    text-align:center;
+    text-align: center;
     margin-left: 220px;
     margin-right: 220px;
     line-height: 1.4;
@@ -989,13 +996,13 @@ main .article1_home>div:last-of-type:hover hr {
 .article2_discographie nav {
     align-items: center;
     justify-content: center;
-    gap : 30px;
+    gap: 30px;
     display: flex;
     margin-bottom: 60px;
 }
 
 /*Mise en forme de chaque bouton permettant de sélectionner une année*/
-.article2_discographie nav a{
+.article2_discographie nav a {
     text-decoration: none;
     font-size: 20px;
     background-color: #B89A75;
@@ -1009,39 +1016,39 @@ main .article1_home>div:last-of-type:hover hr {
 }
 
 /*Effets quand on survole le bouton d'une année*/
-.article2_discographie nav a:hover{
+.article2_discographie nav a:hover {
     background-color: #781C23;
-    color:#F2E6D0;
+    color: #F2E6D0;
     transform: translateY(-7px);
     box-shadow: 0 15px 0 #806044;
 }
 
 /*Mise en forme de chaque carte des grids*/
-.article2_discographie .all_albums>div>div>div{
-background-color: #354C60;
-padding: 12px;
-border-radius: 10px;
-display: flex;
-flex-direction: column;
-align-items: center;
-justify-content: center;
-border: 1px solid #806044;
-box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
+.article2_discographie .all_albums>div>div>div {
+    background-color: #354C60;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #806044;
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
 }
 
 /*Mise en forme des liens "Ecouter sur Youtube" sous forme de bouton*/
-.article2_discographie .all_albums a{
-text-decoration: none;
-background-color: #781C23;
-color:#F2E6D0;
-font-family: Arial, sans-serif;
-text-align: center;
-border-radius: 8px;
-padding: 8px 10px;
-width: 100%;
-margin-top: auto;
-box-sizing: border-box;
-transition: transform 0.5s ease, filter 0.5s ease;
+.article2_discographie .all_albums a {
+    text-decoration: none;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border-radius: 8px;
+    padding: 8px 10px;
+    width: 100%;
+    margin-top: auto;
+    box-sizing: border-box;
+    transition: transform 0.5s ease, filter 0.5s ease;
 }
 
 /*Effet quand on survole les liens "Ecouter sur Youtube"*/
@@ -1052,30 +1059,30 @@ transition: transform 0.5s ease, filter 0.5s ease;
 
 /*Effet quand on appuie sur les liens Youtube*/
 .article2_discographie .all_albums a:active {
-transform: scale(0.90);
+    transform: scale(0.90);
 }
 
 /*Mise en forme des titres h3*/
-.article2_discographie h3{
-color : #781C23;
-font-family: Arial, sans-serif;
-font-size: 22px;
-font-weight: 600;
-text-align: center;
-margin-top: 40px;
-transition: scale 0.3s ease;
+.article2_discographie h3 {
+    color: #781C23;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 40px;
+    transition: scale 0.3s ease;
 }
 
 /*Effets quand on survole les titres h3*/
-.article2_discographie h3:hover  {
- color: #A51F2D;
+.article2_discographie h3:hover {
+    color: #A51F2D;
     text-shadow: 0 0 15px #F5C875;
     scale: 1.1;
 }
 
 /*Mise en forme du texte "Choisissez votre décennie"*/
-.article2_discographie .choice{
-    color : #352019;
+.article2_discographie .choice {
+    color: #352019;
     font-family: Arial, sans-serif;
     font-weight: bold;
     text-align: center;
@@ -1083,8 +1090,8 @@ transition: scale 0.3s ease;
 }
 
 /*Mise en forme des textes indiquant le nombre d'albums réalisés dans chaque année*/
-.article2_discographie .album_number{
-    color : #352019;
+.article2_discographie .album_number {
+    color: #352019;
     font-family: Arial, sans-serif;
     font-style: italic;
     text-align: center;
@@ -1094,16 +1101,17 @@ transition: scale 0.3s ease;
 /*GRID*/
 
 /*Mise en forme de la grid pour les années 1980*/
-.article2_discographie .years_1980_album{
+.article2_discographie .years_1980_album {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 1fr);
     gap: 150px;
-    row-gap: 30px; /*Espace entre les 2 lignes de la grid*/
+    row-gap: 30px;
+    /*Espace entre les 2 lignes de la grid*/
 }
 
 /*Mise en forme de la grid pour les années 1990*/
-.article2_discographie .years_1990_album{
+.article2_discographie .years_1990_album {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(1, 1fr);
@@ -1111,7 +1119,7 @@ transition: scale 0.3s ease;
 }
 
 /*Mise en forme de la grid pour les années 2000*/
-.article2_discographie .years_2000_album{
+.article2_discographie .years_2000_album {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(1, 1fr);
@@ -1119,7 +1127,7 @@ transition: scale 0.3s ease;
 }
 
 /*Mise en forme de la grid pour les années 2010*/
-.article2_discographie .years_2010_album{
+.article2_discographie .years_2010_album {
     display: grid;
     grid-template-columns: repeat(2, 275px);
     justify-content: center;
@@ -1128,7 +1136,7 @@ transition: scale 0.3s ease;
 }
 
 /*Mise en forme de la grid pour les années 2020*/
-.article2_discographie .years_2020_album{
+.article2_discographie .years_2020_album {
     display: grid;
     grid-template-columns: repeat(2, 275px);
     justify-content: center;
@@ -1137,28 +1145,31 @@ transition: scale 0.3s ease;
 }
 
 /*Mise en forme du texte indiquant l'année de chaque album dans chaque carte des grids*/
-.article2_discographie .all_albums>div>div p{
+.article2_discographie .all_albums>div>div p {
     font-style: italic;
     letter-spacing: 2px;
     color: #F2E6D0;
 }
 
 /*Affichage des albums en fonction de la décennie sélectionnée*/
-        
+
 /*On masque par défaut les albums de toutes les décennies*/
-.article2_discographie .all_albums>div{
-display: none;
+.article2_discographie .all_albums>div {
+    display: none;
 }
 
 /*On affiche uniquement les albums de la décennie sélectionnée*/
-.article2_discographie .all_albums>div:target{
+.article2_discographie .all_albums>div:target {
     display: block;
-} /*:target sélectionne le bloc correspondant au lien cliqué*/
+}
+
+/*:target sélectionne le bloc correspondant au lien cliqué*/
 
 /*Affichage par défaut des albums des années 1980 si aucune décennie n'est sélectionnée*/
-.article2_discographie:not(:has(:target))  #years_1980{
-display: block;
-} 
+.article2_discographie:not(:has(:target)) #years_1980 {
+    display: block;
+}
+
 /*:has() signifie "contient" : on vérifie si l'article contient un bloc ciblé*/
 /*:not(:has(:target)) signifie qu'aucune année n'est sélectionnée*/
 
@@ -1237,29 +1248,167 @@ display: block;
     padding: 30px;
 }
 
-/*GRID*/
 
+.article2_réseaux_sociaux .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centrage vertical des éléments*/
+    align-items: center;
+    /*Centrage horizontal des éléments*/
+    gap: 0px;
+}
+
+.article2_réseaux_sociaux .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 0;
+}
+
+.article2_réseaux_sociaux .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.article2_réseaux_sociaux .introducing p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #352019;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-right: 200px;
+    margin-left: 200px;
+}
+
+/*GRID*/
 
 .parent {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    grid-template-rows: repeat(5, 1fr);
-    gap: 8px;
-}
-    
-.div3 {
-    grid-row-start: 2;
+    grid-template-columns: repeat(4, 180px);
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
 }
 
-.div4 {
-    grid-row-start: 2;
+.parent div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
-.article2_réseaux_sociaux .parent .logo{
+/*Mise en forme nom du réseau social*/
+.parent div h3 {
+    color: #781C23;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/*Mise en forme descriptions*/
+.parent div p {
+    font-size: 14px;
+    font-style: italic;
+    color: #352019;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme des logos de chaque réseau social*/
+.article2_réseaux_sociaux .parent .logo {
     width: 180px;
     height: 180px;
 }
-        
+
+/*Mise en forme des boutons "Suivre U2"*/
+.article2_réseaux_sociaux .parent a {
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+/*Article 3*/
+
+.article3_réseaux_sociaux {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centre verticalement les éléments*/
+    align-items: center;
+    /*Centre horizontalement les éléments*/
+    background-color: #241C17;
+    border: #B89A75;
+    border-radius: 20px;
+    margin-top: 80px;
+    padding: 25px;
+    gap: 30px;
+}
+
+.article3_réseaux_sociaux #access {
+    font-size: 18px;
+    color: #B89A75;
+    letter-spacing: 4px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.article3_réseaux_sociaux h4 {
+    color: #F2E6D0;
+    font-weight: bold;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.article3_réseaux_sociaux h5 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #F2E6D0;
+}
+
+.article3_réseaux_sociaux p {
+    margin: 0;
+    font-size: 18px;
+    color: #E5D2B5
+}
+
+ .article3_réseaux_sociaux #official_website {
+    text-decoration: none;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    padding: 12px 10px;
+    border-radius: 12px;
+ }
+
+ #end_slogan{
+    text-align: center;
+    font-size: 20px;
+    color: #352019;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 0;
+ }
+
+
+
+
+
 
 
 

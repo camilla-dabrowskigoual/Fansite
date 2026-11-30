@@ -154,6 +154,8 @@ main {
     padding-top: 10px;
     padding-right: 0px;
     min-width: 0;
+/*Par défaut avec flexbox on a mid-width: auto". On met "min-width: 0" pour supprimer
+"mid-width : auto" et éviter que le main ne dépasse de l'écran*/
 }
 
 /*Disposition du contenu principal et du menu latéral côte à côté*/

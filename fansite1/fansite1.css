@@ -30,7 +30,6 @@ body {
     flex-direction: column;
 }
 
-
 /*EN-TETE*/
 
 /*Mise en forme de l'en-tête*/
@@ -153,20 +152,18 @@ aside nav a:hover {
 /*Mise en page du contenu principal*/
 main {
     flex: 1;
-    /*Permet que le contenu principal occupe tout l'espace restant à côté du menu latéral*/
     padding-top: 10px;
     padding-right: 0px;
     min-width: 0;
-    /*Par défaut avec flexbox on a mid-width: auto". On met "min-width: 0" pour supprimer
-"mid-width : auto" et éviter que le main ne dépasse de l'écran*/
+    display: flex;
+    flex-direction: column;
 }
 
-/*Disposition du contenu principal et du menu latéral côte à côte*/
+/*Disposition du contenu principal et du menu latéral côte à côté*/
 .conteneur {
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     flex: 1;
-    /*Permet au conteneur d'occuper l'espace restant et de placer le footer en bas de l'écran*/
 }
 
 /*PIED DE PAGE*/
@@ -223,6 +220,25 @@ footer nav a:hover {
 ********************************************/
 
 /*CONTENU PRINCIPAL*/
+
+/*Permet au contenu principal de prendre toute la hauteur disponible*/
+main:has(.article1_home) > section {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/*Permet à l'article d'occuper l'espace restant*/
+.article1_home {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/*Permet au bloc de bienvenue de s'étendre jusqu'au pied de page*/
+main .article1_home > div:last-of-type {
+    flex: 1;
+}
 
 /*Mise en forme de l'image de groupe*/
 main #band {

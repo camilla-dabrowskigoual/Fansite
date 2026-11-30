@@ -2295,7 +2295,7 @@ main section:has(> .article1_galerie) {
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 1px;
-    white-space: nowrap;
+    white-space: nowrap; /*Empêche le texte de revenir automatiquement à la ligne*/
 }
 
 /*Mise en page du bloc contenant le texte défilant*/
@@ -2309,7 +2309,7 @@ main section:has(> .article1_galerie) {
 /*Disposition des deux textes côte à côte*/
 .texte_defilant {
     display: flex;
-    width: max-content;
+    width: max-content; /*Prend toute la largeur nécessaire au contenu sans retour automatique à la ligne/*
     animation: defiler 20s linear infinite;
 }
 

@@ -4406,25 +4406,26 @@ main section:has(> .article1_galerie) {
 
     /*Adaptation du pied de page*/
 
-footer {
-    flex-direction: column;
-    text-align: center;
-    padding: 15px 10px;
-    gap: 15px;
-}
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 10px;
+        gap: 15px;
+    }
 
-footer p {
-    font-size: 11px;
-}
+    footer p {
+        font-size: 11px;
+    }
 
-footer nav {
-    justify-content: center;
-    flex-wrap: wrap;
-}
+    footer nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
-footer nav a {
-    font-size: 11px;
-    padding: 0 8px;
+    footer nav a {
+        font-size: 11px;
+        padding: 0 8px;
+    }
 }
 
 

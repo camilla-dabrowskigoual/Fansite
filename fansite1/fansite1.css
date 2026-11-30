@@ -2546,7 +2546,7 @@ main section:has(> .article1_galerie) {
     object-fit: cover;
     object-position: center;
     display: block;
-    filter: sepia(25%);
+    filter: sepia(80%);
     transition: transform 3s ease;
 }
 

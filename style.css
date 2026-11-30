@@ -1317,10 +1317,6 @@ body {
         gap: 15px;
     }
 
-    .footer_commun .logo {
-        font-size: 20px;
-    }
-
     .footer_commun p {
         font-size: 12px;
     }
@@ -1741,11 +1737,6 @@ body {
         text-align: center;
         padding: 20px 15px;
         gap: 15px;
-    }
-
-    /*Taille du logo*/
-    .footer_commun .logo {
-        font-size: 18px;
     }
 
     /*Taille du paragraphe*/

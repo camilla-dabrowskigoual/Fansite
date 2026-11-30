@@ -154,7 +154,7 @@ main {
     padding-top: 10px;
     padding-right: 0px;
     min-width: 0;
-/*Par défaut avec flexbox on a mid-width: auto". On met "min-width: 0" pour supprimer
+    /*Par défaut avec flexbox on a mid-width: auto". On met "min-width: 0" pour supprimer
 "mid-width : auto" et éviter que le main ne dépasse de l'écran*/
 }
 
@@ -2267,7 +2267,7 @@ main section:has(> .article1_galerie) {
 }
 
 /*Mise en forme du texte fixe U2 NEWS*/
-.bandeau_actualites > p {
+.bandeau_actualites>p {
     background-color: #781C23;
     color: #F2E6D0;
     padding: 8px 12px;
@@ -2372,7 +2372,7 @@ main section:has(> .article1_galerie) {
 }
 
 /*Agrandissement de la barre rouge au survol du titre*/
-.article2_actualites .introducing h2:hover + hr {
+.article2_actualites .introducing h2:hover+hr {
     width: 100%;
 }
 
@@ -2658,7 +2658,7 @@ main section:has(> .article1_galerie) {
 }
 
 /*Agrandissement de la barre rouge au survol du titre*/
-.article2_concerts .introducing h2:hover + hr {
+.article2_concerts .introducing h2:hover+hr {
     width: 100%;
 }
 
@@ -3129,7 +3129,7 @@ main section:has(> .article1_galerie) {
 }
 
 /*Agrandissement de la barre rouge au survol du titre*/
-.article2_contact .introducing h2:hover + hr {
+.article2_contact .introducing h2:hover+hr {
     width: 100%;
 }
 
@@ -3347,6 +3347,25 @@ main section:has(> .article1_galerie) {
         margin-right: 10px;
     }
 
+    header nav a {
+        font-size: 15px;
+    }
+
+
+    footer {
+        padding: 15px;
+    }
+
+    footer p {
+        font-size: 11px;
+    }
+
+    footer nav a {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+
     aside {
         width: 180px;
     }
@@ -3354,6 +3373,7 @@ main section:has(> .article1_galerie) {
     aside nav a {
         font-size: 14px;
     }
+
 
     main {
         min-width: 0;
@@ -3369,6 +3389,7 @@ main section:has(> .article1_galerie) {
         font-size: 14px;
         gap: 10px;
     }
+
 
     .article1_home .logoU2 {
         height: 90px;
@@ -4285,9 +4306,15 @@ main section:has(> .article1_galerie) {
 @media screen and (max-width: 768px) {
 
     /*Adaptation de l'en-tête*/
+
     header {
         flex-direction: column;
-        gap: 20px;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    header .logoRock {
+        width: 160px;
     }
 
     header nav {
@@ -4295,6 +4322,10 @@ main section:has(> .article1_galerie) {
         justify-content: center;
         margin-right: 0;
         gap: 15px;
+    }
+
+    header nav a {
+        font-size: 13px;
     }
 
     /*Disposition verticale du menu et du contenu principal*/
@@ -4374,10 +4405,26 @@ main section:has(> .article1_galerie) {
     }
 
     /*Adaptation du pied de page*/
-    footer {
-        font-size: 12px;
-        text-align: center;
-    }
+
+footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px 10px;
+    gap: 15px;
+}
+
+footer p {
+    font-size: 11px;
+}
+
+footer nav {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+footer nav a {
+    font-size: 11px;
+    padding: 0 8px;
 }
 
 
@@ -5053,7 +5100,7 @@ main section:has(> .article1_galerie) {
 
     /*Adaptation du bandeau de texte défilant*/
 
-    .bandeau_actualites > p {
+    .bandeau_actualites>p {
         font-size: 10px;
         padding: 8px;
     }

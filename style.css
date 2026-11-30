@@ -1403,19 +1403,81 @@ body {
 /* ---------- ABOUT US ---------- */
 
 
+/* ---------- ABOUT US ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    .article1_about {
+        padding: 50px 20px;
+    }
+
+    .article1_about h1 {
+        font-size: 45px;
+    }
+
+    .article1_about .slogan_about {
+        font-size: 20px;
+    }
 
 
+    /*Article 2*/
+
+    .article2_about {
+        padding: 35px 4%;
+    }
+
+    .introducing_about h2 {
+        font-size: 27px;
+    }
+
+    .introducing_about p {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
 
 
+    /*Cartes de présentation*/
+
+    .all_about {
+        gap: 20px;
+    }
+
+    .card_about {
+        flex-direction: column;
+    }
+
+    .card_about figure {
+        width: 100%;
+        height: 300px;
+    }
+
+    .description_about {
+        padding: 20px;
+    }
+
+    .description_about h3 {
+        font-size: 22px;
+    }
+
+    .description_about p {
+        font-size: 15px;
+    }
+
+    .description_about .btn-principal {
+        font-size: 14px;
+    }
 
 
+    /*Dernière phrase en bas de page*/
 
+    #end_slogan_about {
+        font-size: 22px;
+        margin-top: 35px;
+    }
 
-
-
-
-
-
+}
 
 
 
@@ -1645,3 +1707,88 @@ body {
 }
 
 /* ---------- ABOUT US ---------- */
+
+
+/* ---------- ABOUT US ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    .article1_about {
+        padding: 40px 15px;
+    }
+
+    .article1_about h1 {
+        font-size: 35px;
+    }
+
+    .article1_about .slogan_about {
+        font-size: 17px;
+    }
+
+
+    /*Article 2*/
+
+    .article2_about {
+        padding: 25px 15px;
+    }
+
+    .introducing_about h2 {
+        font-size: 23px;
+    }
+
+    .introducing_about hr {
+        width: 80px;
+    }
+
+    .introducing_about p {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+
+    /*Cartes de présentation*/
+
+    /*Disposition verticale des deux cartes*/
+    .all_about {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .card_about figure {
+        height: 300px;
+    }
+
+    .description_about {
+        padding: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .description_about h3 {
+        font-size: 22px;
+    }
+
+    .description_about p {
+        font-size: 14px;
+    }
+
+    .description_about .role_about {
+        font-size: 14px;
+    }
+
+    .description_about .btn-principal {
+        font-size: 14px;
+        padding: 12px 25px;
+    }
+
+
+    /*Dernière phrase en bas de page*/
+
+    #end_slogan_about {
+        font-size: 18px;
+        margin-top: 30px;
+    }
+
+}

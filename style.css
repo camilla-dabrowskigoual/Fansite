@@ -943,10 +943,6 @@ body {
    ========================================= */
 
 
-/* =========================================
-   ABOUT US
-   ========================================= */
-
 /*CONTENU PRINCIPAL*/
 
 /*Article 1*/
@@ -1152,6 +1148,56 @@ body {
 }
 
 
+
+/* ---------- PIED DE PAGE ABOUT US ET CONTACT ---------- */
+
+/*Mise en page du footer*/
+.footer_commun {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a;
+    border-top: 1px solid var(--border-color);
+    padding: 25px 3%;
+    gap: 20px;
+}
+
+/*Mise en forme du paragraphe*/
+.footer_commun p {
+    color: #888888;
+    font-size: 13px;
+    margin: 0;
+}
+
+/*Disposition des liens de navigation*/
+.footer_commun nav {
+    display: flex;
+    align-items: center;
+}
+
+/*Mise en forme des liens de navigation*/
+.footer_commun nav a {
+    color: #f5b4b4;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 0 12px;
+    border-right: 1px solid #888888;
+    white-space: nowrap;
+    transition: color 0.5s ease;
+}
+
+/*Suppression de la bordure du dernier lien*/
+.footer_commun nav a:last-child {
+    border-right: none;
+}
+
+/*Effet au survol des liens*/
+.footer_commun nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
 /* =========================================
    9. RESPONSIVE TABLETTE
    ========================================= */
@@ -1292,6 +1338,24 @@ body {
 
 }
 
+/* FOOTER ABOUT US ET CONTACT ---------- */
+
+.footer_commun {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+.footer_commun p {
+    font-size: 12px;
+}
+
+.footer_commun nav a {
+    font-size: 12px;
+    padding: 0 10px;
+}
+
 /* ---------- CONTACT COMMUN ---------- */
 
 @media screen and (max-width: 1024px) {
@@ -1399,8 +1463,6 @@ body {
 
 }
 
-
-/* ---------- ABOUT US ---------- */
 
 
 /* ---------- ABOUT US ---------- */
@@ -1791,4 +1853,23 @@ body {
         margin-top: 30px;
     }
 
+}
+
+/* ---------- FOOTER ABOUT US ET CONTACT ---------- */
+
+.footer_commun {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 10px;
+    gap: 15px;
+}
+
+.footer_commun nav {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer_commun nav a {
+    font-size: 11px;
+    padding: 0 8px;
 }

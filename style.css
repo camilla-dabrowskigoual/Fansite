@@ -76,8 +76,8 @@ body {
     transition: color 0.2s ease;
 }
 
-.nav-links > a:hover,
-.menu-item > a:hover {
+.nav-links>a:hover,
+.menu-item>a:hover {
     color: #ffffff;
 }
 
@@ -243,8 +243,13 @@ body {
     transform: translateY(-50%) scale(1.08);
 }
 
-.gauche { left: 20px; }
-.droite { right: 20px; }
+.gauche {
+    left: 20px;
+}
+
+.droite {
+    right: 20px;
+}
 
 /* Barre inférieure du carrousel (Légende + Points) */
 .hero-footer {
@@ -487,6 +492,7 @@ body {
 .modale-contenu h3 {
     font-size:
 }
+
 .modale-contenu p {
     color: var(--text-main);
     margin-bottom: 25px;
@@ -523,7 +529,7 @@ body {
 }
 
 /* =========================================
-   6. FOOTER & RESPONSIVE MOBILE
+   6. FOOTER
    ========================================= */
 footer {
     background-color: #1a1a1a;
@@ -534,10 +540,682 @@ footer {
     font-size: 0.9rem;
 }
 
-html, body {
+html,
+body {
     overflow-x: hidden;
     width: 100%;
 }
+
+
+/* =========================================
+   7. CONTACT COMMUN
+   ========================================= */
+
+/********************************************
+                CONTACT
+********************************************/
+
+/*Mise en forme générale de la page Contact*/
+.page_contact {
+    margin: 0;
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+    color: #FFFFFF;
+}
+
+
+
+/*EN-TETE*/
+
+/*Mise en page du header*/
+.page_contact .header_contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #161616;
+    border-bottom: 1px solid #333333;
+    padding: 25px 15%;
+}
+
+/*Mise en forme du logo RockLegends*/
+.page_contact .logo_contact {
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+/*Mise en couleur du mot "Legends"*/
+.page_contact .logo_contact span {
+    color: #F48680;
+}
+
+/*Disposition des liens de navigation*/
+.header_contact nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+/*Mise en forme des liens de navigation*/
+.header_contact nav a {
+    color: #EFB2B5;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.5s ease;
+}
+
+/*Changement de couleur des liens au survol*/
+.header_contact nav a:hover {
+    color: #F48680;
+}
+
+
+
+/*MENU DEROULANT DES ARTISTES*/
+
+/*Positionnement du menu déroulant*/
+.menu_artistes_contact {
+    position: relative;
+}
+
+/*Mise en page de la liste des artistes*/
+.liste_artistes_contact {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 150px;
+    background-color: #161616;
+    border-bottom: 3px solid #F48680;
+    z-index: 1;
+}
+
+/*Affichage de la liste des artistes au survol ou à la sélection du menu*/
+.menu_artistes_contact:hover .liste_artistes_contact,
+.menu_artistes_contact:focus-within .liste_artistes_contact {
+    display: flex;
+    flex-direction: column;
+}
+
+/*Mise en forme des liens du menu déroulant*/
+.liste_artistes_contact a {
+    padding: 15px;
+}
+
+/*Changement de couleur du fond au survol*/
+.liste_artistes_contact a:hover {
+    background-color: #773132;
+}
+
+
+
+/*CONTENU PRINCIPAL*/
+
+.page_contact .main_contact {
+    width: 100%;
+    padding: 0;
+}
+
+
+
+/*Article 1*/
+
+/*Mise en page du bandeau haut de page*/
+.page_contact .article1_contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#161616, #382020);
+    border-bottom: 1px solid #493333;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/*Mise en forme du texte "The sound of legends"*/
+.article1_contact .subtitle_contact {
+    color: #F48680;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme du titre principal*/
+.page_contact .article1_contact h1 {
+    color: #F48680;
+    font-size: 55px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme du slogan sous le titre*/
+.article1_contact .slogan_contact {
+    color: #EFB2B5;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    margin: 0;
+}
+
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.page_contact .article2_contact {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction*/
+.page_contact .introducing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Mise en forme du titre du bloc d'introduction*/
+.page_contact .introducing h2 {
+    color: #F48680;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Agrandissement du titre au survol*/
+.page_contact .introducing h2:hover {
+    transform: scale(1.05);
+}
+
+/*Mise en forme de la barre rose*/
+.page_contact .introducing hr {
+    width: 100px;
+    height: 3px;
+    background-color: #F48680;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rose au survol du titre*/
+.page_contact .introducing h2:hover + hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe d'introduction*/
+.page_contact .introducing p {
+    color: #C9BFC0;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+
+
+/*FORMULAIRE DE CONTACT*/
+
+/*Mise en page du formulaire*/
+.page_contact .formulaire_contact {
+    display: flex;
+    flex-direction: column;
+    background-color: #1D1B1B;
+    border: 1px solid #493333;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+/*Mise en forme du titre "Écrivez-nous"*/
+.page_contact .formulaire_contact h2 {
+    color: #F48680;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme du paragraphe sous le titre*/
+.page_contact .formulaire_contact p {
+    color: #BFB1B1;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/*Disposition des champs du nom et du prénom côte à côte*/
+.page_contact .formulaire_contact .identite {
+    display: flex;
+    gap: 20px;
+}
+
+/*Mise en page de chaque bloc contenant un champ de saisie*/
+.page_contact .formulaire_contact .champ {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 25px;
+}
+
+/*Mise en forme des intitulés des champs*/
+.page_contact .formulaire_contact label {
+    color: #EFB2B5;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme des champs de saisie et des listes déroulantes*/
+.page_contact .formulaire_contact input,
+.page_contact .formulaire_contact select,
+.page_contact .formulaire_contact textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #121212;
+    color: #F3E8E8;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    border: 1px solid #594141;
+    border-radius: 6px;
+    padding: 15px;
+    transition: border-color 0.5s ease;
+}
+
+/*Mise en forme du texte indicatif à l'intérieur des champs*/
+.page_contact .formulaire_contact input::placeholder,
+.page_contact .formulaire_contact textarea::placeholder {
+    color: #9E9292;
+}
+
+/*Changement de couleur de la bordure lorsque le champ est sélectionné*/
+.page_contact .formulaire_contact input:focus,
+.page_contact .formulaire_contact select:focus,
+.page_contact .formulaire_contact textarea:focus {
+    border-color: #F48680;
+    outline: 1px solid #F48680;
+}
+
+/*Mise en forme de la zone de saisie du message*/
+.page_contact .formulaire_contact textarea {
+    min-height: 180px;
+    resize: vertical;
+    /*Permet de modifier uniquement la hauteur de la zone de saisie*/
+}
+
+/*Mise en forme du bouton d'envoi du formulaire*/
+.page_contact .button_contact {
+    align-self: center;
+    background-color: #773132;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    padding: 18px 35px;
+    cursor: pointer;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+}
+
+/*Effets au survol du bouton*/
+.page_contact .button_contact:hover {
+    background-color: #A54A4B;
+    transform: scale(1.05);
+}
+
+/*Mise en forme du texte sous le bouton*/
+.page_contact .formulaire_contact .info_formulaire {
+    color: #BFB1B1;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+
+
+/*INFORMATIONS CONCERNANT LE FANSITE*/
+
+/*Mise en forme du paragraphe sous le formulaire*/
+.page_contact .info_contact {
+    color: #AAA0A0;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+.page_contact #end_slogan_contact {
+    color: #F48680;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+
+
+/*PIED DE PAGE*/
+
+/*Mise en page du footer*/
+.page_contact .footer_contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #161616;
+    border-top: 1px solid #493333;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/*Mise en forme du logo dans le footer*/
+.footer_contact .logo_contact {
+    font-size: 20px;
+}
+
+/*Mise en forme du paragraphe du footer*/
+.footer_contact p {
+    color: #BFB1B1;
+    font-size: 13px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+
+   /* =========================================
+   8. ABOUT US
+   ========================================= */
+
+
+/* =========================================
+   9. RESPONSIVE TABLETTE
+   ========================================= */
+
+/* ---------- ACCUEIL COMMUN ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*NAVIGATION*/
+
+    .nav {
+        padding: 15px 4%;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+    }
+
+    .sous-menu {
+        min-width: 180px;
+    }
+
+
+    /*BANNIERE CARROUSEL*/
+
+    .hero {
+        min-height: 65vh;
+        padding: 30px 60px;
+    }
+
+    .hero-contenu {
+        max-width: 650px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .surtitre {
+        font-size: 0.85rem;
+    }
+
+    .sous-titre-script {
+        font-size: 1.1rem;
+    }
+
+    .btn-principal {
+        padding: 10px 24px;
+    }
+
+    .fleche {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .gauche {
+        left: 15px;
+    }
+
+    .droite {
+        right: 15px;
+    }
+
+    .legende-slide {
+        font-size: 0.8rem;
+    }
+
+
+    /*SECTION ARTISTES*/
+
+    .artistes {
+        padding: 60px 4%;
+    }
+
+    .artistes h2 {
+        font-size: 1.9rem;
+    }
+
+    .barre-outils {
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .grille-artistes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .carte-artiste {
+        padding: 25px 20px;
+    }
+
+    .carte-artiste h3 {
+        font-size: 1.4rem;
+    }
+
+    .carte-artiste p {
+        font-size: 0.95rem;
+    }
+
+    .carte-actions {
+        flex-wrap: wrap;
+    }
+
+
+    /*MODALE*/
+
+    .modale-contenu {
+        padding: 30px 25px;
+    }
+
+
+    /*BOUTON RETOUR EN HAUT*/
+
+    .btn-top {
+        bottom: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+    }
+
+
+    /*FOOTER*/
+
+    footer {
+        padding: 20px 4%;
+        font-size: 0.85rem;
+    }
+
+}
+
+/* ---------- CONTACT COMMUN ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    .page_contact .header_contact {
+        padding: 20px 5%;
+    }
+
+    .page_contact .logo_contact {
+        font-size: 22px;
+    }
+
+    .header_contact nav {
+        gap: 20px;
+    }
+
+    .header_contact nav a {
+        font-size: 16px;
+    }
+
+
+    /*Article 1*/
+
+    .page_contact .article1_contact {
+        padding: 50px 20px;
+    }
+
+    .article1_contact .subtitle_contact {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .page_contact .article1_contact h1 {
+        font-size: 45px;
+    }
+
+    .article1_contact .slogan_contact {
+        font-size: 20px;
+    }
+
+
+    /*Article 2*/
+
+    .page_contact .article2_contact {
+        padding: 30px 25px;
+    }
+
+    .page_contact .introducing h2 {
+        font-size: 27px;
+    }
+
+    .page_contact .introducing p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+
+    /*Formulaire de contact*/
+
+    .page_contact .formulaire_contact {
+        padding: 25px;
+    }
+
+    .page_contact .formulaire_contact h2 {
+        font-size: 25px;
+    }
+
+    .page_contact .formulaire_contact .identite {
+        gap: 15px;
+    }
+
+    .page_contact .formulaire_contact .champ {
+        margin-bottom: 20px;
+    }
+
+    .page_contact .formulaire_contact label {
+        font-size: 15px;
+    }
+
+    .page_contact .formulaire_contact input,
+    .page_contact .formulaire_contact select,
+    .page_contact .formulaire_contact textarea {
+        padding: 12px;
+    }
+
+    .page_contact .formulaire_contact textarea {
+        min-height: 160px;
+    }
+
+    .page_contact .button_contact {
+        font-size: 15px;
+        padding: 15px 30px;
+    }
+
+
+    /*Informations concernant le fansite*/
+
+    .page_contact .info_contact {
+        font-size: 13px;
+    }
+
+    .page_contact #end_slogan_contact {
+        font-size: 20px;
+    }
+
+}
+
+
+/* ---------- ABOUT US ---------- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   10. RESPONSIVE TELEPHONE
+   ========================================= */
+
+/* ---------- ACCUEIL COMMUN ---------- */
 
 @media (max-width: 768px) {
     .burger {
@@ -599,6 +1277,162 @@ html, body {
         transform: scale(1.08);
     }
 
-    .gauche { left: 15px; }
-    .droite { right: 15px; }
+    .gauche {
+        left: 15px;
+    }
+
+    .droite {
+        right: 15px;
+    }
 }
+
+/* ---------- CONTACT COMMUN ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*En-tête*/
+
+    .page_contact .header_contact {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 10px;
+    }
+
+    .page_contact .logo_contact {
+        font-size: 22px;
+    }
+
+    .header_contact nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header_contact nav a {
+        font-size: 13px;
+    }
+
+
+    /*Article 1*/
+
+    .page_contact .article1_contact {
+        padding: 40px 15px;
+    }
+
+    .article1_contact .subtitle_contact {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .page_contact .article1_contact h1 {
+        font-size: 35px;
+    }
+
+    .article1_contact .slogan_contact {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+
+    /*Article 2*/
+
+    .page_contact .article2_contact {
+        padding: 25px 15px;
+    }
+
+    .page_contact .introducing h2 {
+        font-size: 23px;
+    }
+
+    .page_contact .introducing hr {
+        width: 80px;
+    }
+
+    .page_contact .introducing p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+
+    /*Formulaire de contact*/
+
+    .page_contact .formulaire_contact {
+        padding: 20px 15px;
+    }
+
+    .page_contact .formulaire_contact h2 {
+        font-size: 22px;
+    }
+
+    .page_contact .formulaire_contact p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /*Disposition verticale des champs du nom et du prénom*/
+    .page_contact .formulaire_contact .identite {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .page_contact .formulaire_contact .champ {
+        margin-bottom: 20px;
+    }
+
+    .page_contact .formulaire_contact label {
+        font-size: 14px;
+    }
+
+    .page_contact .formulaire_contact input,
+    .page_contact .formulaire_contact select,
+    .page_contact .formulaire_contact textarea {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .page_contact .formulaire_contact textarea {
+        min-height: 150px;
+    }
+
+    .page_contact .button_contact {
+        width: 100%;
+        font-size: 14px;
+        padding: 15px 10px;
+    }
+
+    .page_contact .formulaire_contact .info_formulaire {
+        font-size: 11px;
+    }
+
+
+    /*Informations concernant le fansite*/
+
+    .page_contact .info_contact {
+        font-size: 12px;
+        margin-top: 25px;
+    }
+
+    .page_contact #end_slogan_contact {
+        font-size: 17px;
+        margin-top: 25px;
+    }
+
+
+    /*Pied de page*/
+
+    .page_contact .footer_contact {
+        padding: 20px 15px;
+    }
+
+    .footer_contact .logo_contact {
+        font-size: 18px;
+    }
+
+    .footer_contact p {
+        font-size: 11px;
+    }
+
+}
+
+/* ---------- ABOUT US ---------- */

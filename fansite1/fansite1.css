@@ -25,6 +25,9 @@ body {
     background-repeat: repeat;
     color: #E5D2B5;
     font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -158,11 +161,12 @@ main {
 "mid-width : auto" et éviter que le main ne dépasse de l'écran*/
 }
 
-/*Disposition du contenu principal et du menu latéral côte à côté*/
+/*Disposition du contenu principal et du menu latéral côte à côte*/
 .conteneur {
     display: flex;
     align-items: flex-start;
-    /*Permet que le menu latéral et la photo du groupe commencent en haut*/
+    flex: 1;
+    /*Permet au conteneur d'occuper l'espace restant et de placer le footer en bas de l'écran*/
 }
 
 /*PIED DE PAGE*/

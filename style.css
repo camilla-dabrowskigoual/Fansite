@@ -1121,7 +1121,7 @@ body {
 
 
 
-/* ---------- PIED DE PAGE ABOUT US ET CONTACT ---------- */
+/* ---------- PIED DE PAGE COMMUN ---------- */
 
 /*Mise en page du footer*/
 .footer_commun {
@@ -1308,7 +1308,7 @@ body {
         font-size: 0.85rem;
     }
 
-    /* ---------- PIED DE PAGE ABOUT US ET CONTACT ---------- */
+    /* ---------- PIED DE PAGE COMMUN ---------- */
 
     .footer_commun {
         flex-wrap: wrap;

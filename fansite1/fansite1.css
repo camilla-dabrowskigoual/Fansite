@@ -1479,11 +1479,6 @@ main .article1_home>div:last-of-type:hover hr {
 
 /*Article 1*/
 
-/*Positionnement du bandeau haut de page*/
-.article1_galerie {
-    position: relative;
-}
-
 /*Mise en forme de l'image haut de page*/
 #galerie {
     width: 100%;
@@ -1519,7 +1514,7 @@ main .article1_home>div:last-of-type:hover hr {
 .article1_galerie div {
     position: absolute;
     right: 30px;
-    bottom: 25px;
+    top: 215px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1878,11 +1873,6 @@ main section:has(> .article1_galerie) {
 
 /*Article 1*/
 
-/*Positionnement du bandeau haut de page*/
-.article1_fans {
-    position: relative;
-}
-
 /*Mise en forme de l'image haut de page*/
 #fans {
     width: 100%;
@@ -1919,7 +1909,7 @@ main section:has(> .article1_galerie) {
 .article1_fans div {
     position: absolute;
     right: 30px;
-    bottom: 25px;
+    top: 215px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -2167,11 +2157,6 @@ main section:has(> .article1_galerie) {
 
 /*Article 1*/
 
-/*Positionnement du bandeau haut de page*/
-.article1_actualites {
-    position: relative;
-}
-
 /*Mise en forme de l'image haut de page*/
 #actualites {
     width: 100%;
@@ -2207,7 +2192,7 @@ main section:has(> .article1_galerie) {
     position: absolute;
     /*Permet de positionner le logo et le titre directement sur l'image*/
     right: 30px;
-    bottom: 25px;
+    top: 215px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -2534,11 +2519,6 @@ main section:has(> .article1_galerie) {
 
 /*Article 1*/
 
-/*Positionnement du bandeau haut de page*/
-.article1_concerts {
-    position: relative;
-}
-
 /*Mise en forme de l'image haut de page*/
 #concerts {
     width: 100%;
@@ -2574,7 +2554,7 @@ main section:has(> .article1_galerie) {
     position: absolute;
     /*Permet de positionner le logo et le titre directement sur l'image*/
     right: 30px;
-    bottom: 25px;
+    top: 215px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -2780,7 +2760,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*PRESENTATION DES DATES DE CONCERTS*/
+/*Présentation dates concerts*/
 
 /*Disposition des trois dates côte à côte*/
 .all_dates {

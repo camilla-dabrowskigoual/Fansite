@@ -167,16 +167,49 @@ main {
 
 /*PIED DE PAGE*/
 
+/*Mise en page du footer*/
 footer {
-    border-top: #A51F2D 2px solid;
-    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #352019;
+    border-top: 3px solid #781C23;
+    padding: 20px 30px;
+    gap: 20px;
+}
+
+/*Mise en forme du paragraphe*/
+footer p {
+    color: #E5D2B5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/*Disposition des liens de navigation*/
+footer nav {
     display: flex;
     align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    color: #F2E6D0;
-    padding-top: 8px;
-    padding-bottom: 8px;
+}
+
+/*Mise en forme des liens de navigation*/
+footer nav a {
+    color: #E5D2B5;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 0 15px;
+    border-right: 1px solid #B89A75;
+    transition: color 0.5s ease;
+}
+
+/*Suppression de la bordure du dernier lien*/
+footer nav a:last-child {
+    border-right: none;
+}
+
+/*Changement de couleur des liens au survol*/
+footer nav a:hover {
+    color: #F5C875;
+    text-decoration: underline;
 }
 
 

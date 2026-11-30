@@ -944,6 +944,215 @@ body {
 
 
 /* =========================================
+   ABOUT US
+   ========================================= */
+
+/*CONTENU PRINCIPAL*/
+
+/*Article 1*/
+
+/*Mise en page du bandeau haut de page*/
+.article1_about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#161616, #382020);
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/*Mise en forme du titre principal*/
+.article1_about h1 {
+    color: var(--accent);
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme du slogan sous le titre*/
+.article1_about .slogan_about {
+    color: var(--accent);
+    font-family: "Pacifico", cursive;
+    font-size: 23px;
+}
+
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_about {
+    max-width: 1500px;
+    margin: auto;
+    padding: 50px 5%;
+}
+
+/*Mise en page des éléments du bloc d'introduction*/
+.introducing_about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Mise en forme du titre du bloc d'introduction*/
+.introducing_about h2 {
+    color: var(--accent);
+    font-size: 30px;
+    text-align: center;
+    transition: transform 0.5s ease;
+}
+
+/*Agrandissement du titre au survol*/
+.introducing_about h2:hover {
+    transform: scale(1.05);
+}
+
+/*Mise en forme de la barre rose*/
+.introducing_about hr {
+    width: 100px;
+    height: 3px;
+    background-color: var(--accent);
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rose au survol du titre*/
+.introducing_about h2:hover + hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe d'introduction*/
+.introducing_about p {
+    color: var(--text-muted);
+    font-size: 17px;
+    text-align: center;
+    line-height: 1.8;
+    max-width: 800px;
+    margin-bottom: 50px;
+}
+
+
+
+/*CARTES DE PRESENTATION*/
+
+/*Disposition des deux cartes côte à côte*/
+.all_about {
+    display: flex;
+    gap: 30px;
+}
+
+/*Mise en page de chaque carte de présentation*/
+.card_about {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    background-color: var(--bg-card);
+    border: 2px solid var(--accent-dark);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.5s ease, box-shadow 0.5s ease,
+        border-color 0.5s ease;
+}
+
+/*Effets au survol des cartes*/
+.card_about:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 0 20px var(--accent-dark);
+}
+
+/*Mise en page du bloc contenant le portrait*/
+.card_about figure {
+    width: 45%;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+/*Mise en forme des portraits*/
+.card_about img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 2s ease;
+}
+
+/*Agrandissement du portrait au survol*/
+.card_about figure:hover img {
+    transform: scale(1.05);
+}
+
+/*Mise en page du bloc de description*/
+.description_about {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+}
+
+/*Mise en forme des noms*/
+.description_about h3 {
+    color: var(--accent);
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+/*Mise en forme de la barre rose sous les noms*/
+.description_about hr {
+    width: 80px;
+    height: 3px;
+    background-color: var(--accent);
+    border: none;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme des paragraphes*/
+.description_about p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/*Mise en forme du rôle de chaque membre*/
+.description_about .role_about {
+    color: var(--accent);
+    font-size: 15px;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/*Positionnement du bouton GitHub en bas de chaque carte*/
+.description_about .btn-principal {
+    margin-top: auto;
+    text-align: center;
+}
+
+
+
+/*DERNIERE PHRASE EN BAS DE PAGE*/
+
+/*Mise en forme du slogan de fin*/
+#end_slogan_about {
+    color: var(--accent);
+    font-family: "Pacifico", cursive;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
    9. RESPONSIVE TABLETTE
    ========================================= */
 

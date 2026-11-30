@@ -52,7 +52,7 @@ header {
 /*Mise en forme du menu de navigation principal*/
 header nav {
     display: flex;
-    gap: 32px;
+    gap: 50px;
     /*Espace entre les liens de navigation*/
     margin-right: 25px;
     /*Permet d'espacer les liens de navigation avec la droite*/

@@ -3301,7 +3301,7 @@ main section:has(> .article1_galerie) {
             RESPONSIVE TABLETTE
 ********************************************/
 
-/*Accueil U2*/
+/* ---------- ACCUEIL U2 ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3353,7 +3353,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Biographie*/
+/* ---------- BIOGRAPHIE ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3423,7 +3423,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Les membres*/
+/* ---------- LES MEMBRES ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -3509,7 +3509,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Discographie*/
+/* ---------- DISCOGRAPHIE ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3602,7 +3602,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Réseaux sociaux*/
+/* ---------- RESEAUX SOCIAUX ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3702,7 +3702,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Galerie*/
+/* ---------- GALERIE ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3785,7 +3785,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Autres sites de fans*/
+/* ---------- AUTRES SITES DE FANS ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3871,10 +3871,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Actualités*/
-
-
-/*Actualités*/
+/* ---------- ACTUALITES ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -3965,7 +3962,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Concerts*/
+/* ---------- CONCERTS ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -4146,7 +4143,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Contact*/
+/* ---------- CONTACT ---------- */
 
 @media screen and (max-width: 1024px) {
 
@@ -4250,7 +4247,7 @@ main section:has(> .article1_galerie) {
             RESPONSIVE TELEPHONE
 ********************************************/
 
-/*Accueil U2*/
+/* ---------- ACCUEIL U2 ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4352,7 +4349,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Biographie*/
+/* ---------- BIOGRAPHIE ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4451,7 +4448,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Les membres*/
+/* ---------- LES MEMBRES ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4537,7 +4534,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Discographie*/
+/* ---------- DISCOGRAPHIE ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4630,7 +4627,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Réseaux sociaux*/
+/* ---------- RESEAUX SOCIAUX ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4771,7 +4768,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Galerie*/
+/* ---------- GALERIE ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4887,7 +4884,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Autres sites de fans*/
+/* ---------- AUTRES SITES DE FANS ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -4995,7 +4992,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Actualités*/
+/* ---------- ACTUALITES ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -5128,7 +5125,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Concerts*/
+/* ---------- CONCERTS ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -5355,7 +5352,7 @@ main section:has(> .article1_galerie) {
 
 
 
-/*Contact*/
+/* ---------- CONTACT ---------- */
 
 @media screen and (max-width: 768px) {
 

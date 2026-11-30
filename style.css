@@ -490,7 +490,7 @@ body {
 }
 
 .modale-contenu h3 {
-    font-size:
+    font-size: 1.5rem;
 }
 
 .modale-contenu p {
@@ -910,34 +910,6 @@ body {
 }
 
 
-
-/*PIED DE PAGE*/
-
-/*Mise en page du footer*/
-.page_contact .footer_contact {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: #161616;
-    border-top: 1px solid #493333;
-    text-align: center;
-    padding: 30px 20px;
-}
-
-/*Mise en forme du logo dans le footer*/
-.footer_contact .logo_contact {
-    font-size: 20px;
-}
-
-/*Mise en forme du paragraphe du footer*/
-.footer_contact p {
-    color: #BFB1B1;
-    font-size: 13px;
-    margin-top: 15px;
-    margin-bottom: 0;
-}
-
-
    /* =========================================
    8. ABOUT US
    ========================================= */
@@ -1329,31 +1301,40 @@ body {
     }
 
 
-    /*FOOTER*/
+        /*FOOTER*/
 
     footer {
         padding: 20px 4%;
         font-size: 0.85rem;
     }
 
-}
+    /* ---------- PIED DE PAGE ABOUT US ET CONTACT ---------- */
 
-/* FOOTER ABOUT US ET CONTACT ---------- */
+    .footer_commun {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+        gap: 15px;
+    }
 
-.footer_commun {
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 20px;
-    gap: 15px;
-}
+    .footer_commun .logo {
+        font-size: 20px;
+    }
 
-.footer_commun p {
-    font-size: 12px;
-}
+    .footer_commun p {
+        font-size: 12px;
+    }
 
-.footer_commun nav a {
-    font-size: 12px;
-    padding: 0 10px;
+    .footer_commun nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .footer_commun nav a {
+        font-size: 12px;
+        padding: 0 10px;
+    }
+
 }
 
 /* ---------- CONTACT COMMUN ---------- */
@@ -1752,26 +1733,42 @@ body {
     }
 
 
-    /*Pied de page*/
+        /*Pied de page About us et Contact*/
 
-    .page_contact .footer_contact {
+    /*Disposition des éléments du footer*/
+    .footer_commun {
+        flex-direction: column;
+        text-align: center;
         padding: 20px 15px;
+        gap: 15px;
     }
 
-    .footer_contact .logo_contact {
+    /*Taille du logo*/
+    .footer_commun .logo {
         font-size: 18px;
     }
 
-    .footer_contact p {
+    /*Taille du paragraphe*/
+    .footer_commun p {
         font-size: 11px;
+    }
+
+    /*Disposition des liens de navigation*/
+    .footer_commun nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /*Taille des liens de navigation*/
+    .footer_commun nav a {
+        font-size: 11px;
+        padding: 0 8px;
     }
 
 }
 
 /* ---------- ABOUT US ---------- */
 
-
-/* ---------- ABOUT US ---------- */
 
 @media screen and (max-width: 768px) {
 
@@ -1855,21 +1852,3 @@ body {
 
 }
 
-/* ---------- FOOTER ABOUT US ET CONTACT ---------- */
-
-.footer_commun {
-    flex-direction: column;
-    text-align: center;
-    padding: 20px 10px;
-    gap: 15px;
-}
-
-.footer_commun nav {
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.footer_commun nav a {
-    font-size: 11px;
-    padding: 0 8px;
-}

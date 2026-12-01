@@ -5949,3 +5949,139 @@ main section:has(> .article1_galerie) {
         line-height: 1.8;
     }
 }
+
+/* =========================================
+   ADAPTATION COMMUNE DES BANNIERES U2
+   ========================================= */
+
+/* ---------- TABLETTES ET TELEPHONES ---------- */
+@media screen and (max-width: 1024px) {
+
+    /*Chaque article devient la référence pour positionner son logo et son titre*/
+    .article1_biographie,
+    .article1_membres,
+    .article1_discographie,
+    .article1_réseaux_sociaux,
+    .article1_galerie,
+    .article1_fans,
+    .article1_actualites,
+    .article1_concerts {
+        position: relative;
+        min-width: 0;
+    }
+
+    /*Positionnement du bloc au centre vertical de la photo, à droite*/
+    main .article1_biographie > div:first-of-type,
+    main .article1_membres > div,
+    main .article1_discographie > div,
+    main .article1_réseaux_sociaux > div,
+    main .article1_galerie > div,
+    main .article1_fans > div,
+    main .article1_actualites > div.titre_actualites,
+    main .article1_concerts > div.titre_concerts {
+        position: absolute;
+        top: 50%;
+        right: 5%;
+        bottom: auto;
+        left: auto;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 85%;
+        padding: 0;
+        z-index: 1;
+    }
+
+    /*Adaptation progressive de la taille des logos*/
+    .article1_biographie .logoU2,
+    .article1_membres .logoU2,
+    .article1_discographie .logoU2,
+    .article1_réseaux_sociaux .logoU2,
+    .article1_galerie .logoU2,
+    .article1_fans .logoU2,
+    .article1_actualites .logoU2,
+    .article1_concerts .logoU2 {
+        width: clamp(90px, 20vw, 200px);
+        max-width: 100%;
+        height: auto;
+    }
+
+    /*Adaptation des titres en conservant leur inclinaison*/
+    .article1_biographie > div p,
+    .article1_membres > div h1,
+    .article1_discographie > div h1,
+    .article1_réseaux_sociaux > div h1,
+    .article1_galerie > div h1,
+    .article1_fans > div h1,
+    .article1_actualites > div h1,
+    .article1_concerts > div h1 {
+        font-size: clamp(12px, 2vw, 20px);
+        letter-spacing: 1px;
+        padding: 6px 12px;
+        margin: 10px 0 0;
+        max-width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    /*Adaptation du bandeau Contact sans positionnement absolu*/
+    .article1_contact .logoU2 {
+        width: clamp(110px, 20vw, 200px);
+        max-width: 100%;
+        height: auto;
+    }
+
+    .article1_contact h1 {
+        font-size: clamp(14px, 2vw, 20px);
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ---------- TABLETTES UNIQUEMENT ---------- */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .article1_home {
+        position: relative;
+    }
+
+    main .article1_home > div:first-of-type {
+        top: 200px;
+        right: 5%;
+        transform: translateY(-50%);
+        max-width: 85%;
+        text-align: center;
+    }
+}
+
+/* ---------- PETITS TELEPHONES ---------- */
+@media screen and (max-width: 480px) {
+    /*Le logo et le titre restent à l'intérieur de la photo*/
+    main .article1_biographie > div:first-of-type,
+    main .article1_membres > div,
+    main .article1_discographie > div,
+    main .article1_réseaux_sociaux > div,
+    main .article1_galerie > div,
+    main .article1_fans > div,
+    main .article1_actualites > div.titre_actualites,
+    main .article1_concerts > div.titre_concerts {
+        right: 5%;
+        top: auto;
+        bottom: 8%;
+        transform: none;
+    }
+
+    /*Réduction de l'espacement des titres sur les petits écrans*/
+    .article1_biographie > div p,
+    .article1_membres > div h1,
+    .article1_discographie > div h1,
+    .article1_réseaux_sociaux > div h1,
+    .article1_galerie > div h1,
+    .article1_fans > div h1,
+    .article1_actualites > div h1,
+    .article1_concerts > div h1 {
+        padding: 5px 8px;
+        letter-spacing: 0.5px;
+    }
+}

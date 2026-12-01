@@ -94,3 +94,5483 @@ aside {
     width: 250px;
     /*Largeur du menu latéral*/
 }
+
+/*Mise en forme du logo U2*/
+aside .logoU2 {
+    width: 120px;
+    height: auto;
+}
+
+/*Mise en page du logo U2 + phrase "Depuis 1976"*/
+aside div {
+    display: flex;
+    flex-direction: column;
+    /* Mise en colonne des 2 éléments*/
+    justify-content: center;
+    /*Alignement vertical des 2 éléments*/
+}
+
+/* Mise en forme de la phrase "Depuis 1976*/
+aside div p {
+    font-size: 18px;
+}
+
+/*On espace les lettres du mot "Depuis"*/
+.depuis {
+    letter-spacing: 4px;
+}
+
+/*Mise en page des éléments du menu latéral*/
+aside nav {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/*Mise en forme des liens du menu latéral*/
+aside nav a {
+    text-decoration: none;
+    text-transform: uppercase;
+    /*Permet de mettre le texte en majuscule*/
+    color: #F2E6D0;
+    transition: transform 3s ease;
+    /*Indique que le "transform" se fait en 3s*/
+}
+
+/*Effet quand on survole les liens*/
+aside nav a:hover {
+    color: #F2E6D0;
+    background-color: #781C23;
+    padding: 7px;
+    border-left: #A51F2D solid 3px;
+    box-sizing: border-box;
+    /*Conserve la taille des éléments incluant le border et le padding*/
+    transform: translateX(10px);
+    /*Les liens se déplacent vers la droite*/
+}
+
+/*Mise en page du contenu principal*/
+main {
+    flex: 1;
+    padding-top: 10px;
+    padding-right: 0px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Disposition du contenu principal et du menu latéral côte à côté*/
+.conteneur {
+    display: flex;
+    align-items: stretch;
+    flex: 1;
+}
+
+/*PIED DE PAGE*/
+
+/*Mise en page du footer*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #352019;
+    border-top: 3px solid #781C23;
+    padding: 20px 30px;
+    gap: 20px;
+}
+
+/*Mise en forme du paragraphe*/
+footer p {
+    color: #E5D2B5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/*Disposition des liens de navigation*/
+footer nav {
+    display: flex;
+    align-items: center;
+}
+
+/*Mise en forme des liens de navigation*/
+footer nav a {
+    color: #E5D2B5;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 0 15px;
+    border-right: 1px solid #B89A75;
+    transition: color 0.5s ease;
+}
+
+/*Suppression de la bordure du dernier lien*/
+footer nav a:last-child {
+    border-right: none;
+}
+
+/*Changement de couleur des liens au survol*/
+footer nav a:hover {
+    color: #F5C875;
+    text-decoration: underline;
+}
+
+
+
+/********************************************
+                ACCUEIL U2
+********************************************/
+
+/*CONTENU PRINCIPAL*/
+
+/*Permet au contenu principal de prendre toute la hauteur disponible*/
+main:has(.article1_home) > section {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/*Permet à l'article d'occuper l'espace restant*/
+.article1_home {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/*Permet au bloc de bienvenue de s'étendre jusqu'au pied de page*/
+main .article1_home > div:last-of-type {
+    flex: 1;
+}
+
+/*Mise en forme de l'image de groupe*/
+main #band {
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+    /*Evite que l'image se deforme*/
+    display: block;
+    /*Considère l'image comme un bloc et non pas comme un texte et supprime donc le petit espace sous l'image*/
+    object-position: center top;
+    /*Permet de centrer les visages sur la photo*/
+    filter: sepia(35%);
+    /*Effet sépia sur la photo du groupe*/
+    transition: transform 3s ease, filter 0.5s ease;
+    /*L'effet du transform se fait en 3s et la suppression du filtre en 0.5s*/
+}
+
+/*Effet quand on survole l'image du groupe*/
+main #band:hover {
+    transform: scale(1.15);
+    /*Taille de l'image augmente de 15%*/
+    filter: sepia(0%);
+    /*Retire l'effet sepia de l'image*/
+}
+
+/*Mise en forme de l'image du groupe*/
+main #figure_band {
+    overflow: hidden;
+    /*Evite que les bords de l'image grandissent, seulement l'intérieur de l'image se modifie lors du survol*/
+    margin: 0;
+    /*Supprime les marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du bloc qui contient le logo U2 et les textes superposés à la photo du groupe*/
+main .article1_home>div:first-of-type {
+    right: 30px;
+    position: absolute;
+    /*Permet de positionner un élément à un endroit précis sans tenir compte des autres éléments : permet ici de positionner le texte et le logo U2 sur l'image*/
+    display: flex;
+    gap: 20px;
+    color: #F2E6D0;
+    flex-direction: column;
+    background-color: rgba(36, 28, 23, 0.5);
+    box-shadow: 0 0 40px 30px rgba(36, 28, 23, 0.5);
+    top: 250px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border-bottom: #E5D2B5 4px solid;
+}
+
+/*Mise en forme du bloc de bienvenue sous la photo du groupe*/
+main .article1_home>div:last-of-type {
+    display: flex;
+    flex-direction: column;
+    /*Elements en colonne*/
+    align-items: center;
+    /*Elements alignés horizontalement*/
+    justify-content: center;
+    /*Elements alignés verticalement*/
+    background-image: url(images/texture\ claire.png);
+    background-color: #E5D2B5;
+    padding-bottom: 40px;
+    /*Ajout d'un padding vers le bas*/
+}
+
+/*Mise en forme de la phrase au-dessus du bouton "Découvrez le groupe"*/
+main .article1_home>div:last-of-type p {
+    color: #352019;
+    font-size: 18px;
+}
+
+/*Mise en forme du logo U2 dans main*/
+.article1_home .logoU2 {
+    height: 130px;
+    width: auto;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du lien "Découvrez le groupe" sous forme de bouton*/
+.article1_home div a {
+    background-color: #781C23;
+    color: #F2E6D0;
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    text-transform: uppercase;
+    /*Phrase en majuscule*/
+    text-align: center;
+    /*Alignement horizontal du texte*/
+    font-size: 20px;
+    width: 50%;
+    margin-bottom: 13px;
+    box-shadow: 0px 5px 10px rgba(36, 28, 23, 0.4);
+    /*Ajout d'une ombre autour du bouton*/
+    transition: transform 0.4s ease;
+    /*Le bouton se déplace en 0.4s vers le haut*/
+}
+
+/*Effet quand on survole le bouton*/
+.article1_home div a:hover {
+    background-color: #A51F2D;
+    transform: translateY(-4px);
+    /*Déplacement du bouton vers le haut*/
+}
+
+/*Espace entre les lettres du slogan "Beyond the music*/
+.article1_home .slogan {
+    letter-spacing: 5px;
+}
+
+/*Mise en forme du titre principal h1*/
+.article1_home h1 {
+    text-align: center;
+    /*Centre le texte horizontalement*/
+    color: #352019;
+    font-family: Georgia, serif;
+    font-size: 40px;
+}
+
+/*Changement de couleur des mots "Quatre musiciens" lors du survol du titre h1*/
+.article1_home h1:hover .quatre {
+    color: #A51F2D;
+}
+
+/*Création de la barre rouge sous h1*/
+.article1_home hr {
+    background-color: #781C23;
+    width: 80px;
+    height: 3px;
+    border: none;
+    /*Retire les bordures de la barre rouge*/
+    transition: width 0.8s ease;
+    /*La barre rouge s'élargit en 0.8s*/
+}
+
+/*Effet sur la barre rouge quand on survole h1*/
+main .article1_home>div:last-of-type:hover hr {
+    width: 220px;
+    /*Elargissement au survol*/
+}
+
+/*Mise en forme des points entre les mots Dublin, Irlande et 1976*/
+.article1_home .point {
+    color: #A51F2D;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+
+
+
+/********************************************
+                BIOGRAPHIE
+********************************************/
+
+
+
+
+/*CONTENU PRINCIPAL*/
+
+/*Article 1*/
+
+/*Mise en forme image groupe U2 haut de page*/
+.U2_studio {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center 5%;
+    filter: grayscale(100%);
+    display: block;
+    /*Considère l'image comme un bloc et non pas comme un texte et retire l'espace en bas de l'image*/
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+.U2_studio:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise "figure" qui contient l'image du groupe*/
+#figure_U2_studio {
+    overflow: hidden;
+    /*Evite que les bords de l'image grandissent, seulement l'intérieur de l'image se modifie lors du survol*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image du groupe*/
+.article1_biographie .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17)
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le texte "Biographie"*/
+.article1_biographie div {
+    position: absolute;
+    /*Permet de positionner un élément à un endroit précis sans tenir compte des autres éléments : permet ici de positionner le texte et le logo U2 sur l'image*/
+    right: 30px;
+    top: 215px;
+}
+
+/*Mise en forme du mot "Biographie" sous le logo U2*/
+.article1_biographie div p {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    /*Permet de centrer horizontalement le mot dans son bloc*/
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation quand on survole le mot "Biographie"*/
+.article1_biographie div p:hover {
+    animation: balancement 0.8s ease infinite;
+    /* balancement indique le nom de l'animation qui se fait en 0.8s et se répète indéfiniment tant qu'on survole le mot "Biographie"*/
+}
+
+/*Utilisation de keyframes pour décrire les étapes de l'animation*/
+@keyframes balancement {
+
+    /*Début 0% de l'animation : le mot "Biographie" est dans sa position initiale à -4 degrés*/
+    0% {
+        transform: rotate(-4deg);
+    }
+
+    /*A la moitié 50% de l'animation : le mot "Biographie" est à 4 degrés.*/
+    50% {
+        transform: rotate(4deg);
+    }
+
+    /*A la fin 100%  de l'animation : le mot "Biographie est à -4 degrés.*/
+    100% {
+        transform: rotate(-4deg);
+    }
+}
+
+
+
+/*Article 2*/
+
+/*Mise en forme du titre principal h1*/
+.article2_biographie h1 {
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #352019;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    transition: text-shadow 0.5s ease, color 0.5s ease;
+}
+
+/*Effets quand on survole h1*/
+.article2_biographie h1:hover {
+    text-shadow: 0 0 15px #F5C875;
+    /*Création d'une ombre*/
+    color: #781C23;
+}
+
+/*Mise en forme du bloc qui contient h1, la barre rouge et le texte de présentation*/
+.article2_biographie .introducing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /*Aligne horizontalement les éléments*/
+    justify-content: center;
+    /*Aligne verticalement les éléments*/
+    gap: 10px;
+}
+
+/*Mise en page du 2ème article*/
+.article2_biographie {
+    background-image: url(images/texture\ claire.png);
+    padding: 0px 25px 25px;
+}
+
+/*Création de la barre rouge sous le titre h1*/
+.article2_biographie .introducing hr {
+    background-color: #781C23;
+    border: none;
+    width: 80px;
+    height: 4px;
+}
+
+/*Mise en forme du texte de présentation sous le titre h1*/
+.article2_biographie .introducing p {
+    margin-left: 200px;
+    margin-right: 200px;
+    text-align: center;
+    color: #352019;
+    line-height: 1.5;
+    /*Hauteur de l'interligne*/
+    font-family: Georgia, serif;
+    margin-top: 0px;
+}
+
+/*Suppression de la marge inférieure du dernier paragraphe qui crée un espace avec le pied de page*/
+.article2_biographie .dates .years2000 p {
+    margin-bottom: 0px;
+}
+
+/*Mise en forme des titres h2 de la biographie*/
+.article2_biographie .dates h2 {
+    background: linear-gradient(to right, #F5C875, transparent);
+    /*Indique que le fond aura une couleur linéaire de gauche à droite, qui va commencer par du jaune et finir en transparent*/
+    font-weight: bolder;
+    color: #352019;
+    width: fit-content;
+    /*Adapte la largeur du bloc ici le fond à son contenu ici h2*/
+    padding: 5px 15px;
+    /*padding de 5px en haut en bas et 15px à droite à gauche*/
+    border-radius: 8px;
+    box-shadow: 2px 3px 6px rgba(53, 32, 25, 0.3);
+    transition: transform 0.5s ease;
+}
+
+/*Coloration des textes de la biographie*/
+.article2_biographie .dates p {
+    color: #352019;
+}
+
+/*Mise en forme du bloc "frise" comportant l'image du concert de U2 jeune à gauche + la biographie à droite*/
+.article2_biographie .frise {
+    display: flex;
+    /*Positionne les éléments côte à côte*/
+    align-items: center;
+    /*Centre verticalement les éléments*/
+    gap: 40px;
+}
+
+/*Mise en forme du bloc regroupant les dates*/
+.article2_biographie .frise .dates {
+    flex: 1;
+    /*Permet au bloc des dates d'occuper l'espace restant à côté de l'image, ces 2 éléments sont contenus dans le bloc "frise" */
+    margin-right: 50px;
+    border-left: 3px solid #781C23;
+    /*Création de la barre rouge de la frise chronologique*/
+    padding-left: 50px;
+}
+
+/*On positionne chaque bloc de date comme référence pour placer les points rouges de la frise chronologique*/
+.article2_biographie .dates div {
+    position: relative;
+}
+
+/*Création des points rouges de la frise chronologique*/
+.article2_biographie .dates div::before {
+    content: "";
+    background-color: #781C23;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    position: absolute;
+    left: -60.5px;
+    top: 13px;
+    transition: transform 0.5s ease;
+}
+
+/*Agrandissement de 50% des cercles sur la barre chronologique quand on survole chaque bloc comportant une date + texte explicatif*/
+.article2_biographie .dates div:hover::before {
+    transform: scale(1.5);
+}
+
+/*Agrandissement de 10% du titre h2 quand on survole le bloc contenant la date et son texte explicatif*/
+.article2_biographie .dates div:hover h2 {
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la photo du concert de U2 jeune*/
+.article2_biographie #U2_1980 {
+    width: 400px;
+    height: auto;
+    border: solid #F2E6D0 5px;
+    /*solid permet d'avoir un trait plein*/
+    transform: rotate(-4deg);
+    display: block;
+    box-shadow: 2px 3px 6px rgba(53, 32, 25, 0.3);
+    margin: 20px;
+    box-sizing: border-box;
+    /*Taille de l'image inclut le border et le padding*/
+    transition: transform 1s ease;
+}
+
+/*Agrandissement de 10% quand on survole la photo du concert de U2 jeune*/
+.article2_biographie #U2_1980:hover {
+    transform: scale(1.1);
+}
+
+
+
+/********************************************
+                LES MEMBRES
+********************************************/
+
+/*Article 1*/
+
+/*Mise en forme du logo U2*/
+.article1_membres .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme de la photo des membres haut de page*/
+.article1_membres #members {
+    width: 100%;
+    object-fit: cover;
+    height: 480px;
+    display: block;
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% quand on survole la photo des membres haut de page*/
+.article1_membres #members:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise "figure" qui contient l'image du groupe*/
+.article1_membres figure {
+    margin: 0;
+    overflow: hidden;
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le texte "Les membres"*/
+.article1_membres div {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    right: 30px;
+    top: 215px;
+}
+
+/*Suppression des marges du titre principal h1*/
+.article1_membres div h1 {
+    margin: 0;
+}
+
+/*Mise en forme du mot "Les membres" sous le logo U2*/
+.article1_membres div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    /*Permet de centrer horizontalement le mot dans son bloc*/
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation au survol de h1*/
+.article1_membres div h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+/*Article 2*/
+
+/*Mise en forme de la grid*/
+
+/*Mise en page du 2ème article*/
+.article2_membres {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+.article2_membres .parent {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/*Mise en forme de la phrase au-dessus de la grid*/
+.article2_membres>p:first-of-type {
+    margin-top: 0;
+    font-style: italic;
+    font-family: Georgia, serif;
+    color: #352019;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    /*Centre le texte dans son bloc*/
+    justify-content: center;
+    /*Centre la phrase horizontalement*/
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    /*Centre la phrase verticalement*/
+    margin-bottom: 50px;
+}
+
+/*Création des barres rouges à gauche et à droite de la phrase au-dessus de la grid*/
+.article2_membres>p:first-of-type::before,
+.article2_membres>p:first-of-type::after {
+    content: "";
+    display: block;
+    background-color: #781C23;
+    width: 100px;
+    height: 3px;
+    transition: width 1s ease;
+}
+
+/*Effets sur les noms des membres dans la phrase au-dessus de la grid quand on survole la phrase*/
+.article2_membres>p:first-of-type:hover #name_members {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Effets sur les barres rouges à gauche et à droite de la phrase au-dessus de la grid quand on survole la phrase*/
+.article2_membres>p:first-of-type:hover::before,
+.article2_membres>p:first-of-type:hover::after {
+    width: 0px;
+}
+
+/*Mise en forme des titres h2*/
+.article2_membres h2 {
+    color: #781C23;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 0;
+    transition: color 0.5s ease, text-shadow 0.5s ease;
+}
+
+/*Effets quand on survole les h2*/
+.article2_membres h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 20px #F5C875;
+}
+
+/*Mise en page du texte de présentation de chaque membre dans les cartes*/
+.article2_membres .introduce {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #352019;
+    line-height: 1.4;
+    margin-top: 0;
+    text-align: left;
+}
+
+/*Mise en forme du texte indiquant le rôle de chaque membre directement sous h2*/
+.article2_membres .quality {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: bold;
+    color: #352019;
+    margin-top: 4px;
+}
+
+/*Ajout d'une barre rouge sous le texte indiquant le rôle de chaque membre*/
+.article2_membres .quality::after {
+    content: "";
+    display: block;
+    width: 75px;
+    background-color: #781C23;
+    height: 2.5px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+}
+
+/*Mise en forme du lien "En savoir plus" sous forme de bouton*/
+.article2_membres .button {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #F2E6D0;
+    text-decoration: none;
+    background-color: #781C23;
+    border-radius: 4px;
+    padding: 10px 35px;
+    text-align: center;
+    transition: transform 0.5s ease, box-shadow 0.5s ease, background-color 0.5s ease;
+}
+
+/*Effet quand on survole les liens "En savoir plus"*/
+.article2_membres .button:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 10px rgba(53, 32, 25, 0.6);
+    background-color: #A51F2D;
+}
+
+/*Permet de placer les liens "En savoir plus" en bas de chaque carte*/
+.article2_membres .button {
+    margin-top: auto;
+}
+
+/*Mise en forme de chaque carte de la grid*/
+.article2_membres .parent div {
+    background-image: linear-gradient(rgba(255, 240, 215, 0.6),
+            rgba(255, 240, 215, 0.6)), url(images/texture\ claire.png);
+    border-radius: 5px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 5px 8px 15px rgba(53, 32, 25, 0.65);
+}
+
+/*Mise en forme de la photo de chaque membre sur chaque carte*/
+.article2_membres .parent div img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: scale 1.5s ease;
+    box-shadow: 4px 6px 12px rgba(53, 32, 25, 0.6);
+}
+
+/*Effets quand on survole la photo de chaque membre sur chaque carte*/
+.article2_membres .parent div img:hover {
+    animation: balancement_members 2s ease infinite;
+    scale: 1.08;
+    /*On met directement "scale" et pas "transform : scale()" car transform est déjà utilisé pour l'animation*/
+}
+
+
+@keyframes balancement_members {
+    0% {
+        transform: rotate(-4deg);
+    }
+
+    50% {
+        transform: rotate(4deg);
+    }
+
+    100% {
+        transform: rotate(-4deg);
+    }
+}
+
+/*Ajout d'un filtre sur la photo de Bono pour qu'elle soit similaire aux photos des autres membres*/
+.article2_membres .parent .Bono img {
+    filter: grayscale(100%) brightness(85%) contrast(80%);
+}
+
+
+
+/********************************************
+                DISCOGRAPHIE
+********************************************/
+
+
+
+
+/*CONTENU PRINCIPAL*/
+
+/*Article 1*/
+
+/*Mise en forme image disque musique haut de page*/
+#disk {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    /*Considère l'image comme un bloc et non pas comme un texte et retire l'espace en bas de l'image*/
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#disk:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise "figure" qui contient l'image du disque*/
+#figure_U2_disk {
+    overflow: hidden;
+    /*Evite que les bords de l'image grandissent, seulement l'intérieur de l'image se modifie lors du survol*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image du disque*/
+.article1_discographie .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le texte "Discographie"*/
+.article1_discographie div {
+    position: absolute;
+    /*Permet de positionner un élément à un endroit précis sans tenir compte des autres éléments : permet ici de positionner le texte et le logo U2 sur l'image*/
+    right: 30px;
+    top: 215px;
+}
+
+/*Mise en forme du mot "Discographie" sous le logo U2*/
+.article1_discographie div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    /*Permet de centrer horizontalement le mot dans son bloc*/
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation quand on survole le mot "Discographie"*/
+.article1_discographie div h1:hover {
+    animation: balancement 0.8s ease infinite;
+    /* balancement indique le nom de l'animation qui se fait en 0.8s et se répète indéfiniment tant qu'on survole le mot "Discographie"*/
+}
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_discographie {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en forme des photos des albums*/
+.article2_discographie .all_albums img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: transform 0.8s ease;
+}
+
+/*Effets quand on survole les images des albums*/
+.article2_discographie .all_albums img:hover {
+    transform: perspective(600px) rotateY(20deg) scale(1.08);
+}
+
+/*perspective permet de donner un effet de profondeur à l'image*/
+
+/*Mise en forme du titre h2*/
+.article2_discographie h2 {
+    font-family: Arial, sans-serif;
+    font-size: 39px;
+    font-weight: 600;
+    color: #352019;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/*Effets au survol du titre h2*/
+.article2_discographie h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Création barre rouge sous h2*/
+.article2_discographie .red_bar {
+    background-color: #781C23;
+    border: none;
+    width: 200px;
+    display: block;
+    height: 3px;
+    margin-top: 0;
+    margin-bottom: 0;
+    transition: width 2s ease;
+}
+
+/*Création barre grise sous le texte*/
+.article2_discographie .grey_bar {
+    border: none;
+    border-top: 2px dashed #585454;
+    /*dashed permet d'avoir une ligne discontinue*/
+    width: 100%;
+    display: block;
+    height: 2px;
+    margin-top: 0;
+    margin-bottom: 0;
+    transition: width 5s ease;
+}
+
+/*Agrandissement de la largeur de la barre rouge au survol de h2*/
+.article2_discographie h2:hover+.red_bar {
+    width: 100%;
+}
+
+/* "+" sélectionne uniquement l'élément situé directement après*/
+
+/*Réduction de la largeur de la barre grise au survol de h2*/
+.article2_discographie h2:hover~.grey_bar {
+    width: 0px;
+}
+
+/* "~" sélectionne les éléments situés après, même si d'autres éléments se trouvent entre eux*/
+
+/*Mise en forme du texte entre la barre rouge et la barre grise*/
+.article2_discographie .introducing p {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+    margin-left: 220px;
+    margin-right: 220px;
+    line-height: 1.4;
+    margin-top: 20px;
+}
+
+/*Disposition des boutons du choix des années*/
+.article2_discographie nav {
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    display: flex;
+    margin-bottom: 60px;
+}
+
+/*Mise en forme de chaque bouton permettant de sélectionner une année*/
+.article2_discographie nav a {
+    text-decoration: none;
+    font-size: 20px;
+    background-color: #B89A75;
+    border: 1px solid #806044;
+    padding: 20px 15px;
+    color: #352019;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 3px 4px 8px rgba(53, 32, 25, 0.5);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/*Effets quand on survole le bouton d'une année*/
+.article2_discographie nav a:hover {
+    background-color: #781C23;
+    color: #F2E6D0;
+    transform: translateY(-7px);
+    box-shadow: 0 15px 0 #806044;
+}
+
+/*Mise en forme de chaque carte des grids*/
+.article2_discographie .all_albums>div>div>div {
+    background-color: #354C60;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #806044;
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
+}
+
+/*Mise en forme des liens "Ecouter sur Youtube" sous forme de bouton*/
+.article2_discographie .all_albums a {
+    text-decoration: none;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border-radius: 8px;
+    padding: 8px 10px;
+    width: 100%;
+    margin-top: auto;
+    box-sizing: border-box;
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+/*Effet quand on survole les liens "Ecouter sur Youtube"*/
+.article2_discographie .all_albums a:hover {
+    transform: scale(1.15);
+    filter: brightness(120%);
+}
+
+/*Effet quand on appuie sur les liens Youtube*/
+.article2_discographie .all_albums a:active {
+    transform: scale(0.90);
+}
+
+/*Mise en forme des titres h3*/
+.article2_discographie h3 {
+    color: #781C23;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 40px;
+    transition: scale 0.3s ease;
+}
+
+/*Effets quand on survole les titres h3*/
+.article2_discographie h3:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    scale: 1.1;
+}
+
+/*Mise en forme du texte "Choisissez votre décennie"*/
+.article2_discographie .choice {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 22px;
+}
+
+/*Mise en forme des textes indiquant le nombre d'albums réalisés dans chaque année*/
+.article2_discographie .album_number {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 22px;
+}
+
+/*GRID*/
+
+/*Mise en forme de la grid pour les années 1980*/
+.article2_discographie .years_1980_album {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 150px;
+    row-gap: 30px;
+    /*Espace entre les 2 lignes de la grid*/
+}
+
+/*Mise en forme de la grid pour les années 1990*/
+.article2_discographie .years_1990_album {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+/*Mise en forme de la grid pour les années 2000*/
+.article2_discographie .years_2000_album {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+/*Mise en forme de la grid pour les années 2010*/
+.article2_discographie .years_2010_album {
+    display: grid;
+    grid-template-columns: repeat(2, 275px);
+    justify-content: center;
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+/*Mise en forme de la grid pour les années 2020*/
+.article2_discographie .years_2020_album {
+    display: grid;
+    grid-template-columns: repeat(2, 275px);
+    justify-content: center;
+    grid-template-rows: repeat(1, 1fr);
+    gap: 150px;
+}
+
+/*Mise en forme du texte indiquant l'année de chaque album dans chaque carte des grids*/
+.article2_discographie .all_albums>div>div p {
+    font-style: italic;
+    letter-spacing: 2px;
+    color: #F2E6D0;
+}
+
+/*Affichage des albums en fonction de la décennie sélectionnée*/
+
+/*On masque par défaut les albums de toutes les décennies*/
+.article2_discographie .all_albums>div {
+    display: none;
+}
+
+/*On affiche uniquement les albums de la décennie sélectionnée*/
+.article2_discographie .all_albums>div:target {
+    display: block;
+}
+
+/*:target sélectionne le bloc correspondant au lien cliqué*/
+
+/*Affichage par défaut des albums des années 1980 si aucune décennie n'est sélectionnée*/
+.article2_discographie:not(:has(:target)) #years_1980 {
+    display: block;
+}
+
+/*:has() signifie "contient" : on vérifie si l'article contient un bloc ciblé*/
+/*:not(:has(:target)) signifie qu'aucune année n'est sélectionnée*/
+
+
+
+/********************************************
+                RESEAUX SOCIAUX
+********************************************/
+
+/*Article 1*/
+
+/*Mise en forme image réseaux sociaux haut de page*/
+#network {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    /*Considère l'image comme un bloc et non pas comme un texte et retire l'espace en bas de l'image*/
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#network:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise "figure" qui contient l'image du disque*/
+#figure_U2_network {
+    overflow: hidden;
+    /*Evite que les bords de l'image grandissent, seulement l'intérieur de l'image se modifie lors du survol*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_réseaux_sociaux .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le texte "Réseaux sociaux"*/
+.article1_réseaux_sociaux div {
+    position: absolute;
+    /*Permet de positionner un élément à un endroit précis sans tenir compte des autres éléments : permet ici de positionner le texte et le logo U2 sur l'image*/
+    right: 30px;
+    top: 215px;
+}
+
+/*Mise en forme du mot "Réseaux sociaux" sous le logo U2*/
+.article1_réseaux_sociaux div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    /*Permet de centrer horizontalement le mot dans son bloc*/
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation quand on survole le mot "Réseaux sociaux"*/
+.article1_réseaux_sociaux div h1:hover {
+    animation: balancement 0.8s ease infinite;
+    /* balancement indique le nom de l'animation qui se fait en 0.8s et se répète indéfiniment tant qu'on survole le mot "Réseaux sociaux"*/
+}
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_réseaux_sociaux {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction haut de page*/
+.article2_réseaux_sociaux .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centrage vertical des éléments*/
+    align-items: center;
+    /*Centrage horizontal des éléments*/
+    gap: 0px;
+}
+
+/*Mise en forme du titre h2 loc introduction haut de page*/
+.article2_réseaux_sociaux .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 0;
+}
+
+/*Effets au survol du titre h2 haut de page*/
+.article2_réseaux_sociaux .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    scale: 1.1;
+}
+
+/*Mise en forme de la barre rouge haut de page*/
+.article2_réseaux_sociaux .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement barre rouge au survol d'h2*/
+.article2_réseaux_sociaux .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe bloc introduction haut de page*/
+.article2_réseaux_sociaux .introducing p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #352019;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-right: 200px;
+    margin-left: 200px;
+}
+
+/*GRID*/
+
+.article2_réseaux_sociaux .parent {
+    display: grid;
+    grid-template-columns: repeat(4, 180px);
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+
+.article2_réseaux_sociaux .parent div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Mise en forme nom du réseau social*/
+.article2_réseaux_sociaux .parent div h3 {
+    color: #781C23;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/*Effets au survol du nom du réseau social*/
+.article2_réseaux_sociaux .parent div h3:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Mise en forme descriptions*/
+.article2_réseaux_sociaux .parent div p {
+    font-size: 14px;
+    font-style: italic;
+    color: #352019;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme des logos de chaque réseau social*/
+.article2_réseaux_sociaux .parent .logo {
+    width: 180px;
+    height: 180px;
+    transition: transform 2s ease, filter 1s ease;
+}
+
+/*Effets au survol des logos de chaque réseau social*/
+.article2_réseaux_sociaux .parent .logo:hover {
+    transform: rotate(360deg) scale(1.1);
+    filter: drop-shadow(5px 12px 15px rgba(36, 28, 23, 0.8));
+    /*Ombre qui suit la forme de l'élément*/
+}
+
+/*Mise en forme des boutons "Suivre U2"*/
+.article2_réseaux_sociaux .parent a {
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    transition: transform 2s ease;
+}
+
+/*Effets au survol des boutons "Suivre U2"*/
+.article2_réseaux_sociaux .parent a:hover {
+    transform: translateY(20px);
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.8);
+
+}
+
+/*Article 3*/
+
+/*Mise en forme de l'article 3*/
+.article3_réseaux_sociaux {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centre verticalement les éléments*/
+    align-items: center;
+    /*Centre horizontalement les éléments*/
+    background-color: #241C17;
+    border: 2px solid #B89A75;
+    border-radius: 20px;
+    margin-top: 80px;
+    padding: 25px;
+    gap: 30px;
+}
+
+/*Mise en forme de la phrase "Accès officiel"*/
+.article3_réseaux_sociaux #access {
+    font-size: 18px;
+    color: #B89A75;
+    letter-spacing: 4px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/*Mise en forme du titre h4 "U2.COM"*/
+.article3_réseaux_sociaux h4 {
+    color: #F2E6D0;
+    font-weight: bold;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    transition: letter-spacing 3s ease;
+}
+
+/*Effets au survol du titre h4 "U2.COM"*/
+.article3_réseaux_sociaux h4:hover {
+    color: #B89A75;
+    letter-spacing: 30px;
+}
+
+/*Mise en forme du titre h5 "Au plus près du groupe"*/
+.article3_réseaux_sociaux h5 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #F2E6D0;
+}
+
+/*Mise en forme de la phrase "Retrouvez toutes les annonces officiels et les dernières nouveautés musicales"*/
+.article3_réseaux_sociaux p {
+    margin: 0;
+    font-size: 18px;
+    color: #E5D2B5;
+}
+
+/*Mise en forme du lien "Visiter le site officiel" sous forme de bouton*/
+.article3_réseaux_sociaux #official_website {
+    text-decoration: none;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    padding: 12px 10px;
+    border-radius: 12px;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+/*Effets au survol du lien "Visiter le site officiel"*/
+.article3_réseaux_sociaux #official_website:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 7px 0 #B89A75;
+    background-color: #A51F2D;
+}
+
+/*Mise en forme de la dernière phrase en bas de la page*/
+#end_slogan {
+    text-align: center;
+    font-size: 20px;
+    color: #352019;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+/*Effets au survol de la dernière phrase en bas de la page*/
+#end_slogan:hover {
+    text-shadow: 0 0 100px #641e2b;
+}
+
+
+
+/*Galerie*/
+
+/*Article 1*/
+
+/*Mise en forme de l'image haut de page*/
+#galerie {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    /*Considère l'image comme un bloc et retire l'espace en bas de l'image*/
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#galerie:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise figure qui contient l'image*/
+#figure_U2_galerie {
+    overflow: hidden;
+    /*Empêche l'image de dépasser de la figure lors de son agrandissement*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_galerie .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le titre "Galerie"*/
+.article1_galerie div {
+    position: absolute;
+    right: 30px;
+    top: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Mise en forme du titre "Galerie" sous le logo U2*/
+.article1_galerie div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation au survol du titre "Galerie"*/
+.article1_galerie div h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+/*Mise en place de la texture claire sur la page Galerie*/
+main section:has(> .article1_galerie) {
+    background-image: url(images/texture\ claire.png);
+}
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_galerie {
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction haut de page*/
+.article2_galerie .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centrage vertical des éléments*/
+    align-items: center;
+    /*Centrage horizontal des éléments*/
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article2_galerie .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article2_galerie .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre rouge*/
+.article2_galerie .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rouge au survol du titre h2*/
+.article2_galerie .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe du bloc d'introduction*/
+.article2_galerie .introducing p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #352019;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+
+/*GRID*/
+
+/*Disposition des photographies sur trois colonnes*/
+.article2_galerie .all_photos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/*Mise en forme des cadres contenant les photographies*/
+.article2_galerie .all_photos figure {
+    background-color: #F2E6D0;
+    border: 2px solid #B89A75;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 0;
+    min-width: 0;
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.5);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/*Inclinaison et agrandissement des cadres au survol*/
+.article2_galerie .all_photos figure:hover {
+    transform: rotate(-3deg) scale(1.03);
+    box-shadow: 5px 12px 20px rgba(36, 28, 23, 0.8);
+}
+
+/*Inclinaison inverse des cadres pairs au survol*/
+.article2_galerie .all_photos figure:nth-child(even):hover {
+    transform: rotate(3deg) scale(1.03);
+}
+
+/*Mise en forme des liens contenant les photographies*/
+.article2_galerie .all_photos a {
+    display: block;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+/*Mise en forme des photographies*/
+.article2_galerie .all_photos img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    filter: sepia(25%);
+    transition: transform 2s ease, filter 1s ease;
+}
+
+/*Agrandissement des photographies et suppression de l'effet sépia au survol*/
+.article2_galerie .all_photos img:hover {
+    transform: scale(1.15);
+    filter: sepia(0%);
+}
+
+/*Mise en forme du bloc contenant la légende de la photographie*/
+.article2_galerie .all_photos figcaption {
+    text-align: center;
+    padding: 10px;
+}
+
+/*Mise en forme du titre de chaque photographie*/
+.article2_galerie .all_photos h3 {
+    color: #781C23;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/*Effets au survol du titre de chaque photographie*/
+.article2_galerie .all_photos h3:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Mise en forme des descriptions des photographies*/
+.article2_galerie .all_photos p {
+    color: #352019;
+    font-size: 14px;
+    font-style: italic;
+    margin: 0;
+}
+
+
+/*Article 3*/
+
+/*Mise en forme de l'article consacré aux vidéos*/
+.article3_galerie {
+    background-color: #241C17;
+    border: 2px solid #B89A75;
+    border-radius: 20px;
+    margin: 50px 30px 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/*Mise en page des éléments du bloc d'introduction*/
+.article3_galerie .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centrage vertical des éléments*/
+    align-items: center;
+    /*Centrage horizontal des éléments*/
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article3_galerie .introducing h2 {
+    color: #F2E6D0;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article3_galerie .introducing h2:hover {
+    color: #B89A75;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre dorée*/
+.article3_galerie .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #B89A75;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre dorée au survol du titre h2*/
+.article3_galerie .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe du bloc d'introduction*/
+.article3_galerie .introducing p {
+    color: #E5D2B5;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+
+/*GRID*/
+
+/*Disposition des vidéos sur deux colonnes*/
+.article3_galerie .all_videos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/*Mise en forme des blocs contenant les vidéos*/
+.article3_galerie .all_videos div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+/*Mise en forme des lecteurs vidéo*/
+.article3_galerie .all_videos iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    /*Permet de conserver les proportions de la vidéo*/
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #B89A75;
+}
+
+/*Mise en forme du titre de chaque vidéo*/
+.article3_galerie .all_videos h3 {
+    color: #F2E6D0;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/*Effets au survol du titre de chaque vidéo*/
+.article3_galerie .all_videos h3:hover {
+    color: #B89A75;
+    text-shadow: 0 0 15px #F5C875;
+}
+
+/*Mise en forme des descriptions des vidéos*/
+.article3_galerie .all_videos p {
+    color: #E5D2B5;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 0;
+}
+
+/*Mise en forme des liens permettant de regarder les vidéos sur YouTube*/
+.article3_galerie .all_videos a {
+    color: #B89A75;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: auto;
+    transition: color 0.5s ease;
+}
+
+/*Effet au survol des liens*/
+.article3_galerie .all_videos a:hover {
+    color: #F2E6D0;
+    text-decoration: underline;
+}
+
+/*Mise en forme du lien vers la chaîne YouTube officielle sous forme de bouton*/
+.article3_galerie #youtube_channel {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    margin-top: 40px;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+/*Effets au survol du bouton*/
+.article3_galerie #youtube_channel:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 7px 0 #B89A75;
+    background-color: #A51F2D;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+#end_slogan_galerie {
+    text-align: center;
+    font-size: 20px;
+    color: #352019;
+    font-style: italic;
+    font-weight: bold;
+    padding: 40px 15px 30px;
+    margin: 0;
+}
+
+/*Effets au survol de la dernière phrase en bas de page*/
+#end_slogan_galerie:hover {
+    text-shadow: 0 0 15px #641e2b;
+}
+
+
+
+
+/*Autres sites de fans*/
+
+/*Article 1*/
+
+/*Mise en forme de l'image haut de page*/
+#fans {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+    /*Considère l'image comme un bloc et retire l'espace en bas de l'image*/
+    transition: transform 3s ease;
+    filter: grayscale(100%);
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#fans:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise figure qui contient l'image*/
+#figure_U2_fans {
+    overflow: hidden;
+    /*Empêche l'image de dépasser de la figure lors de son agrandissement*/
+    margin: 0;
+    /*Suppression des marges engendrées par la balise figure*/
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_fans .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le titre "Sites de fans"*/
+.article1_fans div {
+    position: absolute;
+    right: 30px;
+    top: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Mise en forme du titre "Sites de fans" sous le logo U2*/
+.article1_fans div h1 {
+    background-color: #781C23;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/*Animation au survol du titre "Sites de fans"*/
+.article1_fans div h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_fans {
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction haut de page*/
+.article2_fans .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /*Centrage vertical des éléments*/
+    align-items: center;
+    /*Centrage horizontal des éléments*/
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article2_fans .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article2_fans .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre rouge*/
+.article2_fans .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rouge au survol du titre h2*/
+.article2_fans .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe du bloc d'introduction*/
+.article2_fans .introducing p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #352019;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+
+/*Présentation des sites de fans*/
+
+/*Disposition des sites les uns en dessous des autres*/
+.article2_fans .all_sites {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/*Mise en forme du bloc contenant chaque site de fans*/
+.article2_fans .fan_site {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #F2E6D0;
+    border: 1px solid #B89A75;
+    border-left: 5px solid #781C23;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 5px 8px 15px rgba(36, 28, 23, 0.5);
+}
+
+/*Inversion de la disposition des éléments pour les blocs pairs*/
+.article2_fans .fan_site:nth-child(even) {
+    flex-direction: row-reverse;
+    border-left: 1px solid #B89A75;
+    border-right: 5px solid #781C23;
+}
+
+/*Mise en forme du cadre contenant l'image du site*/
+.article2_fans .fan_site figure {
+    width: 55%;
+    flex-shrink: 0;
+    margin: 0;
+    border: 3px solid #352019;
+    border-radius: 10px;
+    overflow: hidden;
+    box-sizing: border-box;
+    box-shadow: 4px 6px 12px rgba(36, 28, 23, 0.5);
+}
+
+/*Mise en forme de l'adresse du site au-dessus de l'image*/
+.article2_fans .fan_site figcaption {
+    background-color: #352019;
+    color: #F2E6D0;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 1px;
+    padding: 10px;
+}
+
+/*Mise en forme du lien contenant l'image*/
+.article2_fans .fan_site figure a {
+    display: block;
+    overflow: hidden;
+}
+
+/*Mise en forme de l'image de chaque site*/
+.article2_fans .fan_site img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    transition: transform 2s ease, filter 1s ease;
+}
+
+/*Agrandissement et éclaircissement de l'image au survol*/
+.article2_fans .fan_site img:hover {
+    transform: scale(1.08);
+    filter: brightness(115%);
+}
+
+/*Mise en page du bloc de description de chaque site*/
+.article2_fans .description {
+    flex: 1;
+    min-width: 0;
+    color: #352019;
+    line-height: 1.5;
+}
+
+/*Mise en forme de la catégorie de chaque site*/
+.article2_fans .description .category {
+    color: #781C23;
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/*Mise en forme du nom de chaque site*/
+.article2_fans .description h3 {
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #352019;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du nom de chaque site*/
+.article2_fans .description h3:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.05);
+}
+
+/*Mise en forme du paragraphe de description*/
+.article2_fans .description p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme du lien "Visiter le site" sous forme de bouton*/
+.article2_fans .description .button {
+    display: inline-block;
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 12px 15px;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+/*Effets au survol du bouton*/
+.article2_fans .description .button:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 7px 0 #B89A75;
+    background-color: #A51F2D;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+#end_slogan_fans {
+    text-align: center;
+    font-size: 20px;
+    color: #352019;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 0;
+}
+
+/*Effets au survol de la dernière phrase*/
+#end_slogan_fans:hover {
+    text-shadow: 0 0 15px #641e2b;
+}
+
+
+
+/*Actualités*/
+
+/*Article 1*/
+
+/*Mise en forme de l'image haut de page*/
+#actualites {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 3s ease;
+    filter: sepia(25%);
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#actualites:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise figure qui contient l'image*/
+#figure_U2_actualites {
+    overflow: hidden;
+    /*Empêche l'image de dépasser de la figure lors de son agrandissement*/
+    margin: 0;
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_actualites .logoU2 {
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du bloc contenant le logo U2 et le titre "Actualités"*/
+.article1_actualites .titre_actualites {
+    position: absolute;
+    /*Permet de positionner le logo et le titre directement sur l'image*/
+    right: 30px;
+    top: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+}
+
+/*Mise en forme du titre "Actualités" sous le logo U2*/
+.article1_actualites .titre_actualites h1 {
+    background-color: #781C23;
+    color: #E5D2B5;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/*Animation au survol du titre "Actualités"*/
+.article1_actualites .titre_actualites h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+
+
+/*Bandeau texte défilant*/
+
+/*Mise en page du bandeau défilant*/
+.bandeau_actualites {
+    display: flex;
+    align-items: center;
+    background-color: #E5D2B5;
+    height: 30px;
+    border-bottom: 2px solid #781C23;
+    overflow: hidden;
+}
+
+/*Mise en forme du texte fixe U2 NEWS*/
+.bandeau_actualites>p {
+    background-color: #781C23;
+    color: #F2E6D0;
+    padding: 8px 12px;
+    margin: 0;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    white-space: nowrap; /*Empêche le texte de revenir automatiquement à la ligne*/
+}
+
+/*Mise en page du bloc contenant le texte défilant*/
+.defilement {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    /*Empêche le texte de dépasser du bandeau*/
+}
+
+/*Disposition des deux textes côte à côte*/
+.texte_defilant {
+    display: flex;
+    width: max-content; /*Prend toute la largeur nécessaire au contenu sans retour automatique à la ligne/*
+    animation: defiler 20s linear infinite;
+}
+
+/*Mise en forme du texte défilant*/
+.texte_defilant p {
+    color: #352019;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+    margin: 0;
+    padding-right: 20px;
+}
+
+/*Animation du texte de droite à gauche*/
+@keyframes defiler {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+/*Arrêt du défilement au survol du bandeau*/
+.bandeau_actualites:hover .texte_defilant {
+    animation-play-state: paused;
+}
+
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_actualites {
+    background-color: #E5D2B5;
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction haut de page*/
+.article2_actualites .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article2_actualites .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article2_actualites .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre rouge*/
+.article2_actualites .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rouge au survol du titre*/
+.article2_actualites .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe d'introduction*/
+.article2_actualites .introducing p {
+    color: #352019;
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 50px;
+}
+
+
+
+/*Présentation des actualités*/
+
+/*Mise en page du titre et de l'indication de défilement*/
+.actualites_title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #781C23;
+    margin-bottom: 25px;
+}
+
+/*Mise en forme du titre*/
+.actualites_title h2 {
+    color: #781C23;
+    font-size: 25px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/*Disposition de l'ensemble des actualités côte à côte*/
+.all_actualites {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    /*Permet de faire défiler les actualités horizontalement*/
+    padding-bottom: 20px;
+    scrollbar-color: #781C23 #B89A75;
+}
+
+/*Mise en page de chaque actualité*/
+.all_actualites .news {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    flex-shrink: 0;
+    /*Empêche les blocs de rétrécir pour tenir dans la largeur de la page*/
+    background-color: #352019;
+    border-bottom: 5px solid #781C23;
+}
+
+/*Mise en forme de la figure contenant la photographie*/
+.all_actualites .news figure {
+    margin: 0;
+    overflow: hidden;
+}
+
+/*Mise en forme des photographies*/
+.all_actualites .news img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    filter: sepia(25%);
+    transition: transform 3s ease, filter 0.5s ease;
+}
+
+/*Effets au survol des photographies*/
+.all_actualites .news img:hover {
+    transform: scale(1.15);
+    filter: sepia(0%);
+}
+
+/*Mise en page du bloc de description*/
+.all_actualites .description {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+}
+
+/*Mise en forme de la catégorie*/
+.all_actualites .description .category {
+    color: #E5D2B5;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/*Mise en forme du titre de l'actualité*/
+.all_actualites .description h3 {
+    color: #E5D2B5;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme du paragraphe de description*/
+.all_actualites .description p {
+    color: #F2E6D0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/*Mise en forme du bouton "En savoir plus"*/
+.all_actualites .description .button {
+    background-color: #781C23;
+    color: #F2E6D0;
+    text-decoration: none;
+    padding: 12px;
+    text-align: center;
+    margin-top: auto;
+    transition: background-color 0.5s ease;
+}
+
+/*Effet au survol du bouton*/
+.all_actualites .description .button:hover {
+    background-color: #A51F2D;
+}
+
+
+
+/*Lien vers les actualités du site officiel*/
+
+/*Positionnement du lien*/
+.more_actualites {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/*Mise en forme du lien*/
+.more_actualites a {
+    color: #781C23;
+    border: 2px solid #781C23;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/*Effets au survol du lien*/
+.more_actualites a:hover {
+    background-color: #781C23;
+    color: #F2E6D0;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+#end_slogan_actualites {
+    color: #352019;
+    font-size: 20px;
+    font-style: italic;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+
+
+/*Concerts*/
+
+/*CONTENU PRINCIPAL*/
+
+/*Article 1*/
+
+/*Mise en forme de l'image haut de page*/
+#concerts {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    filter: sepia(80%);
+    transition: transform 3s ease;
+}
+
+/*Agrandissement de 15% au survol de l'image*/
+#concerts:hover {
+    transform: scale(1.15);
+}
+
+/*Mise en forme de la balise figure qui contient l'image*/
+#figure_U2_concerts {
+    margin: 0;
+    overflow: hidden;
+    /*Empêche l'image de dépasser de la figure lors de son agrandissement*/
+}
+
+/*Mise en forme du logo U2 sur l'image haut de page*/
+.article1_concerts .logoU2 {
+    width: 300px;
+    height: auto;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en page du bloc contenant le logo U2 et le titre "Concerts"*/
+.article1_concerts .titre_concerts {
+    position: absolute;
+    /*Permet de positionner le logo et le titre directement sur l'image*/
+    right: 30px;
+    top: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Mise en forme du titre "Concerts" sous le logo U2*/
+.article1_concerts .titre_concerts h1 {
+    background-color: #781C23;
+    color: #E5D2B5;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/*Animation au survol du titre "Concerts"*/
+.article1_concerts .titre_concerts h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_concerts {
+    background-color: #E5D2B5;
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction haut de page*/
+.article2_concerts .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article2_concerts .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article2_concerts .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre rouge*/
+.article2_concerts .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rouge au survol du titre*/
+.article2_concerts .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe d'introduction*/
+.article2_concerts .introducing p {
+    color: #352019;
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 40px;
+}
+
+/*Mise en forme des titres des différentes parties de la page*/
+.concerts_title {
+    color: #781C23;
+    font-size: 25px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-bottom: 2px solid #781C23;
+    padding-bottom: 15px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+
+/*PRESENTATION DE LA PROCHAINE TOURNEE*/
+
+/*Mise en page de l'affiche des prochains concerts*/
+.affiche_concerts {
+    background-color: #352019;
+    text-align: center;
+    border-bottom: 5px solid #781C23;
+}
+
+/*Mise en forme du bandeau haut de l'affiche*/
+.affiche_concerts .bandeau_concerts {
+    background-color: #781C23;
+    color: #E5D2B5;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    padding: 15px;
+    margin: 0;
+}
+
+/*Mise en page du bloc contenant les informations de la tournée*/
+.affiche_concerts .tournee {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/*Mise en forme du logo U2 sur l'affiche*/
+.affiche_concerts .logoU2 {
+    width: 180px;
+    height: auto;
+}
+
+/*Mise en forme du nom de la tournée*/
+.affiche_concerts h2 {
+    color: #E5D2B5;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme du texte "World Tour"*/
+.affiche_concerts .world_tour {
+    color: #E5D2B5;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/*Mise en forme de l'année de la tournée*/
+.affiche_concerts .annee_tournee {
+    color: #E5D2B5;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme de la barre rouge*/
+.affiche_concerts hr {
+    width: 150px;
+    height: 4px;
+    border: none;
+    background-color: #781C23;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/*Mise en forme du nom de la salle de concert*/
+.affiche_concerts h3 {
+    color: #E5D2B5;
+    font-size: 25px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme du lieu des concerts*/
+.affiche_concerts .lieu_concerts {
+    color: #E5D2B5;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+
+
+/*Présentation dates concerts*/
+
+/*Disposition des trois dates côte à côte*/
+.all_dates {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/*Mise en page de chaque date de concert*/
+.all_dates .date_concert {
+    background-color: #E5D2B5;
+    width: 120px;
+    padding: 20px 10px;
+    box-sizing: border-box;
+    border-bottom: 5px solid #781C23;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/*Déplacement vers le haut et ajout d'une ombre au survol d'une date*/
+.all_dates .date_concert:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 5px 15px #241C17;
+}
+
+/*Mise en forme du jour de la semaine*/
+.all_dates .jour {
+    color: #352019;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme du numéro du jour*/
+.all_dates .numero {
+    color: #781C23;
+    font-family: Georgia, serif;
+    font-size: 50px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/*Mise en forme du mois*/
+.all_dates .mois {
+    color: #352019;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+
+
+/*BILLETTERIE*/
+
+/*Mise en forme du bouton permettant d'accéder à la billetterie*/
+.affiche_concerts .button_billetterie {
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 1px;
+    padding: 15px 25px;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+}
+
+/*Effets au survol du bouton*/
+.affiche_concerts .button_billetterie:hover {
+    background-color: #A51F2D;
+    transform: scale(1.05);
+}
+
+/*Mise en forme du texte sous le bouton*/
+.affiche_concerts .info_billetterie {
+    color: #E5D2B5;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+
+
+/*Article 3*/
+
+/*Mise en page du 3ème article*/
+.article3_concerts {
+    background-color: #E5D2B5;
+    background-image: url(images/texture\ claire.png);
+    padding: 10px 30px 30px 30px;
+}
+
+
+
+/*INFORMATIONS PRATIQUES*/
+
+/*Disposition des trois blocs d'informations côte à côte*/
+.all_infos_concerts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+/*Mise en page de chaque bloc d'informations*/
+.all_infos_concerts .info_concert {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    background-color: #F2E6D0;
+    border-top: 4px solid #781C23;
+    padding: 25px 10px;
+    text-align: center;
+    transition: transform 0.5s ease;
+}
+
+/*Déplacement vers le haut au survol d'un bloc*/
+.all_infos_concerts .info_concert:hover {
+    transform: translateY(-5px);
+}
+
+/*Mise en forme des icônes*/
+.all_infos_concerts .icone_concert {
+    font-size: 30px;
+}
+
+/*Mise en forme des titres des blocs d'informations*/
+.all_infos_concerts h3 {
+    color: #352019;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme des paragraphes*/
+.all_infos_concerts p {
+    color: #352019;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+
+/*SOUVENIRS DES ANCIENNES TOURNEES*/
+
+/*Disposition de la photographie et de la description côte à côte*/
+.souvenirs_concerts {
+    display: flex;
+    background-color: #352019;
+    border-bottom: 5px solid #781C23;
+}
+
+/*Mise en page de la figure contenant la photographie*/
+.souvenirs_concerts figure {
+    width: 45%;
+    flex-shrink: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+/*Mise en forme de la photographie*/
+.souvenirs_concerts img {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    object-fit: cover;
+    display: block;
+    filter: sepia(25%);
+    transition: transform 3s ease, filter 0.5s ease;
+}
+
+/*Effets au survol de la photographie*/
+.souvenirs_concerts img:hover {
+    transform: scale(1.15);
+    filter: sepia(0%);
+}
+
+/*Mise en page du bloc de description*/
+.souvenirs_concerts .description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    padding: 30px;
+}
+
+/*Mise en forme du titre*/
+.souvenirs_concerts h3 {
+    color: #E5D2B5;
+    font-size: 25px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/*Mise en forme du paragraphe*/
+.souvenirs_concerts p {
+    color: #F2E6D0;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme du lien vers le site officiel*/
+.souvenirs_concerts a {
+    color: #E5D2B5;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.5s ease;
+}
+
+/*Effets au survol du lien*/
+.souvenirs_concerts a:hover {
+    color: #F5C875;
+    text-decoration: underline;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+#end_slogan_concerts {
+    color: #352019;
+    font-size: 20px;
+    font-style: italic;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+
+
+/********************************************
+                CONTACT
+********************************************/
+
+/*CONTENU PRINCIPAL*/
+
+/*Article 1*/
+
+/*Mise en page du bandeau haut de page*/
+.article1_contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #352019;
+    border-bottom: 5px solid #781C23;
+    padding: 40px 20px;
+}
+
+/*Mise en forme du logo U2*/
+.article1_contact .logoU2 {
+    width: 250px;
+    height: auto;
+    filter: drop-shadow(0 0 8px #241C17);
+}
+
+/*Mise en forme du titre "Contact" sous le logo U2*/
+.article1_contact h1 {
+    background-color: #781C23;
+    color: #E5D2B5;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px 20px;
+    transform: rotate(-4deg);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/*Animation au survol du titre "Contact"*/
+.article1_contact h1:hover {
+    animation: balancement 0.8s ease infinite;
+}
+
+
+
+/*Article 2*/
+
+/*Mise en page du 2ème article*/
+.article2_contact {
+    background-color: #E5D2B5;
+    background-image: url(images/texture\ claire.png);
+    padding: 30px;
+}
+
+/*Mise en page des éléments du bloc d'introduction*/
+.article2_contact .introducing {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Mise en forme du titre h2 du bloc d'introduction*/
+.article2_contact .introducing h2 {
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 0;
+    transition: transform 0.5s ease;
+}
+
+/*Effets au survol du titre h2*/
+.article2_contact .introducing h2:hover {
+    color: #A51F2D;
+    text-shadow: 0 0 15px #F5C875;
+    transform: scale(1.1);
+}
+
+/*Mise en forme de la barre rouge*/
+.article2_contact .introducing hr {
+    width: 150px;
+    height: 4px;
+    background-color: #781C23;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    transition: width 2s ease;
+}
+
+/*Agrandissement de la barre rouge au survol du titre*/
+.article2_contact .introducing h2:hover+hr {
+    width: 100%;
+}
+
+/*Mise en forme du paragraphe d'introduction*/
+.article2_contact .introducing p {
+    color: #352019;
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 40px;
+}
+
+/*Mise en forme du titre "Écrivez-nous"*/
+.contact_title {
+    color: #781C23;
+    font-size: 25px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-bottom: 2px solid #781C23;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+
+
+/*FORMULAIRE DE CONTACT*/
+
+/*Mise en page du formulaire*/
+.formulaire_contact {
+    display: flex;
+    flex-direction: column;
+    background-color: #352019;
+    border-bottom: 5px solid #781C23;
+    padding: 30px;
+}
+
+/*Mise en forme du titre "Votre message"*/
+.formulaire_contact h3 {
+    color: #E5D2B5;
+    font-size: 25px;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme du paragraphe sous le titre*/
+.formulaire_contact p {
+    color: #E5D2B5;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/*Disposition des champs du nom et du prénom côte à côte*/
+.formulaire_contact .identite {
+    display: flex;
+    gap: 20px;
+}
+
+/*Mise en page de chaque bloc contenant un champ de saisie*/
+.formulaire_contact .champ {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 25px;
+}
+
+/*Mise en forme des intitulés des champs*/
+.formulaire_contact label {
+    color: #E5D2B5;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/*Mise en forme des champs de saisie et de la liste déroulante*/
+.formulaire_contact input,
+.formulaire_contact select,
+.formulaire_contact textarea {
+    width: 100%;
+    box-sizing: border-box;
+    /*Inclut les bordures et le padding dans la largeur des champs*/
+    background-color: #F2E6D0;
+    color: #352019;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    border: 2px solid #B89A75;
+    padding: 15px;
+    transition: border-color 0.5s ease;
+}
+
+/*Mise en forme du texte indicatif à l'intérieur des champs*/
+.formulaire_contact input::placeholder,
+.formulaire_contact textarea::placeholder {
+    color: #806C5B;
+}
+
+/*Changement de couleur de la bordure lorsque le champ est sélectionné*/
+.formulaire_contact input:focus,
+.formulaire_contact select:focus,
+.formulaire_contact textarea:focus {
+    border-color: #A51F2D;
+    outline: 2px solid #A51F2D;
+}
+
+/*Mise en forme de la zone de saisie du message*/
+.formulaire_contact textarea {
+    min-height: 180px;
+    resize: vertical;
+    /*Permet de modifier uniquement la hauteur de la zone de saisie*/
+}
+
+/*Mise en forme du bouton d'envoi du formulaire*/
+.formulaire_contact .button_contact {
+    background-color: #781C23;
+    color: #F2E6D0;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+/*Changement de couleur du bouton au survol*/
+.formulaire_contact .button_contact:hover {
+    background-color: #A51F2D;
+}
+
+/*Mise en forme du texte sous le bouton*/
+.formulaire_contact .info_formulaire {
+    color: #E5D2B5;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+
+
+/*INFORMATIONS CONCERNANT LE FANSITE*/
+
+/*Mise en forme du paragraphe sous le formulaire*/
+.article2_contact .info_contact {
+    color: #352019;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 30px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 20px;
+}
+
+/*Mise en forme de la dernière phrase en bas de page*/
+#end_slogan_contact {
+    color: #352019;
+    font-size: 20px;
+    font-style: italic;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/******************************************************************
+ *                                                                *
+ *                      RESPONSIVE DESIGN                         *
+ *          Adaptation aux tablettes et aux téléphones            *
+ *                                                                *
+ ******************************************************************/
+
+
+/********************************************
+            RESPONSIVE TABLETTE
+********************************************/
+
+/* ---------- ACCUEIL U2 ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    header .logoRock {
+        width: 160px;
+    }
+
+    header nav {
+        gap: 20px;
+        margin-right: 10px;
+    }
+
+    header nav a {
+        font-size: 15px;
+    }
+
+
+    footer {
+        padding: 15px;
+    }
+
+    footer p {
+        font-size: 11px;
+    }
+
+    footer nav a {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+
+    aside {
+        width: 180px;
+    }
+
+    aside nav a {
+        font-size: 14px;
+    }
+
+
+    main {
+        min-width: 0;
+    }
+
+    main #band {
+        height: 400px;
+    }
+
+    main .article1_home>div:first-of-type {
+        right: 20px;
+        top: 200px;
+        font-size: 14px;
+        gap: 10px;
+    }
+
+
+    .article1_home .logoU2 {
+        height: 90px;
+    }
+
+    .article1_home h1 {
+        font-size: 30px;
+    }
+
+    .article1_home div a {
+        font-size: 16px;
+        width: 70%;
+    }
+}
+
+
+
+/* ---------- BIOGRAPHIE ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Adaptation de la photo principale*/
+    .U2_studio {
+        height: 350px;
+    }
+
+    /*Adaptation du logo U2*/
+    .article1_biographie .logoU2 {
+        width: 200px;
+        height: auto;
+    }
+
+    /*Positionnement du logo et du bandeau sur la photo*/
+    main .article1_biographie>div {
+        right: 20px;
+        top: 180px;
+    }
+
+    /*Adaptation du bandeau Biographie*/
+    .article1_biographie div p {
+        font-size: 20px;
+        padding: 8px 15px;
+    }
+
+    /*Adaptation du titre principal*/
+    .article2_biographie h1 {
+        font-size: 30px;
+    }
+
+    /*Réduction des marges du paragraphe de présentation*/
+    .article2_biographie .introducing p {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    /*Adaptation de la frise chronologique*/
+    .article2_biographie .frise {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /*Adaptation de la photo ancienne du groupe*/
+    .article2_biographie #U2_1980 {
+        width: 350px;
+        max-width: 80%;
+    }
+
+    /*Adaptation des dates de la frise chronologique*/
+    .article2_biographie .frise .dates {
+        margin-right: 20px;
+        padding-left: 30px;
+    }
+
+    /*Adaptation des titres des dates*/
+    .article2_biographie .frise .dates h2 {
+        font-size: 20px;
+    }
+
+    /*Repositionnement des points rouges sur la barre*/
+    .article2_biographie .frise .dates div::before {
+        left: -40.5px;
+        top: 8px;
+    }
+}
+
+
+
+/* ---------- LES MEMBRES ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Adaptation de la photo principale*/
+    .article1_membres #members {
+        height: 250px;
+    }
+
+    /*Adaptation du logo U2*/
+    .article1_membres .logoU2 {
+        width: 120px;
+    }
+
+    /*Positionnement du logo et du bandeau sur la photo*/
+    .article1_membres div {
+        right: 15px;
+        top: 80px;
+    }
+
+    /*Adaptation du bandeau Les membres*/
+    .article1_membres div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Adaptation du contenu principal*/
+    .article2_membres {
+        padding: 20px 15px;
+    }
+
+    /*Adaptation du paragraphe de présentation*/
+    .article2_membres>p:first-of-type {
+        font-size: 15px;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    /*Réduction de la largeur des barres rouges*/
+    .article2_membres>p:first-of-type::before,
+    .article2_membres>p:first-of-type::after {
+        width: 25px;
+    }
+
+    /*Disposition des cartes sur une seule colonne*/
+    .article2_membres .parent {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    /*Adaptation des cartes*/
+    .article2_membres .parent div {
+        padding: 15px;
+    }
+
+    /*Adaptation des photos des musiciens*/
+    .article2_membres .parent div img {
+        height: 280px;
+    }
+
+    /*Adaptation des titres h2*/
+    .article2_membres h2 {
+        font-size: 20px;
+    }
+
+    /*Adaptation des rôles des musiciens*/
+    .article2_membres .quality {
+        font-size: 16px;
+    }
+
+    /*Adaptation des paragraphes de présentation*/
+    .article2_membres .introduce {
+        font-size: 15px;
+    }
+
+    /*Adaptation des boutons*/
+    .article2_membres .button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
+
+
+
+/* ---------- DISCOGRAPHIE ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    /*Positionnement du logo et du titre par rapport à l'article*/
+    .article1_discographie {
+        position: relative;
+    }
+
+    /*Réduction de la hauteur de l'image du disque*/
+    #disk {
+        height: 350px;
+    }
+
+    /*Réduction de la taille du logo U2*/
+    .article1_discographie .logoU2 {
+        width: 200px;
+    }
+
+    /*Repositionnement du logo et du titre*/
+    .article1_discographie div {
+        right: 20px;
+        top: 100px;
+    }
+
+    /*Réduction de la taille du titre Discographie*/
+    .article1_discographie div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+
+    /*Article 2*/
+
+    /*Réduction des marges intérieures de l'article*/
+    .article2_discographie {
+        padding: 25px;
+    }
+
+    /*Réduction de la taille des titres h2*/
+    .article2_discographie h2 {
+        font-size: 30px;
+    }
+
+    /*Adaptation du paragraphe d'introduction*/
+    .article2_discographie .introducing p {
+        margin-left: 30px;
+        margin-right: 30px;
+        font-size: 16px;
+    }
+
+    /*Adaptation de la disposition des boutons des années*/
+    .article2_discographie nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /*Réduction de la taille des boutons des années*/
+    .article2_discographie nav a {
+        padding: 12px 15px;
+        font-size: 16px;
+    }
+
+    /*Affichage des albums sur deux colonnes*/
+    .article2_discographie .years_1980_album,
+    .article2_discographie .years_1990_album,
+    .article2_discographie .years_2000_album,
+    .article2_discographie .years_2010_album,
+    .article2_discographie .years_2020_album {
+        grid-template-columns: repeat(2, minmax(0, 275px));
+        grid-template-rows: none;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /*Adaptation de la taille des pochettes des albums*/
+    .article2_discographie .all_albums img {
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    /*Réduction de la taille du texte des boutons Youtube*/
+    .article2_discographie .all_albums a {
+        font-size: 14px;
+    }
+}
+
+
+
+/* ---------- RESEAUX SOCIAUX ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    /*Positionnement du bandeau*/
+    .article1_réseaux_sociaux {
+        position: relative;
+    }
+
+    /*Réduction de la hauteur de l'image*/
+    #network {
+        height: 350px;
+    }
+
+    /*Réduction du logo U2*/
+    .article1_réseaux_sociaux .logoU2 {
+        width: 200px;
+    }
+
+    /*Positionnement du logo et du titre*/
+    .article1_réseaux_sociaux div {
+        right: 20px;
+        top: 100px;
+    }
+
+    /*Réduction du titre*/
+    .article1_réseaux_sociaux div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+    /*Article 2*/
+
+    /*Réduction des espaces intérieurs*/
+    .article2_réseaux_sociaux {
+        padding: 25px;
+    }
+
+    /*Réduction du titre*/
+    .article2_réseaux_sociaux .introducing h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    /*Réduction des marges du texte*/
+    .article2_réseaux_sociaux .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    /*Disposition des réseaux sociaux sur deux colonnes*/
+    .article2_réseaux_sociaux .parent {
+        grid-template-columns: repeat(2, 180px);
+        justify-content: center;
+        gap: 50px;
+    }
+
+    /*Centrage des descriptions*/
+    .article2_réseaux_sociaux .parent div p {
+        text-align: center;
+    }
+
+    /*Article 3*/
+
+    /*Réduction des espaces du bloc du site officiel*/
+    .article3_réseaux_sociaux {
+        margin-top: 60px;
+        padding: 20px;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .article3_réseaux_sociaux #access {
+        font-size: 16px;
+    }
+
+    .article3_réseaux_sociaux h4 {
+        font-size: 26px;
+    }
+
+    .article3_réseaux_sociaux h5 {
+        font-size: 18px;
+    }
+
+    .article3_réseaux_sociaux p {
+        font-size: 16px;
+    }
+
+    /*Réduction de la phrase de fin*/
+    #end_slogan {
+        font-size: 18px;
+    }
+}
+
+
+
+/* ---------- GALERIE ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    #galerie {
+        height: 350px;
+    }
+
+    .article1_galerie .logoU2 {
+        width: 200px;
+    }
+
+    .article1_galerie div {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .article1_galerie div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+    /*Article 2*/
+
+    .article2_galerie {
+        padding: 25px;
+    }
+
+    .article2_galerie .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article2_galerie .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+
+    /*Disposition des photographies sur deux colonnes*/
+    .article2_galerie .all_photos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    /*Réduction de la hauteur des photographies*/
+    .article2_galerie .all_photos img {
+        height: 200px;
+    }
+
+    /*Article 3*/
+
+    .article3_galerie {
+        margin: 40px 25px 0;
+        padding: 20px;
+    }
+
+    .article3_galerie .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article3_galerie .introducing p {
+        font-size: 16px;
+    }
+
+    .article3_galerie .all_videos {
+        gap: 20px;
+    }
+
+    .article3_galerie .all_videos h3 {
+        font-size: 18px;
+    }
+
+    #end_slogan_galerie {
+        font-size: 18px;
+    }
+}
+
+
+
+/* ---------- AUTRES SITES DE FANS ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    #fans {
+        height: 350px;
+    }
+
+    .article1_fans .logoU2 {
+        width: 200px;
+    }
+
+    .article1_fans div {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .article1_fans div h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+    /*Article 2*/
+
+    .article2_fans {
+        padding: 25px;
+    }
+
+    .article2_fans .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article2_fans .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+
+    /*Réduction des espaces entre les blocs*/
+    .article2_fans .all_sites {
+        gap: 30px;
+    }
+
+    .article2_fans .fan_site {
+        gap: 20px;
+        padding: 15px;
+    }
+
+    /*Réduction de la largeur des cadres*/
+    .article2_fans .fan_site figure {
+        width: 50%;
+    }
+
+    /*Réduction de la hauteur des images*/
+    .article2_fans .fan_site img {
+        height: 220px;
+    }
+
+    .article2_fans .description h3 {
+        font-size: 25px;
+    }
+
+    .article2_fans .description p {
+        font-size: 15px;
+    }
+
+    .article2_fans .description .category {
+        font-size: 13px;
+    }
+
+    .article2_fans .description .button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    #end_slogan_fans {
+        font-size: 18px;
+    }
+}
+
+
+
+/* ---------- ACTUALITES ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    #actualites {
+        height: 350px;
+    }
+
+    .article1_actualites .logoU2 {
+        width: 200px;
+    }
+
+    .article1_actualites .titre_actualites {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .article1_actualites .titre_actualites h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+    /*Article 2*/
+
+    .article2_actualites {
+        padding: 25px;
+    }
+
+    .article2_actualites .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article2_actualites .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+
+    /*Adaptation du titre des actualités*/
+
+    .actualites_title h2 {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .actualites_title p {
+        font-size: 13px;
+    }
+
+    /*Adaptation des blocs d'actualités*/
+
+    .all_actualites {
+        gap: 20px;
+    }
+
+    .all_actualites .news {
+        width: 60%;
+    }
+
+    .all_actualites .news img {
+        height: 180px;
+    }
+
+    .all_actualites .description {
+        padding: 15px;
+    }
+
+    .all_actualites .description h3 {
+        font-size: 22px;
+    }
+
+    .all_actualites .description p {
+        font-size: 14px;
+    }
+
+    .all_actualites .description .button {
+        font-size: 14px;
+    }
+
+    #end_slogan_actualites {
+        font-size: 18px;
+    }
+}
+
+
+
+
+/* ---------- CONCERTS ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    /*Adaptation de la photo principale*/
+    #concerts {
+        height: 350px;
+    }
+
+    /*Adaptation du logo U2*/
+    .article1_concerts .logoU2 {
+        width: 200px;
+    }
+
+    /*Positionnement du logo et du titre sur la photo*/
+    .article1_concerts .titre_concerts {
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .article1_concerts .titre_concerts h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+
+    /*Article 2*/
+
+    .article2_concerts {
+        padding: 25px;
+    }
+
+    .article2_concerts .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article2_concerts .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+
+    .concerts_title {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+
+    /*Adaptation de l'affiche de la prochaine tournée*/
+
+    .affiche_concerts .bandeau_concerts {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .affiche_concerts .tournee {
+        padding: 30px 15px;
+    }
+
+    .affiche_concerts .logoU2 {
+        width: 150px;
+    }
+
+    .affiche_concerts h2 {
+        font-size: 30px;
+    }
+
+    .affiche_concerts .world_tour {
+        font-size: 14px;
+        letter-spacing: 5px;
+    }
+
+    .affiche_concerts .annee_tournee {
+        font-size: 55px;
+    }
+
+    .affiche_concerts h3 {
+        font-size: 22px;
+    }
+
+    .affiche_concerts .lieu_concerts {
+        font-size: 16px;
+    }
+
+
+    /*Adaptation des dates de concerts*/
+
+    .all_dates {
+        gap: 15px;
+    }
+
+    .all_dates .date_concert {
+        width: 105px;
+        padding: 15px 8px;
+    }
+
+    .all_dates .jour {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .all_dates .numero {
+        font-size: 45px;
+    }
+
+    .all_dates .mois {
+        font-size: 14px;
+    }
+
+
+    /*Adaptation du bouton de la billetterie*/
+
+    .affiche_concerts .button_billetterie {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+
+
+    /*Article 3*/
+
+    .article3_concerts {
+        padding: 10px 25px 25px 25px;
+    }
+
+
+    /*Adaptation des blocs d'informations*/
+
+    .all_infos_concerts {
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .all_infos_concerts .info_concert {
+        padding: 20px 10px;
+    }
+
+    .all_infos_concerts h3 {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .all_infos_concerts p {
+        font-size: 14px;
+    }
+
+
+    /*Adaptation du bloc souvenirs des anciennes tournées*/
+
+    .souvenirs_concerts figure {
+        width: 40%;
+    }
+
+    .souvenirs_concerts .description {
+        padding: 20px;
+    }
+
+    .souvenirs_concerts h3 {
+        font-size: 22px;
+    }
+
+    .souvenirs_concerts p {
+        font-size: 15px;
+    }
+
+    .souvenirs_concerts a {
+        font-size: 14px;
+    }
+
+    #end_slogan_concerts {
+        font-size: 18px;
+    }
+
+}
+
+
+
+
+/* ---------- CONTACT ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Article 1*/
+
+    .article1_contact {
+        padding: 30px 20px;
+    }
+
+    .article1_contact .logoU2 {
+        width: 200px;
+    }
+
+    .article1_contact h1 {
+        font-size: 20px;
+        padding: 8px 15px;
+        letter-spacing: 2px;
+    }
+
+
+    /*Article 2*/
+
+    .article2_contact {
+        padding: 25px;
+    }
+
+    .article2_contact .introducing h2 {
+        font-size: 28px;
+    }
+
+    .article2_contact .introducing p {
+        font-size: 16px;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: 30px;
+    }
+
+    .contact_title {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+
+    /*Formulaire de contact*/
+
+    .formulaire_contact {
+        padding: 25px;
+    }
+
+    .formulaire_contact h3 {
+        font-size: 22px;
+    }
+
+    .formulaire_contact .identite {
+        gap: 15px;
+    }
+
+    .formulaire_contact .champ {
+        margin-bottom: 20px;
+    }
+
+    .formulaire_contact label {
+        font-size: 15px;
+    }
+
+    .formulaire_contact input,
+    .formulaire_contact select,
+    .formulaire_contact textarea {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .formulaire_contact textarea {
+        min-height: 160px;
+    }
+
+    .formulaire_contact .button_contact {
+        font-size: 14px;
+    }
+
+
+    /*Informations concernant le fansite*/
+
+    .article2_contact .info_contact {
+        font-size: 13px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    #end_slogan_contact {
+        font-size: 18px;
+    }
+
+}
+
+
+
+
+
+/********************************************
+            RESPONSIVE TELEPHONE
+********************************************/
+
+/* ---------- ACCUEIL U2 ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Adaptation de l'en-tête*/
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    header .logoRock {
+        width: 160px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+        gap: 15px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+
+    /*Disposition verticale du menu et du contenu principal*/
+    .conteneur {
+        flex-direction: column;
+    }
+
+    /*Adaptation du menu latéral*/
+    aside {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+        align-items: center;
+        gap: 15px;
+    }
+
+    aside div {
+        align-items: center;
+    }
+
+    aside .logoU2 {
+        width: 90px;
+    }
+
+    aside nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /*Adaptation du contenu principal*/
+    main {
+        width: 100%;
+    }
+
+    main #band {
+        height: 300px;
+    }
+
+    /*Positionnement du logo et des textes sous la photo*/
+    main .article1_home>div:first-of-type {
+        position: static;
+        background-color: transparent;
+        box-shadow: none;
+        gap: 10px;
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    .article1_home .logoU2 {
+        height: 80px;
+    }
+
+    .article1_home .slogan {
+        letter-spacing: 3px;
+    }
+
+    /*Adaptation du bloc de bienvenue*/
+    main .article1_home>div:last-of-type {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .article1_home h1 {
+        font-size: 26px;
+    }
+
+    main .article1_home>div:last-of-type p {
+        font-size: 16px;
+    }
+
+    .article1_home div a {
+        width: 85%;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    /*Adaptation du pied de page*/
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    footer p {
+        font-size: 11px;
+    }
+
+    footer nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    footer nav a {
+        font-size: 11px;
+        padding: 0 8px;
+    }
+}
+
+
+
+/* ---------- BIOGRAPHIE ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Adaptation de la photo principale*/
+    .U2_studio {
+        height: 250px;
+    }
+
+    /*L'article devient la référence pour positionner le logo*/
+    .article1_biographie {
+        position: relative;
+    }
+
+    /*Adaptation du logo U2*/
+    .article1_biographie .logoU2 {
+        width: 120px;
+        height: auto;
+    }
+
+    /*Positionnement du logo et du bandeau sur la photo*/
+    main .article1_biographie>div:first-of-type {
+        position: absolute;
+        right: 15px;
+        top: 80px;
+        padding: 0;
+    }
+
+    /*Adaptation du bandeau Biographie*/
+    .article1_biographie div p {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Adaptation du contenu principal de la biographie*/
+    .article2_biographie {
+        padding: 0px 15px 20px;
+    }
+
+    /*Adaptation du titre principal*/
+    .article2_biographie h1 {
+        font-size: 26px;
+    }
+
+    /*Adaptation du paragraphe de présentation*/
+    .article2_biographie .introducing p {
+        margin-left: 0;
+        margin-right: 0;
+        font-size: 15px;
+    }
+
+    /*Disposition verticale de la photo et des dates*/
+    .article2_biographie .frise {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /*Adaptation de la photo ancienne du groupe*/
+    .article2_biographie #U2_1980 {
+        width: 280px;
+        max-width: 80%;
+        margin: 15px;
+    }
+
+    /*Adaptation de la frise chronologique*/
+    .article2_biographie .frise .dates {
+        margin-right: 0;
+        padding-left: 20px;
+        align-self: stretch;
+        text-align: left;
+    }
+
+    /*Adaptation des titres des dates*/
+    .article2_biographie .frise .dates h2 {
+        font-size: 18px;
+        padding: 5px 10px;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+    /*Adaptation des paragraphes*/
+    .article2_biographie .frise .dates p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /*Adaptation de la taille et de la position des points rouges*/
+    .article2_biographie .frise .dates div::before {
+        width: 14px;
+        height: 14px;
+        left: -28.5px;
+        top: 8px;
+    }
+}
+
+
+
+/* ---------- LES MEMBRES ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Adaptation de la photo principale*/
+    .article1_membres #members {
+        height: 250px;
+    }
+
+    /*Adaptation du logo U2*/
+    .article1_membres .logoU2 {
+        width: 120px;
+    }
+
+    /*Positionnement du logo et du bandeau sur la photo*/
+    .article1_membres div {
+        right: 15px;
+        top: 80px;
+    }
+
+    /*Adaptation du bandeau Les membres*/
+    .article1_membres div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Adaptation du contenu principal*/
+    .article2_membres {
+        padding: 20px 15px;
+    }
+
+    /*Adaptation du paragraphe de présentation*/
+    .article2_membres>p:first-of-type {
+        font-size: 15px;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    /*Réduction de la largeur des barres rouges*/
+    .article2_membres>p:first-of-type::before,
+    .article2_membres>p:first-of-type::after {
+        width: 25px;
+    }
+
+    /*Disposition des cartes sur une seule colonne*/
+    .article2_membres .parent {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    /*Adaptation des cartes*/
+    .article2_membres .parent div {
+        padding: 15px;
+    }
+
+    /*Adaptation des photos des musiciens*/
+    .article2_membres .parent div img {
+        height: 280px;
+    }
+
+    /*Adaptation des titres h2*/
+    .article2_membres h2 {
+        font-size: 20px;
+    }
+
+    /*Adaptation des rôles des musiciens*/
+    .article2_membres .quality {
+        font-size: 16px;
+    }
+
+    /*Adaptation des paragraphes de présentation*/
+    .article2_membres .introduce {
+        font-size: 15px;
+    }
+
+    /*Adaptation des boutons*/
+    .article2_membres .button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
+
+
+
+/* ---------- DISCOGRAPHIE ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    /*Réduction de la hauteur de l'image du disque*/
+    #disk {
+        height: 250px;
+    }
+
+    /*Réduction de la taille du logo U2*/
+    .article1_discographie .logoU2 {
+        width: 120px;
+    }
+
+    /*Repositionnement du logo et du titre*/
+    .article1_discographie div {
+        right: 15px;
+        top: 80px;
+    }
+
+    /*Réduction de la taille du titre Discographie*/
+    .article1_discographie div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+
+    /*Article 2*/
+
+    /*Réduction des marges intérieures de l'article*/
+    .article2_discographie {
+        padding: 20px 15px;
+    }
+
+    /*Réduction de la taille des titres h2*/
+    .article2_discographie h2 {
+        font-size: 26px;
+    }
+
+    /*Réduction de la largeur de la barre rouge*/
+    .article2_discographie .red_bar {
+        width: 120px;
+    }
+
+    /*Adaptation du paragraphe d'introduction*/
+    .article2_discographie .introducing p {
+        margin-left: 0;
+        margin-right: 0;
+        font-size: 15px;
+    }
+
+    /*Réduction de l'espace entre les boutons des années*/
+    .article2_discographie nav {
+        gap: 10px;
+    }
+
+    /*Réduction de la taille des boutons des années*/
+    .article2_discographie nav a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    /*Réduction de la taille des titres h3*/
+    .article2_discographie h3 {
+        font-size: 20px;
+        margin-top: 30px;
+    }
+
+    /*Affichage des albums sur une seule colonne*/
+    .article2_discographie .years_1980_album,
+    .article2_discographie .years_1990_album,
+    .article2_discographie .years_2000_album,
+    .article2_discographie .years_2010_album,
+    .article2_discographie .years_2020_album {
+        grid-template-columns: minmax(0, 275px);
+        grid-template-rows: none;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    /*Adaptation de la taille des boutons Youtube*/
+    .article2_discographie .all_albums a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+}
+
+
+
+/* ---------- RESEAUX SOCIAUX ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    /*Réduction de la hauteur de l'image*/
+    #network {
+        height: 250px;
+        object-position: left center;
+    }
+
+    /*Réduction du logo U2*/
+    .article1_réseaux_sociaux .logoU2 {
+        width: 120px;
+    }
+
+    /*Positionnement du logo et du titre*/
+    .article1_réseaux_sociaux div {
+        right: 15px;
+        top: 80px;
+    }
+
+    /*Réduction du titre*/
+    .article1_réseaux_sociaux div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Article 2*/
+
+    /*Réduction des espaces intérieurs*/
+    .article2_réseaux_sociaux {
+        padding: 20px 15px;
+    }
+
+    /*Réduction du titre*/
+    .article2_réseaux_sociaux .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    /*Réduction de la barre rouge*/
+    .article2_réseaux_sociaux .introducing hr {
+        width: 120px;
+        height: 3px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+
+    /*Réduction du texte et suppression des marges latérales*/
+    .article2_réseaux_sociaux .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /*Disposition des réseaux sociaux sur deux colonnes*/
+    .article2_réseaux_sociaux .parent {
+        grid-template-columns: repeat(2, minmax(0, 150px));
+        justify-content: center;
+        gap: 30px 15px;
+    }
+
+    /*Réduction des disques*/
+    .article2_réseaux_sociaux .parent .logo {
+        width: 120px;
+        height: 120px;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    /*Réduction des noms des réseaux sociaux*/
+    .article2_réseaux_sociaux .parent div h3 {
+        font-size: 18px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    /*Réduction des descriptions*/
+    .article2_réseaux_sociaux .parent div p {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /*Réduction des boutons*/
+    .article2_réseaux_sociaux .parent a {
+        font-size: 13px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /*Article 3*/
+
+    /*Réduction des espaces du bloc du site officiel*/
+    .article3_réseaux_sociaux {
+        margin-top: 40px;
+        padding: 20px 15px;
+        gap: 20px;
+        border-radius: 15px;
+    }
+
+    /*Réduction du texte accès officiel*/
+    .article3_réseaux_sociaux #access {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    /*Réduction du titre U2.COM*/
+    .article3_réseaux_sociaux h4 {
+        font-size: 24px;
+    }
+
+    /*Réduction du sous-titre*/
+    .article3_réseaux_sociaux h5 {
+        font-size: 16px;
+    }
+
+    /*Réduction du texte de présentation*/
+    .article3_réseaux_sociaux p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    /*Réduction du bouton du site officiel*/
+    .article3_réseaux_sociaux #official_website {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    /*Réduction de la phrase de fin*/
+    #end_slogan {
+        font-size: 16px;
+        margin-top: 25px;
+    }
+}
+
+
+
+/* ---------- GALERIE ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    #galerie {
+        height: 250px;
+    }
+
+    .article1_galerie .logoU2 {
+        width: 120px;
+    }
+
+    .article1_galerie div {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .article1_galerie div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Article 2*/
+
+    .article2_galerie {
+        padding: 20px 15px;
+    }
+
+    .article2_galerie .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article2_galerie .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article2_galerie .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    /*Réduction des espaces entre les photographies*/
+    .article2_galerie .all_photos {
+        gap: 15px;
+    }
+
+    .article2_galerie .all_photos figure {
+        padding: 5px;
+    }
+
+    .article2_galerie .all_photos img {
+        height: 150px;
+    }
+
+    .article2_galerie .all_photos h3 {
+        font-size: 16px;
+    }
+
+    .article2_galerie .all_photos p {
+        font-size: 13px;
+    }
+
+    /*Article 3*/
+
+    .article3_galerie {
+        margin: 30px 15px 0;
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+
+    .article3_galerie .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article3_galerie .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article3_galerie .introducing p {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    /*Disposition des vidéos sur une colonne*/
+    .article3_galerie .all_videos {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .article3_galerie .all_videos h3 {
+        font-size: 18px;
+    }
+
+    .article3_galerie #youtube_channel {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #end_slogan_galerie {
+        font-size: 16px;
+        padding: 30px 15px;
+    }
+}
+
+
+
+/* ---------- AUTRES SITES DE FANS ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    #fans {
+        height: 250px;
+    }
+
+    .article1_fans .logoU2 {
+        width: 120px;
+    }
+
+    .article1_fans div {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .article1_fans div h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Article 2*/
+
+    .article2_fans {
+        padding: 20px 15px;
+    }
+
+    .article2_fans .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article2_fans .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article2_fans .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /*Réduction des espaces entre les blocs*/
+    .article2_fans .all_sites {
+        gap: 25px;
+    }
+
+    /*Disposition verticale de l'image et du texte*/
+    .article2_fans .fan_site,
+    .article2_fans .fan_site:nth-child(even) {
+        flex-direction: column;
+        border-left: 5px solid #781C23;
+        border-right: 1px solid #B89A75;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    /*Adaptation de la largeur des cadres*/
+    .article2_fans .fan_site figure {
+        width: 100%;
+    }
+
+    .article2_fans .fan_site img {
+        height: 200px;
+    }
+
+    .article2_fans .fan_site figcaption {
+        font-size: 12px;
+    }
+
+    /*Centrage du texte*/
+    .article2_fans .description {
+        text-align: center;
+        width: 100%;
+    }
+
+    .article2_fans .description h3 {
+        font-size: 24px;
+    }
+
+    .article2_fans .description p {
+        font-size: 14px;
+    }
+
+    .article2_fans .description .category {
+        font-size: 12px;
+    }
+
+    .article2_fans .description .button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #end_slogan_fans {
+        font-size: 16px;
+        margin-top: 30px;
+    }
+}
+
+
+
+
+/* ---------- ACTUALITES ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    #actualites {
+        height: 250px;
+    }
+
+    .article1_actualites .logoU2 {
+        width: 120px;
+    }
+
+    .article1_actualites .titre_actualites {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .article1_actualites .titre_actualites h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /*Adaptation du bandeau de texte défilant*/
+
+    .bandeau_actualites>p {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    .texte_defilant p {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    /*Article 2*/
+
+    .article2_actualites {
+        padding: 20px 15px;
+    }
+
+    .article2_actualites .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article2_actualites .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article2_actualites .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /*Adaptation du titre des actualités*/
+
+    .actualites_title {
+        gap: 10px;
+    }
+
+    .actualites_title h2 {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+    .actualites_title p {
+        font-size: 12px;
+    }
+
+    /*Adaptation des blocs d'actualités*/
+
+    .all_actualites {
+        gap: 15px;
+    }
+
+    .all_actualites .news {
+        width: 85%;
+    }
+
+    .all_actualites .news img {
+        height: 170px;
+    }
+
+    .all_actualites .description {
+        padding: 15px;
+    }
+
+    .all_actualites .description h3 {
+        font-size: 20px;
+    }
+
+    .all_actualites .description p {
+        font-size: 14px;
+    }
+
+    .all_actualites .description .category {
+        font-size: 12px;
+    }
+
+    .all_actualites .description .button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    /*Adaptation du lien vers le site officiel*/
+
+    .more_actualites {
+        margin-top: 25px;
+    }
+
+    .more_actualites a {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    /*Adaptation de la dernière phrase en bas de page*/
+
+    #end_slogan_actualites {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-top: 25px;
+    }
+}
+
+
+
+
+/* ---------- CONCERTS ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    /*Adaptation de la photo principale*/
+    #concerts {
+        height: 250px;
+    }
+
+    /*Adaptation du logo U2*/
+    .article1_concerts .logoU2 {
+        width: 120px;
+    }
+
+    /*Positionnement du logo et du titre sur la photo*/
+    .article1_concerts .titre_concerts {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .article1_concerts .titre_concerts h1 {
+        font-size: 14px;
+        padding: 5px 10px;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+
+    /*Article 2*/
+
+    .article2_concerts {
+        padding: 20px 15px;
+    }
+
+    .article2_concerts .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article2_concerts .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article2_concerts .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 25px;
+    }
+
+    .concerts_title {
+        font-size: 18px;
+        letter-spacing: 1px;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+
+
+    /*Adaptation de l'affiche de la prochaine tournée*/
+
+    .affiche_concerts .bandeau_concerts {
+        font-size: 14px;
+        letter-spacing: 2px;
+        padding: 12px;
+    }
+
+    .affiche_concerts .tournee {
+        padding: 25px 10px;
+    }
+
+    .affiche_concerts .logoU2 {
+        width: 120px;
+    }
+
+    .affiche_concerts h2 {
+        font-size: 23px;
+        letter-spacing: 1px;
+        margin-top: 20px;
+    }
+
+    .affiche_concerts .world_tour {
+        font-size: 12px;
+        letter-spacing: 4px;
+    }
+
+    .affiche_concerts .annee_tournee {
+        font-size: 45px;
+    }
+
+    .affiche_concerts hr {
+        width: 100px;
+        height: 3px;
+        margin-bottom: 20px;
+    }
+
+    .affiche_concerts h3 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .affiche_concerts .lieu_concerts {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+
+    /*Adaptation des dates de concerts*/
+
+    .all_dates {
+        width: 100%;
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+
+    .all_dates .date_concert {
+        width: 30%;
+        padding: 15px 3px;
+    }
+
+    .all_dates .jour {
+        font-size: 10px;
+        letter-spacing: 0;
+    }
+
+    .all_dates .numero {
+        font-size: 35px;
+    }
+
+    .all_dates .mois {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+
+    /*Adaptation du bouton de la billetterie*/
+
+    .affiche_concerts .button_billetterie {
+        font-size: 12px;
+        padding: 12px 10px;
+        letter-spacing: 0;
+    }
+
+    .affiche_concerts .info_billetterie {
+        font-size: 11px;
+    }
+
+
+    /*Article 3*/
+
+    .article3_concerts {
+        padding: 10px 15px 20px 15px;
+    }
+
+
+    /*Disposition verticale des blocs d'informations*/
+
+    .all_infos_concerts {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .all_infos_concerts .info_concert {
+        padding: 20px;
+    }
+
+    .all_infos_concerts .icone_concert {
+        font-size: 25px;
+    }
+
+    .all_infos_concerts h3 {
+        font-size: 16px;
+    }
+
+    .all_infos_concerts p {
+        font-size: 14px;
+    }
+
+
+    /*Disposition verticale de la photographie et de la description*/
+
+    .souvenirs_concerts {
+        flex-direction: column;
+    }
+
+    .souvenirs_concerts figure {
+        width: 100%;
+    }
+
+    .souvenirs_concerts img {
+        height: 200px;
+        min-height: 0;
+    }
+
+    .souvenirs_concerts .description {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .souvenirs_concerts h3 {
+        font-size: 20px;
+    }
+
+    .souvenirs_concerts p {
+        font-size: 14px;
+    }
+
+    .souvenirs_concerts a {
+        font-size: 13px;
+    }
+
+    /*Adaptation de la dernière phrase en bas de page*/
+
+    #end_slogan_concerts {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-top: 25px;
+    }
+
+}
+
+
+
+
+/* ---------- CONTACT ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Article 1*/
+
+    .article1_contact {
+        padding: 25px 15px;
+    }
+
+    .article1_contact .logoU2 {
+        width: 150px;
+    }
+
+    .article1_contact h1 {
+        font-size: 16px;
+        padding: 8px 12px;
+        letter-spacing: 1px;
+        margin-top: 15px;
+    }
+
+
+    /*Article 2*/
+
+    .article2_contact {
+        padding: 20px 15px;
+    }
+
+    .article2_contact .introducing h2 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .article2_contact .introducing hr {
+        width: 120px;
+        height: 3px;
+    }
+
+    .article2_contact .introducing p {
+        font-size: 15px;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 25px;
+    }
+
+    .contact_title {
+        font-size: 18px;
+        letter-spacing: 1px;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+
+
+    /*Formulaire de contact*/
+
+    .formulaire_contact {
+        padding: 20px 15px;
+    }
+
+    .formulaire_contact h3 {
+        font-size: 20px;
+    }
+
+    .formulaire_contact p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /*Disposition verticale des champs du nom et du prénom*/
+    .formulaire_contact .identite {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .formulaire_contact .champ {
+        margin-bottom: 20px;
+    }
+
+    .formulaire_contact label {
+        font-size: 14px;
+        letter-spacing: 0;
+    }
+
+    .formulaire_contact input,
+    .formulaire_contact select,
+    .formulaire_contact textarea {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .formulaire_contact textarea {
+        min-height: 150px;
+    }
+
+    .formulaire_contact .button_contact {
+        font-size: 12px;
+        letter-spacing: 1px;
+        padding: 12px 10px;
+    }
+
+    .formulaire_contact .info_formulaire {
+        font-size: 11px;
+    }
+
+
+    /*Informations concernant le fansite*/
+
+    .article2_contact .info_contact {
+        font-size: 12px;
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 25px;
+    }
+
+    #end_slogan_contact {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-top: 25px;
+    }
+
+}

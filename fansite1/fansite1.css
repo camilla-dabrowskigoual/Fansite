@@ -222,7 +222,7 @@ footer nav a:hover {
 /*CONTENU PRINCIPAL*/
 
 /*Permet au contenu principal de prendre toute la hauteur disponible*/
-main:has(.article1_home) > section {
+main:has(.article1_home)>section {
     display: flex;
     flex-direction: column;
     flex: 1;
@@ -236,7 +236,7 @@ main:has(.article1_home) > section {
 }
 
 /*Permet au bloc de bienvenue de s'étendre jusqu'au pied de page*/
-main .article1_home > div:last-of-type {
+main .article1_home>div:last-of-type {
     flex: 1;
 }
 
@@ -2295,7 +2295,7 @@ main section:has(> .article1_galerie) {
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 1px;
-    white-space: nowrap; 
+    white-space: nowrap;
 }
 
 /*Mise en page du bloc contenant le texte défilant*/
@@ -2310,6 +2310,7 @@ main section:has(> .article1_galerie) {
 .texte_defilant {
     display: flex;
     width: max-content;
+    /*Prend toute la largeur nécessaire au contenu sans retour automatique à la ligne*/
     animation: defiler 20s linear infinite;
 }
 
@@ -4377,13 +4378,27 @@ main section:has(> .article1_galerie) {
         gap: 15px;
     }
 
+    /*Adaptation des liens du menu latéral*/
+    aside nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    /*Suppression du déplacement des liens au survol*/
+    aside nav a:hover {
+        transform: none;
+        padding: 8px;
+        border-left: none;
+    }
+
     /*Adaptation du contenu principal*/
     main {
         width: 100%;
     }
 
     main #band {
-        height: 300px;
+        width: 100%;
+        height: auto;
     }
 
     /*Positionnement du logo et des textes sous la photo*/
@@ -4568,6 +4583,7 @@ main section:has(> .article1_galerie) {
         right: 15px;
         top: 80px;
     }
+
 
     /*Adaptation du bandeau Les membres*/
     .article1_membres div h1 {

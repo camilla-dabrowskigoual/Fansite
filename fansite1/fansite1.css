@@ -3328,15 +3328,215 @@ main section:has(> .article1_galerie) {
 
 
 
+/* =========================================
+   SOURCES ET CRÉDITS
+   ========================================= */
+
+/* ---------- BANDEAU DE PRÉSENTATION ---------- */
+
+/*Mise en page du bandeau*/
+.article1_sources {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #352019;
+    background-image: url("images/texture.png");
+    background-size: cover;
+    background-position: center;
+    color: #E5D2B5;
+    padding: 60px 20px;
+    gap: 20px;
+}
+
+/*Mise en forme du logo U2*/
+.article1_sources .logoU2 {
+    width: 180px;
+}
+
+/*Mise en forme du titre principal*/
+.article1_sources h1 {
+    font-size: 45px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+/*Mise en forme du slogan*/
+.article1_sources p {
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin: 0;
+}
 
 
+/* ---------- PRÉSENTATION DES SOURCES ---------- */
+
+/*Mise en page de l'article*/
+.article2_sources {
+    background-color: #E5D2B5;
+    background-image: url("images/texture claire.png");
+    background-size: cover;
+    color: #352019;
+    padding: 40px;
+    flex: 1;
+}
+
+/*Mise en forme du titre*/
+.article2_sources > h2 {
+    color: #781C23;
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/*Mise en forme du séparateur*/
+.article2_sources > hr {
+    width: 80px;
+    border: none;
+    border-top: 3px solid #781C23;
+    margin: 20px auto;
+}
+
+/*Mise en forme du texte d'introduction*/
+.intro_sources {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.8;
+}
 
 
+/* ---------- CARTES DES SOURCES ---------- */
+
+/*Disposition des cartes sur deux colonnes*/
+.all_sources {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/*Mise en forme des cartes*/
+.card_sources {
+    background-color: #F2E6D0;
+    border: 1px solid #352019;
+    border-top: 4px solid #781C23;
+    border-radius: 8px;
+    padding: 25px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(53, 32, 25, 0.15);
+}
+
+/*Mise en forme des titres des cartes*/
+.card_sources h3 {
+    color: #781C23;
+    font-size: 23px;
+    margin: 0;
+}
+
+/*Mise en forme des séparateurs*/
+.card_sources hr {
+    border: none;
+    border-top: 1px solid #781C23;
+    margin: 15px 0;
+}
+
+/*Mise en forme des paragraphes*/
+.card_sources p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 15px;
+}
+
+/*Mise en forme des listes*/
+.card_sources ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/*Espacement entre les liens*/
+.card_sources li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(53, 32, 25, 0.15);
+}
+
+/*Suppression de la dernière bordure*/
+.card_sources li:last-child {
+    border-bottom: none;
+}
+
+/*Mise en forme des liens*/
+.card_sources a {
+    color: #781C23;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    overflow-wrap: break-word;
+    transition: color 0.5s ease;
+}
+
+/*Effet au survol des liens*/
+.card_sources a:hover {
+    color: #352019;
+    text-decoration: underline;
+}
+
+/*Mise en forme de la précision sur les photographies*/
+.card_sources .precision_sources {
+    font-size: 12px;
+    font-style: italic;
+    margin: 15px 0 0;
+}
 
 
+/* ---------- DROITS D'AUTEUR ---------- */
 
+/*Mise en page du bloc*/
+.droits_sources {
+    background-color: #352019;
+    background-image: url("images/texture.png");
+    background-size: cover;
+    color: #E5D2B5;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 8px;
+    text-align: center;
+}
 
+/*Mise en forme du titre*/
+.droits_sources h2 {
+    font-size: 25px;
+    text-transform: uppercase;
+    margin: 0;
+}
 
+/*Mise en forme du séparateur*/
+.droits_sources hr {
+    width: 70px;
+    border: none;
+    border-top: 2px solid #E5D2B5;
+    margin: 20px auto;
+}
+
+/*Mise en forme des paragraphes*/
+.droits_sources p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+/*Mise en forme du slogan de fin*/
+.end_sources {
+    color: #781C23;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-align: center;
+    margin: 35px 0 0;
+}
 
 
 
@@ -4312,6 +4512,81 @@ main section:has(> .article1_galerie) {
         font-size: 18px;
     }
 
+}
+
+
+
+/* ---------- SOURCES ET CRÉDITS ---------- */
+
+@media screen and (max-width: 1024px) {
+
+    /*Bandeau de présentation*/
+    .article1_sources {
+        padding: 40px 20px;
+    }
+
+    .article1_sources .logoU2 {
+        width: 150px;
+    }
+
+    .article1_sources h1 {
+        font-size: 35px;
+    }
+
+    .article1_sources p {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    /*Présentation des sources*/
+    .article2_sources {
+        padding: 25px;
+    }
+
+    .article2_sources > h2 {
+        font-size: 25px;
+    }
+
+    .intro_sources {
+        font-size: 15px;
+    }
+
+    /*Cartes des sources*/
+    .all_sources {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card_sources {
+        padding: 20px;
+    }
+
+    .card_sources h3 {
+        font-size: 20px;
+    }
+
+    .card_sources p,
+    .card_sources a {
+        font-size: 14px;
+    }
+
+    /*Droits d'auteur*/
+    .droits_sources {
+        padding: 25px;
+    }
+
+    .droits_sources h2 {
+        font-size: 22px;
+    }
+
+    .droits_sources p {
+        font-size: 14px;
+    }
+
+    .end_sources {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
 }
 
 
@@ -5588,5 +5863,89 @@ main section:has(> .article1_galerie) {
         letter-spacing: 1px;
         margin-top: 25px;
     }
+}
 
+
+
+/* ---------- SOURCES ET CRÉDITS ---------- */
+
+@media screen and (max-width: 768px) {
+
+    /*Bandeau de présentation*/
+    .article1_sources {
+        padding: 30px 15px;
+        gap: 15px;
+    }
+
+    .article1_sources .logoU2 {
+        width: 110px;
+    }
+
+    .article1_sources h1 {
+        font-size: 26px;
+        letter-spacing: 1px;
+    }
+
+    .article1_sources p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    /*Présentation des sources*/
+    .article2_sources {
+        padding: 25px 15px;
+    }
+
+    .article2_sources > h2 {
+        font-size: 22px;
+    }
+
+    .intro_sources {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    /*Disposition des cartes sur une seule colonne*/
+    .all_sources {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .card_sources {
+        padding: 20px;
+    }
+
+    .card_sources h3 {
+        font-size: 20px;
+    }
+
+    .card_sources p {
+        font-size: 14px;
+    }
+
+    .card_sources a {
+        display: block;
+        font-size: 14px;
+        padding: 5px 0;
+    }
+
+    /*Droits d'auteur*/
+    .droits_sources {
+        padding: 20px 15px;
+        margin-top: 25px;
+    }
+
+    .droits_sources h2 {
+        font-size: 20px;
+    }
+
+    .droits_sources p {
+        font-size: 13px;
+    }
+
+    .end_sources {
+        font-size: 11px;
+        letter-spacing: 1px;
+        line-height: 1.8;
+    }
 }
